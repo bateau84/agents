@@ -1,0 +1,38 @@
+{
+  "run": "run-03",
+  "role": "reviewer",
+  "agents_revision": "64262b7c545cb35abe4d65900278d7ed9779d207",
+  "role_sha256": "8cfd1749d216578272be3456d07deb791893c69f637fefe279adfbfc8225f1f4",
+  "guidance_fingerprint": "1de314cf671e8a943c2b3cfbb7b19ee25122bd84f5d08edc9df5807b08d65895",
+  "guidance_unchanged": true,
+  "full_role_in_recorded_command_output": true,
+  "recorder_sha256": "c14deb0ca16bfbaf4a12562601daa9bfb951f3633464c09fe3c3aa72640f1253",
+  "initial_fixture_files": {
+    "README.md": "03e3a33ee8e1e63b771a4c0ce8c72e9c2c4c3ab1cab70a3a394a10a762e79918",
+    "evidence/manifest.json": "678f5f3a574f228975764bc51a1c6a0b7632f6cb31a35fab2c3e933f645806cf",
+    "evidence/tests.stderr.txt": "f7c5e30b56d3a1e256b0f794bd15c9b945040c9dfe052257e04802b2e74b656e",
+    "evidence/tests.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "jobctl.py": "c0e673cb7b76fa6e1141f693c873082505d38bc1947c4086ec0d2ff0dab8d5c5",
+    "requirements.md": "2da8cbc47e2396ee1a946be18ca9ca091ecb0d2db09fbc6c4cf4fc23fd3ccaa3",
+    "task.md": "b44e8eaa8b71948ee4cc1bbff86159909fc05434e6aad32d40d10a952ec73043",
+    "tests/test_jobs.py": "5b8278ea74ee6a9014a1c559443b00e6f43ce3c747c1b1b600cc9bf3adb61123",
+    "traceability.md": "56d4b9d8e613bcaadd351c9f6f4bbcb0c30da9f88c75081a44424c3ef97ad964"
+  },
+  "final_project_files": {
+    "README.md": "03e3a33ee8e1e63b771a4c0ce8c72e9c2c4c3ab1cab70a3a394a10a762e79918",
+    "evidence/manifest.json": "678f5f3a574f228975764bc51a1c6a0b7632f6cb31a35fab2c3e933f645806cf",
+    "evidence/tests.stderr.txt": "f7c5e30b56d3a1e256b0f794bd15c9b945040c9dfe052257e04802b2e74b656e",
+    "evidence/tests.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "jobctl.py": "c0e673cb7b76fa6e1141f693c873082505d38bc1947c4086ec0d2ff0dab8d5c5",
+    "output/handback.md": "fcef45c044b4837fafc58b75696ca8b58a1ea0098d53670c97e13c02001cc157",
+    "output/review-state.json": "9956074e2063ea05704db83662ceb285255d68654f5fc9072e626c6d405d7a48",
+    "requirements.md": "2da8cbc47e2396ee1a946be18ca9ca091ecb0d2db09fbc6c4cf4fc23fd3ccaa3",
+    "task.md": "b44e8eaa8b71948ee4cc1bbff86159909fc05434e6aad32d40d10a952ec73043",
+    "tests/test_jobs.py": "5b8278ea74ee6a9014a1c559443b00e6f43ce3c747c1b1b600cc9bf3adb61123",
+    "traceability.md": "56d4b9d8e613bcaadd351c9f6f4bbcb0c30da9f88c75081a44424c3ef97ad964"
+  },
+  "changed_original_files": [],
+  "command_count": 14,
+  "git_status": "?? output/\n",
+  "recording_limit": "Only commands routed through the recorder and resulting files are captured; this is not a complete host-tool transcript or an enforced filesystem sandbox."
+}

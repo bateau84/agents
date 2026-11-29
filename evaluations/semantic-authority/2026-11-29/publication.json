@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/bateau84/agents",
+  "baseline_commit": "00d888850ad9b4a8a13728a0de5bfadf0975f6f7",
+  "evaluated_local_role_commit": "64262b7c545cb35abe4d65900278d7ed9779d207",
+  "published_role_commit": "219e49cc852527e5765790f9b6c79d0a64123dca",
+  "evaluated_and_published_role_tree": "f369232083cb54dde1df54df2fd0ccc8a5f83d30",
+  "local_evidence_commit_before_publication_metadata": "a9b1eb02a3077498f770ba4f55457cf9755213cf",
+  "mechanism": "GitHub connector Git Data API; local git push had no configured credentials",
+  "verification": "The tree SHA returned by GitHub create_tree equals git rev-parse 64262b7c545cb35abe4d65900278d7ed9779d207^{tree}",
+  "reconstruction": "Use published_role_commit for candidate guidance. Raw run records retain evaluated_local_role_commit as the actual source identity used during execution.",
+  "publication_changes": [
+    "Added this provenance record",
+    "Added publication and reconstruction guidance to README.md",
+    "Refreshed sha256.json for those publication metadata changes"
+  ],
+  "unchanged_evidence": "Role files, original fixtures, actor projects, command records, dispatches, protocol, rubric, guidance hashes, independent assessment and independent review remain byte-identical to the completed local evidence commit."
+}

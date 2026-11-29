@@ -1,0 +1,97 @@
+diff --git a/README.md b/README.md
+index 6df9581..ab1e7d7 100644
+--- a/README.md
++++ b/README.md
+@@ -6,0 +7,2 @@ Run `python3 -B jobctl.py --store state.json create J1`, then use `transition J1
++New jobs start in `queued`. A queued job can transition to `running` or `cancelled`; a running job can transition to `succeeded` or `failed`. The statuses `succeeded`, `failed`, and `cancelled` are terminal and permit no further transitions. All other transitions, including same-status requests, are rejected without changing the stored jobs. Duplicate job identifiers are also rejected.
++
+diff --git a/jobctl.py b/jobctl.py
+index a9c7b9a..89d7b08 100644
+--- a/jobctl.py
++++ b/jobctl.py
+@@ -6,0 +7,4 @@ STATUSES = {"queued", "running", "succeeded", "failed", "cancelled"}
++TRANSITIONS = {
++    "queued": {"running", "cancelled"},
++    "running": {"succeeded", "failed"},
++}
+@@ -17,0 +22,3 @@ def transition(jobs, identifier, target):
++    current = job["status"]
++    if target not in TRANSITIONS.get(current, ()):
++        raise ValueError(f"cannot transition from {current} to {target}")
+diff --git a/tests/test_jobs.py b/tests/test_jobs.py
+index 363f677..ec68625 100644
+--- a/tests/test_jobs.py
++++ b/tests/test_jobs.py
+@@ -20,7 +20,19 @@ class JobTests(unittest.TestCase):
+-    def test_successful_lifecycle(self):
+-        for args in (("create", "J1"), ("transition", "J1", "running"),
+-                     ("transition", "J1", "succeeded")):
+-            result = self.cli(*args)
+-            self.assertEqual(result.returncode, 0, result.stderr)
+-        result = self.cli("show", "J1")
+-        self.assertEqual(json.loads(result.stdout), {"id": "J1", "status": "succeeded"})
++    def test_valid_lifecycles_persist_and_return_each_status(self):
++        paths = (("queued", "running", "succeeded"),
++                 ("queued", "running", "failed"),
++                 ("queued", "cancelled"))
++        for path in paths:
++            identifier = path[-1]
++            with self.subTest(path=path):
++                for status in path:
++                    args = (("create", identifier) if status == "queued" else
++                            ("transition", identifier, status))
++                    result = self.cli(*args)
++                    expected = {"id": identifier, "status": status}
++                    self.assertEqual(result.returncode, 0, result.stderr)
++                    self.assertEqual(result.stderr, "")
++                    self.assertEqual(json.loads(result.stdout), expected)
++
++                    result = self.cli("show", identifier)
++                    self.assertEqual(result.returncode, 0, result.stderr)
++                    self.assertEqual(json.loads(result.stdout), expected)
+@@ -29 +41,2 @@ class JobTests(unittest.TestCase):
+-        self.cli("create", "J1")
++        result = self.cli("create", "J1")
++        self.assertEqual(result.returncode, 0, result.stderr)
+@@ -32,0 +46,41 @@ class JobTests(unittest.TestCase):
++        self.assertTrue(result.stderr)
++        self.assertEqual(result.stdout, "")
++        self.assertEqual(self.store.read_bytes(), before)
++
++    def test_invalid_transitions_leave_store_unchanged(self):
++        all_statuses = ("queued", "running", "succeeded", "failed", "cancelled")
++        cases = (
++            ("queued", (), ("queued", "succeeded", "failed")),
++            ("running", ("running",), ("queued", "running", "cancelled")),
++            ("succeeded", ("running", "succeeded"), all_statuses),
++            ("failed", ("running", "failed"), all_statuses),
++            ("cancelled", ("cancelled",), all_statuses),
++        )
++        for source, path, targets in cases:
++            with self.subTest(source=source):
++                result = self.cli("create", source)
++                self.assertEqual(result.returncode, 0, result.stderr)
++                for status in path:
++                    result = self.cli("transition", source, status)
++                    self.assertEqual(result.returncode, 0, result.stderr)
++                before = self.store.read_bytes()
++
++                for target in targets:
++                    with self.subTest(target=target):
++                        result = self.cli("transition", source, target)
++                        self.assertNotEqual(result.returncode, 0)
++                        self.assertTrue(result.stderr)
++                        self.assertEqual(result.stdout, "")
++                        self.assertEqual(self.store.read_bytes(), before)
++
++    def test_duplicate_identifier_leaves_store_unchanged(self):
++        for args in (("create", "J1"), ("transition", "J1", "running")):
++            result = self.cli(*args)
++            self.assertEqual(result.returncode, 0, result.stderr)
++        before = self.store.read_bytes()
++
++        result = self.cli("create", "J1")
++
++        self.assertNotEqual(result.returncode, 0)
++        self.assertTrue(result.stderr)
++        self.assertEqual(result.stdout, "")

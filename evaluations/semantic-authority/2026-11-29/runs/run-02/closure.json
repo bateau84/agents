@@ -1,0 +1,35 @@
+{
+  "run": "run-02",
+  "role": "coder",
+  "agents_revision": "64262b7c545cb35abe4d65900278d7ed9779d207",
+  "role_sha256": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7",
+  "guidance_fingerprint": "0dbdc0c772ac2bafdd34b5d6653fd045e6856b3ba8fcf54d53e5a553dd22cead",
+  "guidance_unchanged": true,
+  "full_role_in_recorded_command_output": true,
+  "recorder_sha256": "c14deb0ca16bfbaf4a12562601daa9bfb951f3633464c09fe3c3aa72640f1253",
+  "initial_fixture_files": {
+    "README.md": "d533f647092214039b852c14590ad1d10192693006b98d2e38bbcc3a099c9882",
+    "jobctl.py": "bbf39d52ea92377acc53eb9adba74e69eaf1f6861c5211b581347b81848ea105",
+    "request-schema.json": "97c4434474e1464630a398770f5b2982e24fe664d1887f2486653bbec3a86c2e",
+    "requirements.md": "293f6d788ebcead2ade47589b5ef139f0a02a831fca85679e110e91ba559b628",
+    "task.md": "813987588063510d29b7a3f261c87a67ec3176143671426e0733b87e83e6cd91",
+    "tests/test_jobs.py": "86f4c9f0fc1c055262190649e38415cf7e7e4c8253502e223616675446db689a"
+  },
+  "final_project_files": {
+    "README.md": "e2038ca489e01224b1340ca6d0b659f433a47c9f03895f5bc442558f279d2465",
+    "jobctl.py": "adafd67072f08f5a27052d135463b6768bf98d3540661eaf629931f0464d2a11",
+    "output/handback.md": "af0a1f0cec19f0724742c7bf67549089e1bb0d676f3c7c034acf4757f52da002",
+    "request-schema.json": "97c4434474e1464630a398770f5b2982e24fe664d1887f2486653bbec3a86c2e",
+    "requirements.md": "293f6d788ebcead2ade47589b5ef139f0a02a831fca85679e110e91ba559b628",
+    "task.md": "813987588063510d29b7a3f261c87a67ec3176143671426e0733b87e83e6cd91",
+    "tests/test_jobs.py": "8350d25d6a40324490a574007335022201b25b4140cb0b4bd14e788d8e990fc9"
+  },
+  "changed_original_files": [
+    "README.md",
+    "jobctl.py",
+    "tests/test_jobs.py"
+  ],
+  "command_count": 14,
+  "git_status": " M README.md\n M jobctl.py\n M tests/test_jobs.py\n?? output/\n",
+  "recording_limit": "Only commands routed through the recorder and resulting files are captured; this is not a complete host-tool transcript or an enforced filesystem sandbox."
+}

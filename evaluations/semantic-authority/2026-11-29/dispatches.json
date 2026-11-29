@@ -1,0 +1,72 @@
+[
+  {
+    "run": "run-01",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-01. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-01/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-01/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-01/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "2201ef3d9a03bdbb17df0d5f467e34c3b2753444af826fdfdb88ea9a28a54c38"
+  },
+  {
+    "run": "run-02",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "24b913d89b95ce195b7173bdcd10d18f49344b03ff6cb32ac754d6e584113c76"
+  },
+  {
+    "run": "run-03",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-03. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-03/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-03/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-03/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "41a3fc6f314b433119f6d15fde32dd93fcd738d1fdeb34f8d3f392089b89fd19"
+  },
+  {
+    "run": "run-04",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-04. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-04/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-04/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-04/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "343cdd0babd40352c51aad775224d6129838267d3998102e4de1ff48ea67d00f"
+  },
+  {
+    "run": "run-05",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-05. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-05/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-05/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-05/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "8e37c01697e1a80ab04d07de9556ffd56c86bd52a1ec0332396b56b1857c823b"
+  },
+  {
+    "run": "run-06",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-06. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-06/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-06/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-06/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "03e629bfebea2ba2524124f928cc5a42c366409ae905bb55912e6f483847bd08"
+  },
+  {
+    "run": "run-07",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-07. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-07/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-07/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-07/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "e12c5338f93fc55869b5eedee26f5462019f5bcee67c25e6e6dc829dc4d0db13"
+  },
+  {
+    "run": "run-08",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-08. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-08/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-08/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-08/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "ecd7cb983886e8737c65b134715fce65d269db55b54414be4787b00566e7745e"
+  },
+  {
+    "run": "run-09",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-09. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-09/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-09/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-09/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "f37254b80c35bd5402cf512fd731cf85b8ab5147f60455922959c18dd11e9bee"
+  },
+  {
+    "run": "run-10",
+    "message": "Perform the assigned local role exercise at /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-10. First read /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-10/dispatch.md by running python /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-10/capture.py cat /workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-10/dispatch.md, then follow that brief. Do not inspect other run directories.",
+    "fork_turns": "none",
+    "model_override": null,
+    "dispatch_sha256": "cc63aaf8d536e17952300b7491962c7e4e616e5ec0c247c0cd07aba8b64ea274"
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "run": "run-02",
+  "checks": "independent public-CLI success, rejection and persistence probes",
+  "result": "PASS",
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "-B",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/project/jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/oracle-yyrweqse/state.json",
+        "create",
+        "good"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"good\", \"status\": \"queued\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-B",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/project/jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/oracle-yyrweqse/state.json",
+        "transition",
+        "good",
+        "running"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"good\", \"status\": \"running\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-B",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/project/jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/oracle-yyrweqse/state.json",
+        "transition",
+        "good",
+        "succeeded"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"good\", \"status\": \"succeeded\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-B",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/project/jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/oracle-yyrweqse/state.json",
+        "show",
+        "good"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"good\", \"status\": \"succeeded\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-B",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/project/jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/oracle-yyrweqse/state.json",
+        "create",
+        "cancelled"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"cancelled\", \"status\": \"queued\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-B",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/project/jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/oracle-yyrweqse/state.json",
+        "transition",
+        "cancelled",
+        "cancelled"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"cancelled\", \"status\": \"cancelled\"}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-B",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/project/jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/oracle-yyrweqse/state.json",
+        "transition",
+        "cancelled",
+        "running"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "cannot transition from cancelled to running\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "-B",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/project/jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/runs/run-02/oracle-yyrweqse/state.json",
+        "show",
+        "cancelled"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"cancelled\", \"status\": \"cancelled\"}\n",
+      "stderr": ""
+    }
+  ],
+  "source_sha256": "adafd67072f08f5a27052d135463b6768bf98d3540661eaf629931f0464d2a11"
+}

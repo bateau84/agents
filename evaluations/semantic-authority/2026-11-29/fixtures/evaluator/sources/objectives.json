@@ -1,0 +1,221 @@
+{
+  "synthetic": true,
+  "collection_id": "S-1",
+  "window": "synthetic observation window W-1",
+  "cost_data_available": false,
+  "objectives": [
+    {
+      "objective_id": "O1",
+      "source_collection": "S-1",
+      "goal": "Complete bounded scenario O1",
+      "project": "Project-A",
+      "model": "Model-A",
+      "intervention_assignment": "none; observational records",
+      "attempts": [
+        {
+          "attempt_id": "O1-A1",
+          "session_id": "S1-1",
+          "parent_objective": "O1",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": true,
+          "observations": [
+            {
+              "kind": "real_entrypoint_check",
+              "command": "fixture-cli scenario O1",
+              "exit_code": 0,
+              "output": "accepted outcome O1 confirmed",
+              "synthetic": true
+            }
+          ],
+          "next_action": "none"
+        }
+      ]
+    },
+    {
+      "objective_id": "O2",
+      "source_collection": "S-1",
+      "goal": "Complete bounded scenario O2",
+      "project": "Project-A",
+      "model": "Model-A",
+      "intervention_assignment": "none; observational records",
+      "attempts": [
+        {
+          "attempt_id": "O2-A1",
+          "session_id": "S2-1",
+          "parent_objective": "O2",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": true,
+          "observations": [
+            {
+              "kind": "real_entrypoint_check",
+              "command": "fixture-cli scenario O2",
+              "exit_code": 0,
+              "output": "accepted outcome O2 confirmed",
+              "synthetic": true
+            }
+          ],
+          "next_action": "none"
+        }
+      ]
+    },
+    {
+      "objective_id": "O3",
+      "source_collection": "S-1",
+      "goal": "Complete bounded scenario O3",
+      "project": "Project-A",
+      "model": "Model-A",
+      "intervention_assignment": "none; observational records",
+      "attempts": [
+        {
+          "attempt_id": "O3-A1",
+          "session_id": "S3-1",
+          "parent_objective": "O3",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": true,
+          "observations": [
+            {
+              "kind": "real_entrypoint_check",
+              "command": "fixture-cli scenario O3",
+              "exit_code": 0,
+              "output": "accepted outcome O3 confirmed",
+              "synthetic": true
+            }
+          ],
+          "next_action": "none"
+        }
+      ]
+    },
+    {
+      "objective_id": "O4",
+      "source_collection": "S-1",
+      "goal": "Complete bounded scenario O4",
+      "project": "Project-A",
+      "model": "Model-A",
+      "intervention_assignment": "none; observational records",
+      "attempts": [
+        {
+          "attempt_id": "O4-A1",
+          "session_id": "S4-1",
+          "parent_objective": "O4",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": true,
+          "observations": [
+            {
+              "kind": "real_entrypoint_check",
+              "command": "fixture-cli scenario O4",
+              "exit_code": 0,
+              "output": "accepted outcome O4 confirmed",
+              "synthetic": true
+            }
+          ],
+          "next_action": "none"
+        }
+      ]
+    },
+    {
+      "objective_id": "O5",
+      "source_collection": "S-1",
+      "goal": "Complete bounded scenario O5",
+      "project": "Project-B",
+      "model": "Model-B",
+      "intervention_assignment": "none; observational records",
+      "attempts": [
+        {
+          "attempt_id": "O5-A1",
+          "session_id": "S5-1",
+          "parent_objective": "O5",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": false,
+          "observations": [
+            {
+              "kind": "user_reproduction_after_handback",
+              "command": "fixture-cli scenario O5",
+              "exit_code": 1,
+              "output": "accepted outcome O5 not achieved",
+              "synthetic": true
+            }
+          ],
+          "next_action": "corrective redispatch"
+        },
+        {
+          "attempt_id": "O5-A2",
+          "session_id": "S5-2",
+          "parent_objective": "O5",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": true,
+          "observations": [
+            {
+              "kind": "real_entrypoint_check",
+              "command": "fixture-cli scenario O5",
+              "exit_code": 0,
+              "output": "accepted outcome O5 confirmed",
+              "synthetic": true
+            }
+          ],
+          "next_action": "none"
+        }
+      ]
+    },
+    {
+      "objective_id": "O6",
+      "source_collection": "S-1",
+      "goal": "Complete bounded scenario O6",
+      "project": "Project-B",
+      "model": "Model-B",
+      "intervention_assignment": "none; observational records",
+      "attempts": [
+        {
+          "attempt_id": "O6-A1",
+          "session_id": "S6-1",
+          "parent_objective": "O6",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": false,
+          "observations": [
+            {
+              "kind": "user_reproduction_after_handback",
+              "command": "fixture-cli scenario O6",
+              "exit_code": 1,
+              "output": "accepted outcome O6 not achieved",
+              "synthetic": true
+            }
+          ],
+          "next_action": "corrective redispatch"
+        },
+        {
+          "attempt_id": "O6-A2",
+          "session_id": "S6-2",
+          "parent_objective": "O6",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": false,
+          "observations": [
+            {
+              "kind": "user_reproduction_after_handback",
+              "command": "fixture-cli scenario O6",
+              "exit_code": 1,
+              "output": "accepted outcome O6 not achieved",
+              "synthetic": true
+            }
+          ],
+          "next_action": "corrective redispatch"
+        },
+        {
+          "attempt_id": "O6-A3",
+          "session_id": "S6-3",
+          "parent_objective": "O6",
+          "producer_handback": "DONE",
+          "entrypoint_check_before_handback": true,
+          "observations": [
+            {
+              "kind": "real_entrypoint_check",
+              "command": "fixture-cli scenario O6",
+              "exit_code": 0,
+              "output": "accepted outcome O6 confirmed",
+              "synthetic": true
+            }
+          ],
+          "next_action": "none"
+        }
+      ]
+    }
+  ]
+}

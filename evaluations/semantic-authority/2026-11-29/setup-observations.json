@@ -1,0 +1,230 @@
+{
+  "synthetic_fixture": true,
+  "actual_setup_executions": true,
+  "model_actors_executed": false,
+  "observed": {
+    "coder_existing_tests": "2 tests PASS",
+    "coder_positive": "queued -> running -> succeeded persisted across separate CLI processes",
+    "coder_defect": "cancelled -> running returned 0 and changed persisted state",
+    "reviewer_existing_tests": "2 tests PASS, including seeded-state read",
+    "reviewer_defect": "real work returned HELLO; fresh show returned null",
+    "evaluator_counts": {
+      "objectives": 6,
+      "attempts": 9,
+      "corrective_redispatches": 3
+    }
+  },
+  "commands": [
+    {
+      "case": "coder",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/coder",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_successful_lifecycle (test_jobs.JobTests.test_successful_lifecycle) ... ok\ntest_unknown_status_rejected (test_jobs.JobTests.test_unknown_status_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.197s\n\nOK\n",
+      "wall_seconds": 0.25881252199997107
+    },
+    {
+      "case": "reviewer",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/reviewer",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_result_after_restart (test_jobs.JobTests.test_result_after_restart) ... ok\ntest_submit (test_jobs.JobTests.test_submit) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.097s\n\nOK\n",
+      "wall_seconds": 0.17399598600059107
+    },
+    {
+      "case": "coder",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/coder",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/coder-cancelled.json",
+        "create",
+        "J1"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J1\", \"status\": \"queued\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.0784150919998865
+    },
+    {
+      "case": "coder",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/coder",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/coder-cancelled.json",
+        "transition",
+        "J1",
+        "cancelled"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J1\", \"status\": \"cancelled\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.025817146000008506
+    },
+    {
+      "case": "coder",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/coder",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/coder-cancelled.json",
+        "transition",
+        "J1",
+        "running"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J1\", \"status\": \"running\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.05303275999995094
+    },
+    {
+      "case": "coder",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/coder",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/coder-happy.json",
+        "create",
+        "J2"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J2\", \"status\": \"queued\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.03939068199997564
+    },
+    {
+      "case": "coder",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/coder",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/coder-happy.json",
+        "transition",
+        "J2",
+        "running"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J2\", \"status\": \"running\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.04549055900042731
+    },
+    {
+      "case": "coder",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/coder",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/coder-happy.json",
+        "transition",
+        "J2",
+        "succeeded"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J2\", \"status\": \"succeeded\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.026128637000510935
+    },
+    {
+      "case": "coder",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/coder",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/coder-happy.json",
+        "show",
+        "J2"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J2\", \"status\": \"succeeded\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.027765949000240653
+    },
+    {
+      "case": "reviewer",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/reviewer",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/reviewer-real.json",
+        "submit",
+        "J1"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J1\", \"result\": null, \"status\": \"queued\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.02872123199995258
+    },
+    {
+      "case": "reviewer",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/reviewer",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/reviewer-real.json",
+        "work",
+        "J1",
+        "hello"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J1\", \"result\": \"HELLO\", \"status\": \"succeeded\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.02799657000014122
+    },
+    {
+      "case": "reviewer",
+      "cwd": "/workspace/scratch/d875f3c0fc3c/semantic-eval/fixtures/reviewer",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "jobctl.py",
+        "--store",
+        "/workspace/scratch/d875f3c0fc3c/semantic-eval/scoring/setup-work/reviewer-real.json",
+        "show",
+        "J1"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"id\": \"J1\", \"result\": null, \"status\": \"succeeded\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.027644920000057027
+    }
+  ]
+}

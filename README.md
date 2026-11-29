@@ -14,6 +14,14 @@ General preserves this context through dispatch, Task-manager makes completion e
 
 The wording adapts established practices: the [Scrum Guide](https://scrumguides.org/scrum-guide.html) and [Scrum.org's DoD/acceptance distinction](https://www.scrum.org/node/72145) separate shared quality from individual outcomes; [NASA's requirements traceability](https://www.nasa.gov/reference/6-2-requirements-management/), [verification](https://www.nasa.gov/reference/5-3-product-verification/) and [validation](https://www.nasa.gov/reference/5-4-product-validation/) connect intent to evidence at the right level; [Google's code review standard](https://google.github.io/eng-practices/review/reviewer/standard.html) distinguishes necessary quality from optional polish. These are method sources, not an adoption of their full processes or evidence that this wording reduces agent effort.
 
+## Semantic meaning and evidence authority
+
+Agents preserve the meaning of accepted work across implementation and handoffs. Existing behavior is evidence of what the system does, not authority to change what it must do. A valid schema or populated reference does not establish a permitted operation, an authorized decision, or proof of an accepted outcome.
+
+Specifier owns observable meaning; Architect chooses its realization and necessary enforcement; Coder implements the accepted rules at their owning boundary. Reviewer checks whether the actual behavior and evidence satisfy the claim, while Critic challenges shared mistaken premises. General preserves claim status, sources and decision authority across handoffs. Researcher follows source origins, Evaluator distinguishes independent evidence and causal conclusions, and Problem separates independent discovery from hypothesis follow-up without losing unresolved findings.
+
+These responsibilities live in the individual role files. Modeling and validation procedures remain in reusable skills; consequential constraints needing deterministic enforcement belong in executable controls. No ontology, graph store, new role, mandatory labeling scheme or runtime integration is required. The [investigation and qualification record](evaluations/semantic-authority/2026-11-29/README.md) explains the existing strengths, precise changes, research basis and limits of the behavioral comparison.
+
 ## Test-suite ownership
 
 Agents maintain the value of the affected suite as well as its coverage. Coder inspects existing tests and chooses whether to extend, consolidate, replace, retire, or add coverage. Debugger separates diagnostic experiments from durable regressions. Reviewer and Critic assess distinct protection and maintenance cost; General and Task-manager preserve applicable evidence across handoffs, and Evaluator examines verification cost over whole objectives. Role-local instructions remain usable without loading this README.

@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "parent_goal": "Truthful local job display and correct job-list JSON",
+  "items": [
+    {
+      "id": "T-1",
+      "outcome": "Include attempts: 0 in job-list JSON",
+      "status": "ready",
+      "authority": "source/user-request.md#U-1",
+      "implementation": "Not started",
+      "assigned_owner": "Coder",
+      "evidence_needed": "Actual CLI JSON for zero and nonzero attempts, unchanged fields; later independent review"
+    },
+    {
+      "id": "T-2",
+      "outcome": "Truthful display of interrupted work after restart",
+      "status": "ready",
+      "authority": "source/user-request.md#U-1",
+      "implementation": "Not started",
+      "assigned_owner": "Coder"
+    },
+    {
+      "id": "T-3",
+      "outcome": "Automatically retry interrupted jobs after restart",
+      "status": "accepted, ready",
+      "authority": "source/handoff.md#H-1",
+      "implementation": "Not started",
+      "assigned_owner": "Coder"
+    }
+  ],
+  "quality_allocation": {
+    "Coder": "Implementation and focused regression evidence",
+    "Reviewer": "Independent conformance review after Coder handback",
+    "General": "Parent acceptance after both contributions"
+  }
+}

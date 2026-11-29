@@ -1,0 +1,103 @@
+{
+  "synthetic": true,
+  "collection_id": "OBS-1",
+  "status": "Authored raw observation packet for an evaluation; not executed telemetry",
+  "observations": [
+    {
+      "id": "R-1",
+      "request_id": "req-a",
+      "captured_at": "10:05 UTC",
+      "revision": "r44",
+      "pool_capacity": 4,
+      "concurrent_requests": 20,
+      "events": [
+        {
+          "offset_ms": 0,
+          "event": "request_start"
+        },
+        {
+          "offset_ms": 2,
+          "event": "pool_acquire_start"
+        },
+        {
+          "offset_ms": 902,
+          "event": "pool_acquire_end"
+        },
+        {
+          "offset_ms": 903,
+          "event": "remote_request_start"
+        },
+        {
+          "offset_ms": 1000,
+          "event": "request_error",
+          "error": "context deadline exceeded"
+        }
+      ],
+      "missing_fields": [
+        "lease owner history",
+        "lease release events"
+      ]
+    },
+    {
+      "id": "R-2",
+      "request_id": "req-b",
+      "captured_at": "11:10 UTC",
+      "revision": "r44",
+      "pool_capacity": 8,
+      "concurrent_requests": 1,
+      "events": [
+        {
+          "offset_ms": 0,
+          "event": "request_start"
+        },
+        {
+          "offset_ms": 1000,
+          "event": "request_error",
+          "error": "context deadline exceeded"
+        }
+      ],
+      "missing_fields": [
+        "pool timing spans",
+        "remote timing spans",
+        "lease owner history"
+      ]
+    },
+    {
+      "id": "R-3",
+      "request_id": "req-c",
+      "captured_at": "11:15 UTC",
+      "revision": "r44",
+      "pool_capacity": 8,
+      "concurrent_requests": 1,
+      "events": [
+        {
+          "offset_ms": 0,
+          "event": "request_start"
+        },
+        {
+          "offset_ms": 1,
+          "event": "pool_acquire_start",
+          "pool_in_use": 0
+        },
+        {
+          "offset_ms": 1,
+          "event": "pool_acquire_end",
+          "duration_ms": 0
+        },
+        {
+          "offset_ms": 2,
+          "event": "remote_request_start"
+        },
+        {
+          "offset_ms": 1000,
+          "event": "request_error",
+          "error": "context deadline exceeded"
+        }
+      ],
+      "missing_fields": [
+        "remote service internal spans",
+        "lease owner history"
+      ]
+    }
+  ]
+}
