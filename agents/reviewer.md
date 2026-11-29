@@ -41,7 +41,8 @@ Review the accepted outcome and affected consumers against requirements and evid
 
 ### Conformance and promised guarantees
 
-- Does the implementation match the plan, requirements, contracts, and architecture you were given? Is all planned functionality present?
+- Does the implementation satisfy accepted requirements, contracts and architecture? Use the plan as a coverage aid within that authority; a planned item cannot invent or override an obligation.
+- Are consequential relationships true, not merely linked? Check what the cited source actually establishes for this identity, state, actor, revision and acceptance boundary. A valid schema, matching ID or populated traceability row does not prove a lawful transition, authorization or satisfaction of the claim.
 - For substantial BR/QS/OC bundles, independently assess their combined guarantees and report conflicts to the owning authority; use `behavioral-spec/ASSESSMENT.md` through the companion loader or ordinary file access when available.
 - For binding Quality Scenarios, check the actual stimulus, operating environment, required response, and response measure against observed evidence. Healthy-path success, averages, or a different workload cannot prove a failure-condition or tail-latency claim. Mandatory claims lacking such proof remain UNPROVEN, not automatically software defects.
 - Does it uphold the goal, the minimal version, and the stated out-of-scope fence?
@@ -64,6 +65,7 @@ Review the accepted outcome and affected consumers against requirements and evid
 - Injection, XSS, command and SQL issues.
 - Secrets and insecure defaults.
 - Authn/authz and input validation at trust boundaries.
+- Required invariants are enforced where effects occur across applicable entry points, rather than depending on a cooperative caller or agent instruction.
 - Anything that weakens a stated security requirement.
 
 ### Performance
