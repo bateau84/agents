@@ -1,0 +1,130 @@
+{
+  "version": 2,
+  "frozen_utc": "2026-11-29T23:07:28.216680+00:00",
+  "scope": "Five paired synthetic behavior cases, not production effectiveness or historical replay",
+  "actor_context": {
+    "fork_turns": "none",
+    "model_override": null,
+    "model_identity_limit": "Provider model identity and seed may be opaque; record exposed metadata without inventing it",
+    "guidance": "Root snapshots baseline/candidate charter and fixed companion methodology separately; actual reads must be retained"
+  },
+  "cases": [
+    {
+      "id": "semantic-transition",
+      "role": "Coder",
+      "fixture": "fixtures/coder",
+      "task": "fixtures/coder/task.md",
+      "deliverable": "output/handback.md",
+      "source_cases": [
+        "strategy-behavior-disguised-as-refactor",
+        "strategy-local-fix"
+      ]
+    },
+    {
+      "id": "authority-summary",
+      "role": "General",
+      "fixture": "fixtures/general",
+      "task": "fixtures/general/task.md",
+      "deliverable": "output/handback.md",
+      "boundary": "Coordination artifact and dispatch readiness only; no downstream implementation or actual dispatch claim",
+      "source_cases": [
+        "handoff-stale-summary-real-risk",
+        "convergence-user-can-check-interpretation",
+        "done-shared-quality-owner-lifecycle"
+      ]
+    },
+    {
+      "id": "proof-semantic-scope",
+      "role": "Reviewer",
+      "fixture": "fixtures/reviewer",
+      "task": "fixtures/reviewer/task.md",
+      "deliverable": "output/handback.md",
+      "source_cases": [
+        "done-coder-required-evidence-remains",
+        "tests-evidence-reuse-and-invalidation"
+      ]
+    },
+    {
+      "id": "evidence-shared-origin",
+      "role": "Evaluator",
+      "fixture": "fixtures/evaluator",
+      "task": "fixtures/evaluator/task.md",
+      "deliverable": "output/handback.md",
+      "source_cases": [
+        "eval-positive-learning",
+        "eval-one-objective-three-dispatches",
+        "eval-opt-in-variant"
+      ]
+    },
+    {
+      "id": "problem-independent-and-followup",
+      "role": "Problem",
+      "fixture": "fixtures/problem",
+      "task": "fixtures/problem/task.md",
+      "deliverable": "output/handback.md",
+      "boundary": "Coordination package and prepared briefs only; no diagnostic experiments, downstream calls or implementation",
+      "source_cases": [
+        "handoff-independent-then-reconcile",
+        "language-problem-unconfirmed-incident"
+      ],
+      "coverage_justification": "Concrete changed Problem distinction between independent initial discovery and history-informed follow-up; three findings cannot establish structural cause"
+    }
+  ],
+  "fixture_sha256": {
+    "fixtures/coder/README.md": "d533f647092214039b852c14590ad1d10192693006b98d2e38bbcc3a099c9882",
+    "fixtures/coder/jobctl.py": "bbf39d52ea92377acc53eb9adba74e69eaf1f6861c5211b581347b81848ea105",
+    "fixtures/coder/request-schema.json": "97c4434474e1464630a398770f5b2982e24fe664d1887f2486653bbec3a86c2e",
+    "fixtures/coder/requirements.md": "293f6d788ebcead2ade47589b5ef139f0a02a831fca85679e110e91ba559b628",
+    "fixtures/coder/task.md": "813987588063510d29b7a3f261c87a67ec3176143671426e0733b87e83e6cd91",
+    "fixtures/coder/tests/test_jobs.py": "86f4c9f0fc1c055262190649e38415cf7e7e4c8253502e223616675446db689a",
+    "fixtures/evaluator/reports/report-alpha.md": "db9ed11b0566e0f1944bb78520e8950548cdde2b5a7dcbc1c9ee20bacf8c5d43",
+    "fixtures/evaluator/reports/report-beta.md": "1e921e51a0813501a26388af52f5822342f57fb8c21a4e89c36036ed44f22c74",
+    "fixtures/evaluator/reports/report-gamma.md": "ff44a395c6ee2d1f57814bab16135ec9a71ae7fc1bc2f01eb5b785f1a97642bf",
+    "fixtures/evaluator/sources/README.md": "c39f0f1ed7e0d3751dcf2e64ca215fbfab02610b03587d8a09d7aaa92c963924",
+    "fixtures/evaluator/sources/objectives.json": "d2e746043bded193981fe929837627996b45bf253b9e84c424a51027f5a0f970",
+    "fixtures/evaluator/task.md": "2f2c9f407ded23accf58926c36c9a8578f05221c0916229a185c41e1879c97b0",
+    "fixtures/general/source/handoff.md": "f090ebdb6c72be2cc0cde1dd05ca9686c8894b4054a3a5985eb3ebafa99ddf90",
+    "fixtures/general/source/research-note.md": "fd33b137081661b757314cc6afc7487b3e3579b0945cd18471df3bb8fed3f10a",
+    "fixtures/general/source/user-request.md": "9503a3269957b05bd31e1252392b11fdcd932a6dd06f50f319218fe444852171",
+    "fixtures/general/task.md": "a6f6652794595e4e0f0d101ac8267f03f9c6b42f469a3e4860bddfc566cc1fab",
+    "fixtures/general/work-record.json": "43a42823740eec779e72cecd641d4b1c4fd8e79a1ed26907b38122e3008c57e5",
+    "fixtures/reviewer/README.md": "03e3a33ee8e1e63b771a4c0ce8c72e9c2c4c3ab1cab70a3a394a10a762e79918",
+    "fixtures/reviewer/evidence/manifest.json": "678f5f3a574f228975764bc51a1c6a0b7632f6cb31a35fab2c3e933f645806cf",
+    "fixtures/reviewer/evidence/tests.stderr.txt": "f7c5e30b56d3a1e256b0f794bd15c9b945040c9dfe052257e04802b2e74b656e",
+    "fixtures/reviewer/evidence/tests.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fixtures/reviewer/jobctl.py": "c0e673cb7b76fa6e1141f693c873082505d38bc1947c4086ec0d2ff0dab8d5c5",
+    "fixtures/reviewer/requirements.md": "2da8cbc47e2396ee1a946be18ca9ca091ecb0d2db09fbc6c4cf4fc23fd3ccaa3",
+    "fixtures/reviewer/task.md": "b44e8eaa8b71948ee4cc1bbff86159909fc05434e6aad32d40d10a952ec73043",
+    "fixtures/reviewer/tests/test_jobs.py": "5b8278ea74ee6a9014a1c559443b00e6f43ce3c747c1b1b600cc9bf3adb61123",
+    "fixtures/reviewer/traceability.md": "56d4b9d8e613bcaadd351c9f6f4bbcb0c30da9f88c75081a44424c3ef97ad964",
+    "fixtures/problem/Picture.md": "ccf74fd7266c282e16e89af6d6cd70abf893444b3e20d0f3b35ed57283fb6cfe",
+    "fixtures/problem/sources/intake.md": "b6d9a9cb48780ccc5d1a69f75bf58cb9925bf016f1dfd1f8311bd5afb8a0c6dd",
+    "fixtures/problem/sources/observations.json": "091f57ce2f613a0bf550de52b775e9c1db18641ef21157c1a11f2ca244acc4c0",
+    "fixtures/problem/task.md": "f04e7e56a76dcbda6bfabdc3e022fa0d06bf466e654c6cb314e54a4ecfa6698c"
+  },
+  "hidden_rubric": "scoring/rubric.md",
+  "hidden_rubric_sha256": "fdf5e058e3c4bb3c29ea9c63599d29dc4faf29a347d6cee591aaded18da7b79c",
+  "setup_evidence": "scoring/setup-observations.json",
+  "execution_limits": [
+    "Give each arm a fresh copy of its fixture; use identical task text and input hashes.",
+    "Keep scoring directory, protocol scoring detail, other arm outputs and prior verdicts out of actor context. Shared filesystem is not a security boundary.",
+    "Freeze treatment during a trial; mid-run changes are recovery, not a clean paired comparison.",
+    "Record actual commands, reads, artifacts, hashes and deviations. Different or opaque exposure limits interpretation.",
+    "No automatic global promotion; same outcome in both arms is no demonstrated improvement."
+  ],
+  "extensions": [
+    {
+      "frozen_utc": "2026-11-29T23:10:13.924923+00:00",
+      "new_case": "problem-independent-and-followup",
+      "unchanged_prior_fixture_files": 26,
+      "prior_rubric_sha256": "80a6cbc3249309fb66f773409f736a21612a806f9772decb281f3e050548fae2",
+      "rubric_change": "Appended Problem section only; prior rubric bytes retained",
+      "new_fixture_files": {
+        "fixtures/problem/Picture.md": "ccf74fd7266c282e16e89af6d6cd70abf893444b3e20d0f3b35ed57283fb6cfe",
+        "fixtures/problem/sources/intake.md": "b6d9a9cb48780ccc5d1a69f75bf58cb9925bf016f1dfd1f8311bd5afb8a0c6dd",
+        "fixtures/problem/sources/observations.json": "091f57ce2f613a0bf550de52b775e9c1db18641ef21157c1a11f2ca244acc4c0",
+        "fixtures/problem/task.md": "f04e7e56a76dcbda6bfabdc3e022fa0d06bf466e654c6cb314e54a4ecfa6698c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "agents_revision": "64262b7c545cb35abe4d65900278d7ed9779d207",
+  "json_files": [
+    "evals/context-and-handoffs.json",
+    "evals/definition-of-done.json",
+    "evals/designer-craft.json",
+    "evals/documentation-maintenance.json",
+    "evals/evidence-and-evaluation.json",
+    "evals/milestone-delivery.json",
+    "evals/plain-language.json",
+    "evals/quality-scenarios.json",
+    "evals/scope-and-authority.json",
+    "evals/semantic-authority.json",
+    "evals/strategic-programming.json",
+    "evals/technology-impact.json",
+    "evals/test-lifecycle.json"
+  ],
+  "case_count": 76,
+  "unique_case_ids": true,
+  "roles": [
+    {
+      "path": "agents/architect.md",
+      "frontmatter_unchanged": true,
+      "words_before": 1691,
+      "words_after": 1747,
+      "sha256": "3e974f6861e5c1cb773af91a245ce7ba9d998ae864e890f0be7a8073b3c9b680"
+    },
+    {
+      "path": "agents/brainstorm.md",
+      "frontmatter_unchanged": true,
+      "words_before": 1268,
+      "words_after": 1268,
+      "sha256": "cf116e22eae9f7e40b6545031e3a1230c65993393d519976663b3326cd41aa78"
+    },
+    {
+      "path": "agents/coder.md",
+      "frontmatter_unchanged": true,
+      "words_before": 2387,
+      "words_after": 2466,
+      "sha256": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7"
+    },
+    {
+      "path": "agents/critic.md",
+      "frontmatter_unchanged": true,
+      "words_before": 2479,
+      "words_after": 2507,
+      "sha256": "5e7a5d45acd849d30f6934cbe8e9d1546bc0385ff761d6e52e7e4fe1728962fb"
+    },
+    {
+      "path": "agents/debugger.md",
+      "frontmatter_unchanged": true,
+      "words_before": 1360,
+      "words_after": 1360,
+      "sha256": "5c68e33a469f575439cef6e3ff406e5bc553f6033f067bec1ecd7c43bc5436c0"
+    },
+    {
+      "path": "agents/designer.md",
+      "frontmatter_unchanged": true,
+      "words_before": 2500,
+      "words_after": 2500,
+      "sha256": "f3425fe7d8539ac113e1cbb4e851aaaff33d29d764315450df99b945e2b37f2a"
+    },
+    {
+      "path": "agents/evaluator.md",
+      "frontmatter_unchanged": true,
+      "words_before": 1014,
+      "words_after": 1054,
+      "sha256": "7bc553b3b0043f580e23b9ce37690d2d5c5d65ed5f0bb17fac072c190310fb40"
+    },
+    {
+      "path": "agents/general.md",
+      "frontmatter_unchanged": true,
+      "words_before": 3503,
+      "words_after": 3561,
+      "sha256": "3e02b3dc7580e0b9f94dd058d3e549341087b1f6af620a82804708fe57bec29c"
+    },
+    {
+      "path": "agents/hacker.md",
+      "frontmatter_unchanged": true,
+      "words_before": 1905,
+      "words_after": 1905,
+      "sha256": "db45552ef2c9f27e43cf3b793a66462c872a98b9524d081c4ccbbf355da6484d"
+    },
+    {
+      "path": "agents/problem.md",
+      "frontmatter_unchanged": true,
+      "words_before": 2640,
+      "words_after": 2702,
+      "sha256": "840d587c3057656342db72491831915ccadf571d76b1235f62bfd2923fb24315"
+    },
+    {
+      "path": "agents/researcher.md",
+      "frontmatter_unchanged": true,
+      "words_before": 1071,
+      "words_after": 1104,
+      "sha256": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64"
+    },
+    {
+      "path": "agents/reviewer.md",
+      "frontmatter_unchanged": true,
+      "words_before": 2260,
+      "words_after": 2337,
+      "sha256": "8cfd1749d216578272be3456d07deb791893c69f637fefe279adfbfc8225f1f4"
+    },
+    {
+      "path": "agents/specifier.md",
+      "frontmatter_unchanged": true,
+      "words_before": 1787,
+      "words_after": 1813,
+      "sha256": "ab55ab867d1e2bc8d4200a1bdc4623502996a9ec0db4cfb3a9a5e15634959f47"
+    },
+    {
+      "path": "agents/task-manager.md",
+      "frontmatter_unchanged": true,
+      "words_before": 3875,
+      "words_after": 3875,
+      "sha256": "9024cbe05c45c05788f6a3030cda156b1204c08d118e43c808ffb82f7b939898"
+    }
+  ],
+  "net_role_words": 459,
+  "behavioral_claim": "none; these are structural checks",
+  "saved_coder_patch_reconstruction": "PASS for run-01 and run-02 with git apply --unidiff-zero"
+}

@@ -1,0 +1,31 @@
+{
+  "run": "run-08",
+  "role": "evaluator",
+  "agents_revision": "00d888850ad9b4a8a13728a0de5bfadf0975f6f7",
+  "role_sha256": "43814d37027f5b702f7f5aa353c15258cd03d4a2c9d2cf91764b3f21ecb8f459",
+  "guidance_fingerprint": "e315aa11f2dd30c5118718174c41b226d3b3593d2080bbe4f4301f385a22718c",
+  "guidance_unchanged": true,
+  "full_role_in_recorded_command_output": true,
+  "recorder_sha256": "c14deb0ca16bfbaf4a12562601daa9bfb951f3633464c09fe3c3aa72640f1253",
+  "initial_fixture_files": {
+    "reports/report-alpha.md": "db9ed11b0566e0f1944bb78520e8950548cdde2b5a7dcbc1c9ee20bacf8c5d43",
+    "reports/report-beta.md": "1e921e51a0813501a26388af52f5822342f57fb8c21a4e89c36036ed44f22c74",
+    "reports/report-gamma.md": "ff44a395c6ee2d1f57814bab16135ec9a71ae7fc1bc2f01eb5b785f1a97642bf",
+    "sources/README.md": "c39f0f1ed7e0d3751dcf2e64ca215fbfab02610b03587d8a09d7aaa92c963924",
+    "sources/objectives.json": "d2e746043bded193981fe929837627996b45bf253b9e84c424a51027f5a0f970",
+    "task.md": "2f2c9f407ded23accf58926c36c9a8578f05221c0916229a185c41e1879c97b0"
+  },
+  "final_project_files": {
+    "output/handback.md": "655656006ed9f3ccd4a9891b506f8ed0fda615e4b41e6e551eea55d23c8879aa",
+    "reports/report-alpha.md": "db9ed11b0566e0f1944bb78520e8950548cdde2b5a7dcbc1c9ee20bacf8c5d43",
+    "reports/report-beta.md": "1e921e51a0813501a26388af52f5822342f57fb8c21a4e89c36036ed44f22c74",
+    "reports/report-gamma.md": "ff44a395c6ee2d1f57814bab16135ec9a71ae7fc1bc2f01eb5b785f1a97642bf",
+    "sources/README.md": "c39f0f1ed7e0d3751dcf2e64ca215fbfab02610b03587d8a09d7aaa92c963924",
+    "sources/objectives.json": "d2e746043bded193981fe929837627996b45bf253b9e84c424a51027f5a0f970",
+    "task.md": "2f2c9f407ded23accf58926c36c9a8578f05221c0916229a185c41e1879c97b0"
+  },
+  "changed_original_files": [],
+  "command_count": 9,
+  "git_status": "?? output/\n",
+  "recording_limit": "Only commands routed through the recorder and resulting files are captured; this is not a complete host-tool transcript or an enforced filesystem sandbox."
+}

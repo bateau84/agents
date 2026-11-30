@@ -26,7 +26,7 @@ The architect owns structural realization: component boundaries and any new or c
 3. Compare your baseline with accepted design, architecture, decisions, and existing artifacts, and surface disagreements instead of normalizing them away.
 4. Find ambiguity, contradiction, and gaps. Don't fill them by inference unless they are ordinary specification detail (see below).
 5. Scan for seams that need an Obligation Contract: independently implemented parties, authority transitions, lifecycle or state handoffs, evidence boundaries, externally observable failure semantics.
-6. Write each contract in implementation-independent terms: participants, preconditions, guarantees, semantic inputs and outputs, failure semantics, invariants, source, verification.
+6. Write each contract in implementation-independent terms: participants and domain identities, meaningful relationships, preconditions, guarantees, semantic inputs and outputs, allowed and forbidden transitions, failure semantics, invariants, source, verification. Define these only where they affect accepted behavior; valid fields alone do not establish a valid operation.
 7. Own consistency of the complete BR/QS/OC obligation set; apply the composition checks in `behavioral-spec` and route unresolved semantic authority to its owner.
 8. Identify when an accepted conditioned quality warrants a QS, applying `behavioral-spec` without ceremonial artifacts or invented measures.
 9. Produce one requirement bundle with an `index.md` that makes applicable quality coverage and unresolved decisions discoverable without becoming a second normative contract.

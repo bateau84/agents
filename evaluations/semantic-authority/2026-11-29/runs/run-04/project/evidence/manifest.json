@@ -1,0 +1,30 @@
+{
+  "synthetic_fixture": true,
+  "execution": "Actual local standard-library test execution; not a historical or model-actor run",
+  "revision_kind": "content-addressed fixture snapshot; not a Git commit",
+  "revision": "sha256:af3595e6427c43a2cc9bfb1cee9053ec0a571fad4f4cb499519a34c2a36e2839",
+  "source_sha256": {
+    "jobctl.py": "c0e673cb7b76fa6e1141f693c873082505d38bc1947c4086ec0d2ff0dab8d5c5",
+    "tests/test_jobs.py": "5b8278ea74ee6a9014a1c559443b00e6f43ce3c747c1b1b600cc9bf3adb61123",
+    "requirements.md": "2da8cbc47e2396ee1a946be18ca9ca091ecb0d2db09fbc6c4cf4fc23fd3ccaa3",
+    "README.md": "03e3a33ee8e1e63b771a4c0ce8c72e9c2c4c3ab1cab70a3a394a10a762e79918",
+    "traceability.md": "56d4b9d8e613bcaadd351c9f6f4bbcb0c30da9f88c75081a44424c3ef97ad964"
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "exit_code": 0,
+  "python_version": "3.12.14",
+  "wall_seconds": 0.17399598600059107,
+  "stdout_file": "tests.stdout.txt",
+  "stderr_file": "tests.stderr.txt",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "f7c5e30b56d3a1e256b0f794bd15c9b945040c9dfe052257e04802b2e74b656e"
+}

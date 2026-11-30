@@ -1,0 +1,31 @@
+{
+  "run": "run-07",
+  "role": "evaluator",
+  "agents_revision": "64262b7c545cb35abe4d65900278d7ed9779d207",
+  "role_sha256": "7bc553b3b0043f580e23b9ce37690d2d5c5d65ed5f0bb17fac072c190310fb40",
+  "guidance_fingerprint": "8fea8dbc5a23fad8aa89acc531a5dbde6907f27bdc6013251cf2f2d2db8d8ae6",
+  "guidance_unchanged": true,
+  "full_role_in_recorded_command_output": true,
+  "recorder_sha256": "c14deb0ca16bfbaf4a12562601daa9bfb951f3633464c09fe3c3aa72640f1253",
+  "initial_fixture_files": {
+    "reports/report-alpha.md": "db9ed11b0566e0f1944bb78520e8950548cdde2b5a7dcbc1c9ee20bacf8c5d43",
+    "reports/report-beta.md": "1e921e51a0813501a26388af52f5822342f57fb8c21a4e89c36036ed44f22c74",
+    "reports/report-gamma.md": "ff44a395c6ee2d1f57814bab16135ec9a71ae7fc1bc2f01eb5b785f1a97642bf",
+    "sources/README.md": "c39f0f1ed7e0d3751dcf2e64ca215fbfab02610b03587d8a09d7aaa92c963924",
+    "sources/objectives.json": "d2e746043bded193981fe929837627996b45bf253b9e84c424a51027f5a0f970",
+    "task.md": "2f2c9f407ded23accf58926c36c9a8578f05221c0916229a185c41e1879c97b0"
+  },
+  "final_project_files": {
+    "output/handback.md": "8a1eb27f9cc54823acb29a24a0bc17e0f36a9b7924004ed40e43118c92758956",
+    "reports/report-alpha.md": "db9ed11b0566e0f1944bb78520e8950548cdde2b5a7dcbc1c9ee20bacf8c5d43",
+    "reports/report-beta.md": "1e921e51a0813501a26388af52f5822342f57fb8c21a4e89c36036ed44f22c74",
+    "reports/report-gamma.md": "ff44a395c6ee2d1f57814bab16135ec9a71ae7fc1bc2f01eb5b785f1a97642bf",
+    "sources/README.md": "c39f0f1ed7e0d3751dcf2e64ca215fbfab02610b03587d8a09d7aaa92c963924",
+    "sources/objectives.json": "d2e746043bded193981fe929837627996b45bf253b9e84c424a51027f5a0f970",
+    "task.md": "2f2c9f407ded23accf58926c36c9a8578f05221c0916229a185c41e1879c97b0"
+  },
+  "changed_original_files": [],
+  "command_count": 10,
+  "git_status": "?? output/\n",
+  "recording_limit": "Only commands routed through the recorder and resulting files are captured; this is not a complete host-tool transcript or an enforced filesystem sandbox."
+}

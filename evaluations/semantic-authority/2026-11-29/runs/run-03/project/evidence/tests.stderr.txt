@@ -1,0 +1,7 @@
+test_result_after_restart (test_jobs.JobTests.test_result_after_restart) ... ok
+test_submit (test_jobs.JobTests.test_submit) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.097s
+
+OK

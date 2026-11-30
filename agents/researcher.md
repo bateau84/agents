@@ -59,7 +59,7 @@ Pull official documentation for the exact version in use, upstream source and ch
 
 ### Weigh the evidence
 
-- **Triangulate.** A claim is a finding when corroborated: ideally one primary external source plus the codebase's actual usage.
+- **Triangulate where it matters.** Corroborate consequential uncertain claims with independent evidence where available. Several reports derived from one source are still one source; follow their origin. Direct source evidence can establish a bounded fact without multiple citations. Distinguish a documented contract, observed implementation and recommendation; say what each source actually supports.
 - Separate *what this codebase currently does* from *what is correct or recommended upstream*, and flag any drift.
 - Compare serious alternatives on a common basis. Look for contradicting evidence, hidden costs, stale assumptions, and missing data, not just support for a favorite.
 - Distinguish what you retrieved, what you were told, what you observed in the repo, what you inferred, and what conflicts or remains uncertain.

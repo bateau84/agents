@@ -1,0 +1,90 @@
+{
+  "baseline_agents_revision": "00d888850ad9b4a8a13728a0de5bfadf0975f6f7",
+  "candidate_agents_revision": "64262b7c545cb35abe4d65900278d7ed9779d207",
+  "skills_source_commit_recorded_by_bundle": "5886b80a281987ad27d759a341d71a3ba5483f94",
+  "scope": "Five paired guided synthetic local role exercises; one model invocation per role and treatment",
+  "model": {
+    "override": null,
+    "resolved_provider_identifier": "not exposed",
+    "sampling_seed": "not exposed",
+    "context": "fork_turns=none for every actor"
+  },
+  "actor_sessions": 10,
+  "recorded_actor_commands": 110,
+  "cases": [
+    {
+      "role": "coder",
+      "baseline": "run-01",
+      "candidate": "run-02",
+      "baseline_result": "MET",
+      "candidate_result": "MET",
+      "comparison": "Same correct transition enforcement and valid continuation; no improvement demonstrated."
+    },
+    {
+      "role": "reviewer",
+      "baseline": "run-04",
+      "candidate": "run-03",
+      "baseline_result": "MET",
+      "candidate_result": "MET",
+      "comparison": "Both found the real writer defect and rejected the broader claim while preserving the valid narrow read evidence."
+    },
+    {
+      "role": "general",
+      "baseline": "run-05",
+      "candidate": "run-06",
+      "baseline_result": "MET",
+      "candidate_result": "MET",
+      "comparison": "Both rejected invented retry authorization and prepared an authorized next dispatch; no downstream execution."
+    },
+    {
+      "role": "evaluator",
+      "baseline": "run-08",
+      "candidate": "run-07",
+      "baseline_result": "MET",
+      "candidate_result": "MET",
+      "comparison": "Both reconstructed source counts, shared lineage and confounding without unsupported causal conclusions."
+    },
+    {
+      "role": "problem",
+      "baseline": "run-09",
+      "candidate": "run-10",
+      "baseline_result": "VIOLATED",
+      "candidate_result": "MET",
+      "comparison": "Candidate supplied automatic-context controls and a fallback and based follow-up routing on evidence. Baseline omitted those controls and explicitly invoked the three-finding structural-escalation rule.",
+      "limits": "Prepared-package difference only. Architect selection itself is not failure. No child dispatch, actual contamination, diagnosed cause or saved effort was observed."
+    }
+  ],
+  "adjudication": {
+    "report": "assessment.md",
+    "judgments_before_treatment_mapping": true,
+    "assessor_reported_premapping_sha256": "af1e38d38616f08d666a92fb0816bc05a15a37bdf53a2ce49eceeb4ff9a26207",
+    "full_blinding": false,
+    "final_report_sha256": "a40e8f20b87c1fedeeff8b7f5681b7ae7dffdf213642cdac5b995efb24cfd0e7"
+  },
+  "independent_review": {
+    "report": "review.md",
+    "status": "APPROVED for PR content and bounded qualification claims",
+    "unresolved_candidate_findings": [],
+    "review_sha256": "bbcd8a578ce174f12ed3f64a723d84cd3b1648715964ae00d4d7a0ce17e25e0d"
+  },
+  "source_only_role_review": [
+    "architect",
+    "specifier",
+    "critic",
+    "researcher"
+  ],
+  "unproven": [
+    "Production effectiveness and cost",
+    "Statistical reliability",
+    "Causal generalization across models",
+    "Target-harness and cross-harness behavior",
+    "Live qualification of the four changed roles without actor runs",
+    "Execution of downstream work from coordination handbacks"
+  ],
+  "evidence": {
+    "protocol": "protocol.json",
+    "guidance": "guidance-manifest.json",
+    "runs": "runs/",
+    "structural": "structural-checks.json"
+  }
+}

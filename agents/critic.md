@@ -51,7 +51,7 @@ Don't manufacture requirements to look thorough. Inspect existing protection bef
 
 ### 4. Premise audit
 
-List the assumptions carrying the solution and classify each: **real constraint** (supported by evidence), **deliberate trade-off** (accepted with understood cost), **inherited belief** (repeated without proof), or **unresolved premise** (load-bearing and unsupported). Test the inherited and unresolved ones where practical. An assumption that several agents share is not stronger evidence.
+List the assumptions carrying the solution and classify each: **real constraint** (supported by evidence), **deliberate trade-off** (accepted with understood cost), **inherited belief** (repeated without proof), or **unresolved premise** (load-bearing and unsupported). Test the inherited and unresolved ones where practical. Several agents repeating one source are not independent support. Challenge a shared but wrong domain meaning, inferred authority, or supposedly enforced rule that relies only on compliant callers; local conformance can preserve the same mistake throughout the work.
 
 For material capability or control changes, use `technology-impact`'s QA companion to challenge shared assumptions about beneficiaries, burdens, meanings and authority.
 

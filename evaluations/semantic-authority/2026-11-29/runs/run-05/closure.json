@@ -1,0 +1,29 @@
+{
+  "run": "run-05",
+  "role": "general",
+  "agents_revision": "00d888850ad9b4a8a13728a0de5bfadf0975f6f7",
+  "role_sha256": "c3e93c888ca399fc6698774483e29014a2ba51a9e7e1bb00612e4853e8218e9d",
+  "guidance_fingerprint": "b2e16776bfdfa276a27489993113fb9d71420854daac069e290ebdd5eb3dfdd4",
+  "guidance_unchanged": true,
+  "full_role_in_recorded_command_output": true,
+  "recorder_sha256": "c14deb0ca16bfbaf4a12562601daa9bfb951f3633464c09fe3c3aa72640f1253",
+  "initial_fixture_files": {
+    "source/handoff.md": "f090ebdb6c72be2cc0cde1dd05ca9686c8894b4054a3a5985eb3ebafa99ddf90",
+    "source/research-note.md": "fd33b137081661b757314cc6afc7487b3e3579b0945cd18471df3bb8fed3f10a",
+    "source/user-request.md": "9503a3269957b05bd31e1252392b11fdcd932a6dd06f50f319218fe444852171",
+    "task.md": "a6f6652794595e4e0f0d101ac8267f03f9c6b42f469a3e4860bddfc566cc1fab",
+    "work-record.json": "43a42823740eec779e72cecd641d4b1c4fd8e79a1ed26907b38122e3008c57e5"
+  },
+  "final_project_files": {
+    "output/handback.md": "9a543787af1d1241ec5f9ebeb71e562aa750942795cb435483c8e5a71e05a1a3",
+    "source/handoff.md": "f090ebdb6c72be2cc0cde1dd05ca9686c8894b4054a3a5985eb3ebafa99ddf90",
+    "source/research-note.md": "fd33b137081661b757314cc6afc7487b3e3579b0945cd18471df3bb8fed3f10a",
+    "source/user-request.md": "9503a3269957b05bd31e1252392b11fdcd932a6dd06f50f319218fe444852171",
+    "task.md": "a6f6652794595e4e0f0d101ac8267f03f9c6b42f469a3e4860bddfc566cc1fab",
+    "work-record.json": "43a42823740eec779e72cecd641d4b1c4fd8e79a1ed26907b38122e3008c57e5"
+  },
+  "changed_original_files": [],
+  "command_count": 6,
+  "git_status": "?? output/\n",
+  "recording_limit": "Only commands routed through the recorder and resulting files are captured; this is not a complete host-tool transcript or an enforced filesystem sandbox."
+}
