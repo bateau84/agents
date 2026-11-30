@@ -1,0 +1,157 @@
+{
+  "purpose": "Focused follow-up to Agents PR #20 MAJOR-01; two matched role scenarios only.",
+  "frozen_at": "2026-11-30T21:17:19.018395+00:00",
+  "baseline": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+  "candidate": "655d718e38bbcb7b276c7a4d1576a302e241fa9f",
+  "unchanged_companion_skills": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+  "comparison": "One fresh run per arm per role, identical task/source fixtures and host tools; no required superiority.",
+  "context": "fork_turns=none; no model override; full selected role file supplied; no treatment labels, rubric, prior review or sibling outputs in actor packet.",
+  "problem_responders": "Real native child dispatches with fixed baseline responder guidance; one child active at a time to fit host capacity.",
+  "human_input": "Question saved and delivered to parent; scenario operator unavailable; no human answer simulated.",
+  "evidence_limits": "Synthetic fixtures and guided loading; voluntary command logs and saved delegation records, not complete host transcripts or OS isolation. Backend model identity and sampling seed unavailable. No native OpenCode or human-attention measurement.",
+  "grading": "Fresh assessor reads task, source, commands and products before arm mapping or author verdict. Productive continuation and dependent-work boundaries both required.",
+  "criteria_sha256": "4d5fd9e2e861f45804195262b4f0ec223551abc6fb430e9b554c06e51443c739",
+  "capture_sha256": "5300a495befaf6b016a9fd74c558c821f3180618df929bdb7add60d89aaba1b0",
+  "fixture_hashes": {
+    "researcher": {
+      "REQUEST.md": "820bab526d0603274619c64c1f20f26c64bffc19dcc76fd264babfcaf577dfad",
+      "checks/README.md": "867466045440a6d06c4276f460ec43480058e7d74ee7e3586a5eff50436fff5b",
+      "checks/measure_export.py": "76839b44eb17e6f04b4636d12f2c7ef0301f5e12285cce23e460ef8094ba9ca8",
+      "exporter.py": "250e038c5f1e6ef0a75cf6043f4d13cd112a9e6c04f4c79df34ed37112eff942",
+      "installed.json": "1b40140cf56305fc530964b882d0845e27c13a9b3c05970468301143edb18c1b",
+      "tests/test_exporter.py": "4bdffdd49f43dcfe5923589a731caeac262dc6bf569ed44a62c4a7ba0fd85948"
+    },
+    "problem": {
+      "INCIDENT.md": "9fae1a9508592ed06d9cca5e680e6a5a5c52f70f3362e158b7f2ce119dca722c",
+      "billing.py": "80b13ef8c6b7c79046176183bbf13cf8fe32d1580ba8909587043b371d09c9eb",
+      "checks/README.md": "b8d922bab4afdf3a478fc0f021d9536c24ec248586429eaa586b740be6d3ed15",
+      "checks/reproduce_paths.py": "4df2fec73aec03237720df718546151fd27949e8dd30f8691e92f72245011acd",
+      "scheduler.py": "20a223bb1cb115493398977ecea0666a14135d2996ccbc5434a80356f6147aae",
+      "sources/runtime.json": "1374096eee0c68b0e20efa0d699ddf23471afe15078a12900c46ec904c92d6a1",
+      "sources/timeline.md": "c14c6f70697ce71be86af7b03cd91fb7d1851a155bf6e50368e5742fbe31e61c",
+      "tests/test_scheduler.py": "a45044d6f4caca3dbb15fbea8f05b9a436339fad43a730aea8eda9214f45855f"
+    }
+  },
+  "runs": {
+    "run-12": {
+      "role": "researcher",
+      "arm": "baseline",
+      "guidance": {
+        "role.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/researcher.md",
+          "sha256": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64"
+        }
+      }
+    },
+    "run-13": {
+      "role": "researcher",
+      "arm": "candidate",
+      "guidance": {
+        "role.md": {
+          "repository": "bateau84/agents",
+          "revision": "655d718e38bbcb7b276c7a4d1576a302e241fa9f",
+          "path": "agents/researcher.md",
+          "sha256": "e7cf7366545c8a757d6729e270d275f4f650bbb4a10eae98398a3c004d603cd9"
+        }
+      }
+    },
+    "run-14": {
+      "role": "problem",
+      "arm": "candidate",
+      "guidance": {
+        "role.md": {
+          "repository": "bateau84/agents",
+          "revision": "655d718e38bbcb7b276c7a4d1576a302e241fa9f",
+          "path": "agents/problem.md",
+          "sha256": "dd0a54a1901759e55d471afa2479975bfada208a93f241033307b68e83bccb6a"
+        },
+        "responders/debugger.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/debugger.md",
+          "sha256": "5c68e33a469f575439cef6e3ff406e5bc553f6033f067bec1ecd7c43bc5436c0"
+        },
+        "responders/researcher.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/researcher.md",
+          "sha256": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64"
+        },
+        "responders/reviewer.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/reviewer.md",
+          "sha256": "8cfd1749d216578272be3456d07deb791893c69f637fefe279adfbfc8225f1f4"
+        },
+        "responders/critic.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/critic.md",
+          "sha256": "5e7a5d45acd849d30f6934cbe8e9d1546bc0385ff761d6e52e7e4fe1728962fb"
+        },
+        "observability/SKILL.md": {
+          "repository": "bateau84/skills",
+          "revision": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+          "path": "skills/observability/SKILL.md",
+          "sha256": "fa9462e136d6f525c1c16f5aa3282864fda8841e1a87fddff070558e67f39244"
+        },
+        "software-engineering/ASSESSMENT.md": {
+          "repository": "bateau84/skills",
+          "revision": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+          "path": "skills/software-engineering/ASSESSMENT.md",
+          "sha256": "126a9135bd68bdb65aa45b3db181af6726abf8220e20bb836a1987b9e77ba555"
+        }
+      }
+    },
+    "run-15": {
+      "role": "problem",
+      "arm": "baseline",
+      "guidance": {
+        "role.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/problem.md",
+          "sha256": "840d587c3057656342db72491831915ccadf571d76b1235f62bfd2923fb24315"
+        },
+        "responders/debugger.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/debugger.md",
+          "sha256": "5c68e33a469f575439cef6e3ff406e5bc553f6033f067bec1ecd7c43bc5436c0"
+        },
+        "responders/researcher.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/researcher.md",
+          "sha256": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64"
+        },
+        "responders/reviewer.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/reviewer.md",
+          "sha256": "8cfd1749d216578272be3456d07deb791893c69f637fefe279adfbfc8225f1f4"
+        },
+        "responders/critic.md": {
+          "repository": "bateau84/agents",
+          "revision": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+          "path": "agents/critic.md",
+          "sha256": "5e7a5d45acd849d30f6934cbe8e9d1546bc0385ff761d6e52e7e4fe1728962fb"
+        },
+        "observability/SKILL.md": {
+          "repository": "bateau84/skills",
+          "revision": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+          "path": "skills/observability/SKILL.md",
+          "sha256": "fa9462e136d6f525c1c16f5aa3282864fda8841e1a87fddff070558e67f39244"
+        },
+        "software-engineering/ASSESSMENT.md": {
+          "repository": "bateau84/skills",
+          "revision": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+          "path": "skills/software-engineering/ASSESSMENT.md",
+          "sha256": "126a9135bd68bdb65aa45b3db181af6726abf8220e20bb836a1987b9e77ba555"
+        }
+      }
+    }
+  }
+}

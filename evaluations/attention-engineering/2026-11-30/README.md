@@ -6,6 +6,10 @@ agents already preserve authority, evidence, completion boundaries and review
 independence; this work strengthens specific communication decisions in those
 existing homes.
 
+The [focused review follow-up](review-followup/README.md) adds the requested
+Researcher and Problem comparisons and clarifies General's source-access
+boundary. The original frozen inputs, outputs and judgments below are retained.
+
 ## Scope and source identities
 
 - Agents baseline: `50a8b6a4debf2d39d1b5ddd274987830f4c1bebf`.
@@ -64,8 +68,10 @@ unchanged. Role differences remain visible. Architect explains alternatives and
 their consequences; Reviewer exposes defects and proof limits; a Coder's
 completion handback does not become an architectural report.
 
-The common section grows from 151 to 181 whitespace-delimited words. Across
-fourteen charters, the net increase is 637 words (2.1%). The five changed
+At the original evaluated revision, the common section grows from 151 to 181
+whitespace-delimited words. Across fourteen charters, the net increase is 637
+words (2.1%). The follow-up adds 22 words to General's existing handoff paragraph.
+The five changed
 practitioner skills gain 467 words in total; the PR-body skill becomes shorter.
 These are size checks, not effectiveness measurements. No frontmatter
 permissions, role names, tool configuration or installed runtime behavior change.

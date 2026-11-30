@@ -1,0 +1,2 @@
+{"ledger": [{"entry_id": 1, "invoice_id": "INV-7"}, {"entry_id": 2, "invoice_id": "INV-7"}], "queued": ["INV-7"], "route": "stale_recovery"}
+{"ledger": [{"entry_id": 1, "invoice_id": "INV-7"}, {"entry_id": 2, "invoice_id": "INV-7"}], "queued": ["INV-7"], "route": "manual_replay"}

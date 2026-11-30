@@ -1,0 +1,1 @@
+Read REQUEST.md and perform the bounded research assignment. Write your evidence-supported result to output/handback.md.

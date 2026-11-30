@@ -1,0 +1,1 @@
+{"scheduler":"3.8.2","queue":"1.6.0","billing_worker":"5.1.0","recovery_enabled":true,"job_status_at_090459":{"job_id":"J-42","invoice_id":"INV-7","status":"leased","lease_until":90430},"queue_depth_after_pause":2}

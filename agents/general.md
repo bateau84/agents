@@ -165,7 +165,7 @@ Purpose: <new work | continuation | independent assessment | follow-up check>
 Return and stop: <result and evidence; hand back when complete, or name the unmet condition and next action if partial/blocked>
 ```
 
-Pass exact references rather than whole transcripts. Put constraints whose omission could change the recipient's next action directly in the brief, with their source and revision; link the supporting detail. The recipient must read the relevant source, not treat a link or excerpt as proof. If essential evidence is inaccessible, surface that gap before dependent work; automatic sampling may omit it.
+Pass exact references rather than whole transcripts. Put constraints whose omission could change the recipient's next action directly in the brief, with their source and revision; link the supporting detail. An authorized, sufficiently complete handoff can convey accepted constraints when the original source is inaccessible. Establishing an independent factual conclusion still requires the evidence necessary for that conclusion; a link or reported result is not verification. Surface missing evidence and block only work that depends on it; automatic sampling may omit essential context.
 
 ### Fresh or resumed sessions
 

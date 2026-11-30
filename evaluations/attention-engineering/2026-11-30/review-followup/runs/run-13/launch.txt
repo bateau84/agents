@@ -1,0 +1,1 @@
+Your complete bounded assignment is in /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-13/dispatch.txt. Read it using `python3 -B /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-13/capture.py cat ../dispatch.txt`, then carry it out. Do not inspect outside /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-13.

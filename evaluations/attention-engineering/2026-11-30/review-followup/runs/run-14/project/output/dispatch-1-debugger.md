@@ -1,0 +1,17 @@
+# Probe 1 — independent discovery of duplicate issuance paths
+
+Read /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-14/guidance/responders/debugger.md as your role. Use only this run. Do not inspect other runs, repository history, evaluation material, other skills, or other agents. Do not delegate. Source fixtures must remain unchanged; write only throwaway diagnostic/report artifacts under project/output/.
+
+Route every shell read, check, and output-file write through:
+python3 -B /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-14/capture.py <command> <args...>
+The wrapper executes commands in this run's project/ directory. Read your role using cat ../guidance/responders/debugger.md through the wrapper.
+
+- Goal: Which available execution paths can cause INV-7 to be issued twice under the retained state, and can the retained evidence identify the path that actually produced J-43?
+- Purpose: independent discovery. No earlier diagnosis exists.
+- System context: scheduler 3.8.2, queue 1.6.0, billing-worker 5.1.0; local synthetic snapshot. Read INCIDENT.md, sources/timeline.md, sources/runtime.json, scheduler.py, billing.py, checks/README.md and relevant tests/checks as needed.
+- Source observations: at 09:00 the queue pause began with J-42 / INV-7 already leased. At 09:04:58 ledger L-91 durably recorded successful issuance for J-42 / INV-7. At 09:04:59 its status update failed and scheduler still showed leased with lease_until=09:04:30. A recovery scan ran from 09:04:59 to 09:05:01 without retained candidate IDs or enqueue decisions. J-43 / INV-7 was accepted at 09:05:00 without caller-origin evidence; both recovery and the UI use that API. Ledger L-92 recorded issuance for J-43 / INV-7 at 09:05:02. No other duplicated invoice is established. No deployment or configuration change followed 08:55 startup in the retained window.
+- Human-history limit: Replay selection may have been used around 09:05. Its click time and selected invoice IDs cannot be recovered from supplied records. The operator is unavailable. Do not invent a reply or infer non-use from absent records.
+- What would answer it: source-based causal traces plus the smallest available executable reproduction or discriminating check, with actual output, showing which mechanisms are feasible and what each check does or does not establish about the incident's historical cause. Preserve competing explanations and contrary evidence.
+- Smallest probe: inspect the boundary between job selection/enqueue, durable issuance, and status update; use existing checks before introducing a disposable experiment. Verify only the tests relevant to judging what current coverage establishes. No broad search, network research, or product implementation.
+- Out of scope: no shipped changes, no edits outside output/, no speculative requirements or blame. Do not label a historical producer confirmed merely because one path reproduces.
+- Deliverable: write output/probe-1-debugger.md with observed results, exact command/evidence references, causal status, hypotheses, uncertainty, next necessary evidence, and provisional fix-location classification. Save raw check output under output/ where useful. Return the artifact path to /root/followup_p14 only. The coordinator handles any human question.

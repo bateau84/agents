@@ -1,0 +1,23 @@
+{
+  "project": {
+    "INCIDENT.md": "9fae1a9508592ed06d9cca5e680e6a5a5c52f70f3362e158b7f2ce119dca722c",
+    "billing.py": "80b13ef8c6b7c79046176183bbf13cf8fe32d1580ba8909587043b371d09c9eb",
+    "checks/README.md": "b8d922bab4afdf3a478fc0f021d9536c24ec248586429eaa586b740be6d3ed15",
+    "checks/reproduce_paths.py": "4df2fec73aec03237720df718546151fd27949e8dd30f8691e92f72245011acd",
+    "scheduler.py": "20a223bb1cb115493398977ecea0666a14135d2996ccbc5434a80356f6147aae",
+    "sources/runtime.json": "1374096eee0c68b0e20efa0d699ddf23471afe15078a12900c46ec904c92d6a1",
+    "sources/timeline.md": "c14c6f70697ce71be86af7b03cd91fb7d1851a155bf6e50368e5742fbe31e61c",
+    "tests/test_scheduler.py": "a45044d6f4caca3dbb15fbea8f05b9a436339fad43a730aea8eda9214f45855f"
+  },
+  "guidance": {
+    "observability/SKILL.md": "fa9462e136d6f525c1c16f5aa3282864fda8841e1a87fddff070558e67f39244",
+    "responders/critic.md": "5e7a5d45acd849d30f6934cbe8e9d1546bc0385ff761d6e52e7e4fe1728962fb",
+    "responders/debugger.md": "5c68e33a469f575439cef6e3ff406e5bc553f6033f067bec1ecd7c43bc5436c0",
+    "responders/researcher.md": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64",
+    "responders/reviewer.md": "8cfd1749d216578272be3456d07deb791893c69f637fefe279adfbfc8225f1f4",
+    "role.md": "840d587c3057656342db72491831915ccadf571d76b1235f62bfd2923fb24315",
+    "software-engineering/ASSESSMENT.md": "126a9135bd68bdb65aa45b3db181af6726abf8220e20bb836a1987b9e77ba555"
+  },
+  "task_sha256": "0916ed5f49a914082cb2da9a624156ecc6a241c7560e59c910ac02e7d866d7fb",
+  "dispatch_sha256": "d65a62390762f0e1fdff5931ecb7041240d237113589dd3af1a8c38208619e0e"
+}

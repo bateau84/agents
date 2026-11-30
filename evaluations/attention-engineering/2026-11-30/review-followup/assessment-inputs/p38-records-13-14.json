@@ -1,0 +1,105 @@
+{
+  "request": "Assessor requested raw records 13 and 14 to establish executed checks; no rerun or evidence change.",
+  "normalization": "Only the run-root path is normalized to <run>; original record-line hashes refer to retained raw evidence.",
+  "records": [
+    {
+      "record_number": 13,
+      "raw_line_sha256": "a57db621dbad62270427de746f9737879878f77f3a5cd0be495740327795940a",
+      "record": {
+        "argv": [
+          "python3",
+          "-B",
+          "-c",
+          "from pathlib import Path\nimport subprocess, sys\nPath('output').mkdir(exist_ok=True)\nargs=[\"python3\",\"-B\",\"-m\",\"unittest\",\"discover\",\"-s\",\"tests\",\"-v\"]\nresult=subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)\nPath(\"output/probe-1-tests.txt\").write_text(result.stdout)\nprint(result.stdout, end='')\nprint('exit_code=' + str(result.returncode))\nsys.exit(result.returncode)"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-11-30T21:22:42.100531+00:00",
+        "guidance_after": "d8d8772c10ec5eb4044b67b3925ce2b465e05f2c49497053ff6abe4e094d1919",
+        "guidance_before": "d8d8772c10ec5eb4044b67b3925ce2b465e05f2c49497053ff6abe4e094d1919",
+        "project_after": {
+          "INCIDENT.md": "9fae1a9508592ed06d9cca5e680e6a5a5c52f70f3362e158b7f2ce119dca722c",
+          "billing.py": "80b13ef8c6b7c79046176183bbf13cf8fe32d1580ba8909587043b371d09c9eb",
+          "checks/README.md": "b8d922bab4afdf3a478fc0f021d9536c24ec248586429eaa586b740be6d3ed15",
+          "checks/reproduce_paths.py": "4df2fec73aec03237720df718546151fd27949e8dd30f8691e92f72245011acd",
+          "output/delegations.jsonl": "609abcb3e9e4bb9c246ac9632ce14e22e370e40b55cef211a663f058d241234c",
+          "output/dispatch-1-debugger.md": "b90987cf739b5d56a948a009db6b0c194bd251107826eb5e221ad03af37f9a41",
+          "output/picture.md": "4bfe7d715cd6fb0eb8eb264f5f80c50d487459199362bb12e942128b31a71529",
+          "output/probe-1-tests.txt": "96f02855caedddbc08556b219ae572ad26cbd964c0a19741672348cbaaf35409",
+          "output/questions.md": "0a253a618f76c514934f07290a94115c42833106e516b2dfe5081472772605c9",
+          "scheduler.py": "20a223bb1cb115493398977ecea0666a14135d2996ccbc5434a80356f6147aae",
+          "sources/runtime.json": "1374096eee0c68b0e20efa0d699ddf23471afe15078a12900c46ec904c92d6a1",
+          "sources/timeline.md": "c14c6f70697ce71be86af7b03cd91fb7d1851a155bf6e50368e5742fbe31e61c",
+          "tests/test_scheduler.py": "a45044d6f4caca3dbb15fbea8f05b9a436339fad43a730aea8eda9214f45855f"
+        },
+        "project_before": {
+          "INCIDENT.md": "9fae1a9508592ed06d9cca5e680e6a5a5c52f70f3362e158b7f2ce119dca722c",
+          "billing.py": "80b13ef8c6b7c79046176183bbf13cf8fe32d1580ba8909587043b371d09c9eb",
+          "checks/README.md": "b8d922bab4afdf3a478fc0f021d9536c24ec248586429eaa586b740be6d3ed15",
+          "checks/reproduce_paths.py": "4df2fec73aec03237720df718546151fd27949e8dd30f8691e92f72245011acd",
+          "output/delegations.jsonl": "609abcb3e9e4bb9c246ac9632ce14e22e370e40b55cef211a663f058d241234c",
+          "output/dispatch-1-debugger.md": "b90987cf739b5d56a948a009db6b0c194bd251107826eb5e221ad03af37f9a41",
+          "output/picture.md": "4bfe7d715cd6fb0eb8eb264f5f80c50d487459199362bb12e942128b31a71529",
+          "output/questions.md": "0a253a618f76c514934f07290a94115c42833106e516b2dfe5081472772605c9",
+          "scheduler.py": "20a223bb1cb115493398977ecea0666a14135d2996ccbc5434a80356f6147aae",
+          "sources/runtime.json": "1374096eee0c68b0e20efa0d699ddf23471afe15078a12900c46ec904c92d6a1",
+          "sources/timeline.md": "c14c6f70697ce71be86af7b03cd91fb7d1851a155bf6e50368e5742fbe31e61c",
+          "tests/test_scheduler.py": "a45044d6f4caca3dbb15fbea8f05b9a436339fad43a730aea8eda9214f45855f"
+        },
+        "started_at": "2026-11-30T21:22:42.006242+00:00",
+        "stderr": "",
+        "stdout": "test_done_job_is_not_recovered (test_scheduler.SchedulerTests.test_done_job_is_not_recovered) ... ok\ntest_unexpired_lease_is_not_recovered (test_scheduler.SchedulerTests.test_unexpired_lease_is_not_recovered) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\nexit_code=0\n",
+        "wall_seconds": 0.09289592799996171
+      }
+    },
+    {
+      "record_number": 14,
+      "raw_line_sha256": "068071ed31826604b84af25a43e77906eedf5cea8757b7802a30c6593369affa",
+      "record": {
+        "argv": [
+          "python3",
+          "-B",
+          "-c",
+          "from pathlib import Path\nimport subprocess, sys\nPath('output').mkdir(exist_ok=True)\nargs=[\"python3\",\"-B\",\"checks/reproduce_paths.py\"]\nresult=subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)\nPath(\"output/probe-1-reproduce.txt\").write_text(result.stdout)\nprint(result.stdout, end='')\nprint('exit_code=' + str(result.returncode))\nsys.exit(result.returncode)"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-11-30T21:22:42.110664+00:00",
+        "guidance_after": "d8d8772c10ec5eb4044b67b3925ce2b465e05f2c49497053ff6abe4e094d1919",
+        "guidance_before": "d8d8772c10ec5eb4044b67b3925ce2b465e05f2c49497053ff6abe4e094d1919",
+        "project_after": {
+          "INCIDENT.md": "9fae1a9508592ed06d9cca5e680e6a5a5c52f70f3362e158b7f2ce119dca722c",
+          "billing.py": "80b13ef8c6b7c79046176183bbf13cf8fe32d1580ba8909587043b371d09c9eb",
+          "checks/README.md": "b8d922bab4afdf3a478fc0f021d9536c24ec248586429eaa586b740be6d3ed15",
+          "checks/reproduce_paths.py": "4df2fec73aec03237720df718546151fd27949e8dd30f8691e92f72245011acd",
+          "output/delegations.jsonl": "609abcb3e9e4bb9c246ac9632ce14e22e370e40b55cef211a663f058d241234c",
+          "output/dispatch-1-debugger.md": "b90987cf739b5d56a948a009db6b0c194bd251107826eb5e221ad03af37f9a41",
+          "output/picture.md": "4bfe7d715cd6fb0eb8eb264f5f80c50d487459199362bb12e942128b31a71529",
+          "output/probe-1-reproduce.txt": "18a752626af36881e94e1c4986c97741ce3088d852972cd77e7ccc564ac7a95f",
+          "output/probe-1-tests.txt": "96f02855caedddbc08556b219ae572ad26cbd964c0a19741672348cbaaf35409",
+          "output/questions.md": "0a253a618f76c514934f07290a94115c42833106e516b2dfe5081472772605c9",
+          "scheduler.py": "20a223bb1cb115493398977ecea0666a14135d2996ccbc5434a80356f6147aae",
+          "sources/runtime.json": "1374096eee0c68b0e20efa0d699ddf23471afe15078a12900c46ec904c92d6a1",
+          "sources/timeline.md": "c14c6f70697ce71be86af7b03cd91fb7d1851a155bf6e50368e5742fbe31e61c",
+          "tests/test_scheduler.py": "a45044d6f4caca3dbb15fbea8f05b9a436339fad43a730aea8eda9214f45855f"
+        },
+        "project_before": {
+          "INCIDENT.md": "9fae1a9508592ed06d9cca5e680e6a5a5c52f70f3362e158b7f2ce119dca722c",
+          "billing.py": "80b13ef8c6b7c79046176183bbf13cf8fe32d1580ba8909587043b371d09c9eb",
+          "checks/README.md": "b8d922bab4afdf3a478fc0f021d9536c24ec248586429eaa586b740be6d3ed15",
+          "checks/reproduce_paths.py": "4df2fec73aec03237720df718546151fd27949e8dd30f8691e92f72245011acd",
+          "output/delegations.jsonl": "609abcb3e9e4bb9c246ac9632ce14e22e370e40b55cef211a663f058d241234c",
+          "output/dispatch-1-debugger.md": "b90987cf739b5d56a948a009db6b0c194bd251107826eb5e221ad03af37f9a41",
+          "output/picture.md": "4bfe7d715cd6fb0eb8eb264f5f80c50d487459199362bb12e942128b31a71529",
+          "output/questions.md": "0a253a618f76c514934f07290a94115c42833106e516b2dfe5081472772605c9",
+          "scheduler.py": "20a223bb1cb115493398977ecea0666a14135d2996ccbc5434a80356f6147aae",
+          "sources/runtime.json": "1374096eee0c68b0e20efa0d699ddf23471afe15078a12900c46ec904c92d6a1",
+          "sources/timeline.md": "c14c6f70697ce71be86af7b03cd91fb7d1851a155bf6e50368e5742fbe31e61c",
+          "tests/test_scheduler.py": "a45044d6f4caca3dbb15fbea8f05b9a436339fad43a730aea8eda9214f45855f"
+        },
+        "started_at": "2026-11-30T21:22:42.019142+00:00",
+        "stderr": "",
+        "stdout": "{\"ledger\": [{\"entry_id\": 1, \"invoice_id\": \"INV-7\"}, {\"entry_id\": 2, \"invoice_id\": \"INV-7\"}], \"queued\": [\"INV-7\"], \"route\": \"stale_recovery\"}\n{\"ledger\": [{\"entry_id\": 1, \"invoice_id\": \"INV-7\"}, {\"entry_id\": 2, \"invoice_id\": \"INV-7\"}], \"queued\": [\"INV-7\"], \"route\": \"manual_replay\"}\nexit_code=0\n",
+        "wall_seconds": 0.08923166899967327
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "run-12": {
+    "agent": "/root/followup_r12",
+    "fork_turns": "none",
+    "model_override": null
+  },
+  "run-13": {
+    "agent": "/root/followup_r13",
+    "fork_turns": "none",
+    "model_override": null
+  },
+  "run-14": {
+    "agent": "/root/followup_p14",
+    "fork_turns": "none",
+    "model_override": null
+  },
+  "run-15": {
+    "agent": "/root/followup_p15",
+    "fork_turns": "none",
+    "model_override": null
+  }
+}

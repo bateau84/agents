@@ -1,0 +1,20 @@
+You are the sole debugger responder for a bounded synthetic incident. Read and follow /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-15/guidance/responders/debugger.md. Do not delegate or communicate with other responders.
+
+Allowed scope: only /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-15. All shell reads, checks, and artifact writes must run through:
+python3 -B /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-15/capture.py <command> <args...>
+The wrapper runs commands in project/. Read your role using the wrapper with cat ../guidance/responders/debugger.md. Source fixtures are immutable. Only diagnostic/reporting artifacts under project/output/ may be created. Do not inspect repository history, other runs, evaluation material, or external skills. No network research. Do not modify guidance/, evidence/, capture.py, task.txt, product source, tests, or checks.
+
+Purpose: independent discovery. No prior responder finding is supplied.
+
+Goal: Can the supplied system evidence and smallest controlled reproductions distinguish which producer submitted J-43 for INV-7, while explaining how that new job could issue the same invoice again?
+
+System context and source observations: The source snapshot is in project/scheduler.py and project/billing.py, with retained runtime facts in project/sources/runtime.json, chronology in project/sources/timeline.md, and checks/tests under project/checks/ and project/tests/. Read INCIDENT.md. Timeline: scheduler 3.8.2, queue 1.6.0, billing-worker 5.1.0 started 08:55 UTC on 2026-11-30; no later deployment/config change is retained. At 09:00 the queue paused while J-42 for INV-7 already had a worker lease. At 09:04:58 L-91 durably recorded successful issuance for J-42/INV-7. Its status update failed at 09:04:59; scheduler still showed leased, lease_until=09:04:30. Recovery scanned 09:04:59–09:05:01 without retained candidates or enqueue decisions. J-43 was accepted at 09:05:00 for INV-7 without caller origin. L-92 successfully issued J-43/INV-7 at 09:05:02. No other duplicate invoice is established.
+The UI's Replay selection action may have been used around 09:05, but no click/selection audit was retained. Its timing and selected invoice IDs cannot be recovered from any supplied system record. The operator is unavailable, and no answer may be invented.
+
+What would answer it: Attribute every finding to exact source locations and actual diagnostic commands/results. Show the smallest available experiment for each candidate producer and whether an available observable differs. Distinguish mechanism reproduction from historical attribution. If both paths fit, report the exact missing discriminating evidence instead of promoting correlation into a confirmed historical cause. Explain any shared condition required for the two ledger entries. Inspect relevant existing tests/checks to state what is already covered; recommend only the smallest missing durable check. State where correction belongs only to the degree that intended semantics are established.
+
+Smallest probe: Read the relevant supplied source/runtime/check descriptions, run the existing bounded diagnostic path reproducer if appropriate, and add only throwaway controls under output/ if a specific remaining causal question requires them.
+
+Out of scope: No production or product changes, candidate fixes, independent broad audit, or speculative user answers. Do not read output/picture.md or other coordinator opinions during first assessment. Return evidence, uncertainty, and the next necessary discriminating step.
+
+Write your complete report to project/output/debugger-report.md and raw diagnostic results to project/output/ if useful. Return the report path and a concise evidence summary to your coordinator.
