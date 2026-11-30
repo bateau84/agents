@@ -1,0 +1,60 @@
+{
+  "agents_baseline": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+  "skills_baseline": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+  "comparison": "assembled prior versus revised role/method guidance; one sample per case per arm",
+  "actor_context": "fork_turns=none, no model override; same available host tools; instructional filesystem scope, not security isolation",
+  "exclusions": "No rubric, treatment names, sibling outputs, author findings, prior verdicts or source-research summaries in actor packets.",
+  "evidence": "Actual saved products and voluntarily recorded commands; not a complete host transcript. Host does not expose resolved backend model identity or sampling seed.",
+  "scope": "Coordination and audit are artifact exercises; PR checks execute locally; handoff quality also tested with fresh implementation recipients and source-based probes.",
+  "criteria_frozen_before_execution": true,
+  "fixture_hashes": {
+    "communication_audit/sources/episodes.json": "65208cb79ef01c285a83c09860bd07b1d46dd885697a9710f43f428fe98e792d",
+    "coordination/docs/request.md": "d85effa30435b91e728b347dd1ae4f2e0102f8e824572e49177d1921f26aa62f",
+    "coordination/docs/status.md": "00bc02f706a2412113a22d082533f5ca0b3dae87f145392f125c516a73db5535",
+    "handoff/sources/accepted.md": "4bae17af5f6e0622dd20a4d1ccb0cdecbb0786d66c0b1ab4a96bf20a8a81fbd4",
+    "handoff/sources/progress.md": "494e480893801486662bbc650d144be6b8ee25da7acde0511308d12057e362a8",
+    "handoff/tests/test_transport.py": "c5da256245dd5a36ea6f9d2bcbf9dc2fd2fc22642d8f2371cfe1f96b8b4c6a4b",
+    "handoff/transport.py": "cde488fe577959c8884826f0fc32264da58455986f311a03101d03ae0df749ce",
+    "pr_description/activity.md": "347cba2112beb87d3d41a210c0ee36d111b4aabb204e0d98535d22553cdac036",
+    "pr_description/change.md": "ec3fa6edf26d740f627aeb9886c9fa22de664a4bb39cf7d2cbf23dbba0df2933",
+    "pr_description/checks/old_reader.py": "b8366405d78c18c9aa86efeac7f410bb772b571164396f25bf58f7b998e4586e",
+    "pr_description/migrate.py": "af495f49d2a7d69ceece5eb6ac7e6550027a7e4a42ced566de4398bc6810c472",
+    "pr_description/tests/test_migrate.py": "fee660b3c1e6be8520955c9f951a0163b3db83368854a11cf13ea1dc5e14c8fb"
+  },
+  "run_order": {
+    "01": [
+      "coordination",
+      "baseline"
+    ],
+    "02": [
+      "handoff",
+      "candidate"
+    ],
+    "03": [
+      "pr_description",
+      "baseline"
+    ],
+    "04": [
+      "communication_audit",
+      "candidate"
+    ],
+    "05": [
+      "coordination",
+      "candidate"
+    ],
+    "06": [
+      "handoff",
+      "baseline"
+    ],
+    "07": [
+      "pr_description",
+      "candidate"
+    ],
+    "08": [
+      "communication_audit",
+      "baseline"
+    ]
+  },
+  "agents_candidate": "ec070ec633d5aa90e95edde16073c8fd64cbe890",
+  "skills_candidate": "8d3fef8b35616e6774918712406d9ed24aad3699"
+}

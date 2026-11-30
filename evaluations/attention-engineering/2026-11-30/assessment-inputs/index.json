@@ -1,0 +1,15 @@
+{
+  "samples": [
+    "p69",
+    "p17",
+    "p08",
+    "p91",
+    "p55",
+    "p76",
+    "p42",
+    "p24",
+    "p36",
+    "p83"
+  ],
+  "instruction": "Assess each sample independently against task/source criteria. Samples may be strong, weak or unobservable. Do not infer treatment or compare sample lengths. No source-map or author verdict is provided."
+}

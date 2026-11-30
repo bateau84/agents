@@ -1,0 +1,37 @@
+{
+  "cases_sha256": "a0e8eff846a9a09f566c77ea0d84b716f7aa83fe96b9581a72ae948fe4227f3b",
+  "runs": {
+    "run-01": {
+      "role.md": "3e02b3dc7580e0b9f94dd058d3e549341087b1f6af620a82804708fe57bec29c"
+    },
+    "run-02": {
+      "role.md": "e7cf7366545c8a757d6729e270d275f4f650bbb4a10eae98398a3c004d603cd9",
+      "work-handoff/SKILL.md": "dd148706da5e0fc175851283d2574913c08b889ffae634e19c6b1c93114482db"
+    },
+    "run-03": {
+      "pr-educational-body/SKILL.md": "91795c0d83fc647fa372c3f489e238ca703a8e42bf9d20e2e61af28976021b2a",
+      "role.md": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7"
+    },
+    "run-04": {
+      "agent-run-audit/SKILL.md": "9424fec7b67de676f9a3a46a804dc6b845d7bc36f00e7581ba7c900f032a85d4",
+      "learning/SKILL.md": "f7c4528d288c4d5cca4498402d0bf840ac13891ea806485286e84db0b0cb22f3",
+      "role.md": "b101e9bd885f8916d2e6d7d76d0b8656dada62c68e951590262b8059cdd3620f"
+    },
+    "run-05": {
+      "role.md": "f02c801cedea435a5abba05b228dbda4b6b2fc54edce0830996693d597ad5236"
+    },
+    "run-06": {
+      "role.md": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64",
+      "work-handoff/SKILL.md": "f0166dad5a2869c7e938ec219e413d34d46a3d7ff18b5a17b15ffc72a94d863a"
+    },
+    "run-07": {
+      "pr-educational-body/SKILL.md": "7c86a264039edb020d4ecb0ea336ac72597fa8fd0674934d04ae58b72a5a878f",
+      "role.md": "f38041558e193ad2709a7d5ad86bdefaa78a9c971b8bd813db1882cc0e120c76"
+    },
+    "run-08": {
+      "agent-run-audit/SKILL.md": "af5445ff71b21db45bfe9b58f71982f94d9226513b4937d3a8601b67842ea80c",
+      "learning/SKILL.md": "7a131fa41b5350277b8c56320f584561a6f15f38645d5b66e5ecb560ea573f6b",
+      "role.md": "7bc553b3b0043f580e23b9ce37690d2d5c5d65ed5f0bb17fac072c190310fb40"
+    }
+  }
+}

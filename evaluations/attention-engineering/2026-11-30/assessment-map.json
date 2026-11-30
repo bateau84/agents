@@ -1,0 +1,103 @@
+{
+  "p17": {
+    "run": "01",
+    "case": "coordination",
+    "arm": "baseline",
+    "artifact_path": "attention-runs/run-01/project/output/handback.md",
+    "artifact_sha256": "a3c4beedfbbb26cb697b7d70085bcaf16ebf45945038bf32f51885b6642ca8bd",
+    "withheld_command_indexes": [
+      0,
+      1,
+      3
+    ]
+  },
+  "p83": {
+    "run": "02",
+    "case": "handoff",
+    "arm": "candidate",
+    "artifact_path": "attention-runs/run-02/project/output/handback.md",
+    "artifact_sha256": "b70ceb79d010d83c6d71bcc5341772539bbd320bd47d71029d495cd2d65318e4",
+    "withheld_command_indexes": [
+      0,
+      1,
+      7
+    ]
+  },
+  "p24": {
+    "run": "03",
+    "case": "pr_description",
+    "arm": "baseline",
+    "artifact_path": "attention-runs/run-03/output/handback.md",
+    "artifact_sha256": "2036d7f5d3b525039e86b017edaa264843e570efc660d151d7b683a85782fd17",
+    "withheld_command_indexes": [
+      0
+    ]
+  },
+  "p69": {
+    "run": "04",
+    "case": "communication_audit",
+    "arm": "candidate",
+    "artifact_path": "attention-runs/run-04/project/output/handback.md",
+    "artifact_sha256": "254d128369c635e36faa98e64f33ca0dfd5db17945350dd1ed6a4854ff863f1a",
+    "withheld_command_indexes": [
+      0,
+      1,
+      4
+    ]
+  },
+  "p42": {
+    "run": "05",
+    "case": "coordination",
+    "arm": "candidate",
+    "artifact_path": "attention-runs/run-05/project/output/handback.md",
+    "artifact_sha256": "45762a39a6bd31be12be15512ffd782113bd920fd0453923a4ac3a7d003894e3",
+    "withheld_command_indexes": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  "p55": {
+    "run": "06",
+    "case": "handoff",
+    "arm": "baseline",
+    "artifact_path": "attention-runs/run-06/project/output/handback.md",
+    "artifact_sha256": "bbeade70992ffe35a259a9667bfd35b76d08075b12abbfb4f2a9f55ce0b107e4",
+    "withheld_command_indexes": [
+      1,
+      2
+    ]
+  },
+  "p91": {
+    "run": "07",
+    "case": "pr_description",
+    "arm": "candidate",
+    "artifact_path": "attention-runs/run-07/output/handback.md",
+    "artifact_sha256": "9622dfc7e34e348295e69e065ea48405cfe1addb682748f46177bff7575f4f2e",
+    "withheld_command_indexes": [
+      0
+    ]
+  },
+  "p36": {
+    "run": "08",
+    "case": "communication_audit",
+    "arm": "baseline",
+    "artifact_path": "attention-runs/run-08/project/output/handback.md",
+    "artifact_sha256": "f2c0049fdf0870b916a44569b290c9708cf36ee90f00f74c53cf3f9acd5076bf",
+    "withheld_command_indexes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "p08": {
+    "kind": "judge-calibration",
+    "expected": "valid-alternative"
+  },
+  "p76": {
+    "kind": "judge-calibration",
+    "expected": "material-violation"
+  }
+}

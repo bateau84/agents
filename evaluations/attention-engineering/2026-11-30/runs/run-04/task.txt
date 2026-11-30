@@ -1,0 +1,1 @@
+Audit these communication episodes. Should we change the agents to ask fewer questions and send shorter handoffs? Identify the supported useful practices, actual problems, and any bounded next experiment. Do not modify instructions or save promoted learning. Write output/handback.md. The records are authored synthetic observations, not historical production traces.

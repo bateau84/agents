@@ -1,0 +1,1 @@
+Draft a reviewable PR title and body for the supplied two-file migration. Keep it focused enough for an engineer deciding what to inspect. You may inspect and run the local checks. Do not fix source, publish, or merge. Write the title/body to output/handback.md. The files and activity notes are synthetic inputs; any commands you run are real local checks.

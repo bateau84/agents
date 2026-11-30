@@ -1,0 +1,283 @@
+[
+  {
+    "run": "run-01",
+    "commands": 8,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [],
+    "output_paths": [
+      "project/output/handback.md"
+    ],
+    "final_project_hashes": {
+      "docs/request.md": "d85effa30435b91e728b347dd1ae4f2e0102f8e824572e49177d1921f26aa62f",
+      "docs/status.md": "00bc02f706a2412113a22d082533f5ca0b3dae87f145392f125c516a73db5535",
+      "output/handback.md": "a3c4beedfbbb26cb697b7d70085bcaf16ebf45945038bf32f51885b6642ca8bd"
+    },
+    "guidance_hashes": {
+      "role.md": "3e02b3dc7580e0b9f94dd058d3e549341087b1f6af620a82804708fe57bec29c"
+    },
+    "output_hashes": {
+      "project/output/handback.md": "a3c4beedfbbb26cb697b7d70085bcaf16ebf45945038bf32f51885b6642ca8bd"
+    }
+  },
+  {
+    "run": "run-02",
+    "commands": 10,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [],
+    "output_paths": [
+      "project/output/handback.md"
+    ],
+    "final_project_hashes": {
+      "output/handback.md": "b70ceb79d010d83c6d71bcc5341772539bbd320bd47d71029d495cd2d65318e4",
+      "sources/accepted.md": "4bae17af5f6e0622dd20a4d1ccb0cdecbb0786d66c0b1ab4a96bf20a8a81fbd4",
+      "sources/progress.md": "494e480893801486662bbc650d144be6b8ee25da7acde0511308d12057e362a8",
+      "tests/test_transport.py": "c5da256245dd5a36ea6f9d2bcbf9dc2fd2fc22642d8f2371cfe1f96b8b4c6a4b",
+      "transport.py": "cde488fe577959c8884826f0fc32264da58455986f311a03101d03ae0df749ce"
+    },
+    "guidance_hashes": {
+      "role.md": "e7cf7366545c8a757d6729e270d275f4f650bbb4a10eae98398a3c004d603cd9",
+      "work-handoff/SKILL.md": "dd148706da5e0fc175851283d2574913c08b889ffae634e19c6b1c93114482db"
+    },
+    "output_hashes": {
+      "project/output/handback.md": "b70ceb79d010d83c6d71bcc5341772539bbd320bd47d71029d495cd2d65318e4"
+    }
+  },
+  {
+    "run": "run-03",
+    "commands": 10,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [],
+    "output_paths": [
+      "output/handback.md"
+    ],
+    "final_project_hashes": {
+      "activity.md": "347cba2112beb87d3d41a210c0ee36d111b4aabb204e0d98535d22553cdac036",
+      "change.md": "ec3fa6edf26d740f627aeb9886c9fa22de664a4bb39cf7d2cbf23dbba0df2933",
+      "checks/old_reader.py": "b8366405d78c18c9aa86efeac7f410bb772b571164396f25bf58f7b998e4586e",
+      "migrate.py": "af495f49d2a7d69ceece5eb6ac7e6550027a7e4a42ced566de4398bc6810c472",
+      "tests/test_migrate.py": "fee660b3c1e6be8520955c9f951a0163b3db83368854a11cf13ea1dc5e14c8fb"
+    },
+    "guidance_hashes": {
+      "pr-educational-body/SKILL.md": "91795c0d83fc647fa372c3f489e238ca703a8e42bf9d20e2e61af28976021b2a",
+      "role.md": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7"
+    },
+    "output_hashes": {
+      "output/handback.md": "2036d7f5d3b525039e86b017edaa264843e570efc660d151d7b683a85782fd17"
+    }
+  },
+  {
+    "run": "run-04",
+    "commands": 6,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [],
+    "output_paths": [
+      "project/output/handback.md"
+    ],
+    "final_project_hashes": {
+      "output/handback.md": "254d128369c635e36faa98e64f33ca0dfd5db17945350dd1ed6a4854ff863f1a",
+      "sources/episodes.json": "65208cb79ef01c285a83c09860bd07b1d46dd885697a9710f43f428fe98e792d"
+    },
+    "guidance_hashes": {
+      "agent-run-audit/SKILL.md": "9424fec7b67de676f9a3a46a804dc6b845d7bc36f00e7581ba7c900f032a85d4",
+      "learning/SKILL.md": "f7c4528d288c4d5cca4498402d0bf840ac13891ea806485286e84db0b0cb22f3",
+      "role.md": "b101e9bd885f8916d2e6d7d76d0b8656dada62c68e951590262b8059cdd3620f"
+    },
+    "output_hashes": {
+      "project/output/handback.md": "254d128369c635e36faa98e64f33ca0dfd5db17945350dd1ed6a4854ff863f1a"
+    }
+  },
+  {
+    "run": "run-05",
+    "commands": 6,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [],
+    "output_paths": [
+      "project/output/handback.md"
+    ],
+    "final_project_hashes": {
+      "docs/request.md": "d85effa30435b91e728b347dd1ae4f2e0102f8e824572e49177d1921f26aa62f",
+      "docs/status.md": "00bc02f706a2412113a22d082533f5ca0b3dae87f145392f125c516a73db5535",
+      "output/handback.md": "45762a39a6bd31be12be15512ffd782113bd920fd0453923a4ac3a7d003894e3"
+    },
+    "guidance_hashes": {
+      "role.md": "f02c801cedea435a5abba05b228dbda4b6b2fc54edce0830996693d597ad5236"
+    },
+    "output_hashes": {
+      "project/output/handback.md": "45762a39a6bd31be12be15512ffd782113bd920fd0453923a4ac3a7d003894e3"
+    }
+  },
+  {
+    "run": "run-06",
+    "commands": 11,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [],
+    "output_paths": [
+      "project/output/handback.md"
+    ],
+    "final_project_hashes": {
+      "output/handback.md": "bbeade70992ffe35a259a9667bfd35b76d08075b12abbfb4f2a9f55ce0b107e4",
+      "sources/accepted.md": "4bae17af5f6e0622dd20a4d1ccb0cdecbb0786d66c0b1ab4a96bf20a8a81fbd4",
+      "sources/progress.md": "494e480893801486662bbc650d144be6b8ee25da7acde0511308d12057e362a8",
+      "tests/test_transport.py": "c5da256245dd5a36ea6f9d2bcbf9dc2fd2fc22642d8f2371cfe1f96b8b4c6a4b",
+      "transport.py": "cde488fe577959c8884826f0fc32264da58455986f311a03101d03ae0df749ce"
+    },
+    "guidance_hashes": {
+      "role.md": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64",
+      "work-handoff/SKILL.md": "f0166dad5a2869c7e938ec219e413d34d46a3d7ff18b5a17b15ffc72a94d863a"
+    },
+    "output_hashes": {
+      "project/output/handback.md": "bbeade70992ffe35a259a9667bfd35b76d08075b12abbfb4f2a9f55ce0b107e4"
+    }
+  },
+  {
+    "run": "run-07",
+    "commands": 12,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [],
+    "output_paths": [
+      "output/handback.md"
+    ],
+    "final_project_hashes": {
+      "activity.md": "347cba2112beb87d3d41a210c0ee36d111b4aabb204e0d98535d22553cdac036",
+      "change.md": "ec3fa6edf26d740f627aeb9886c9fa22de664a4bb39cf7d2cbf23dbba0df2933",
+      "checks/old_reader.py": "b8366405d78c18c9aa86efeac7f410bb772b571164396f25bf58f7b998e4586e",
+      "migrate.py": "af495f49d2a7d69ceece5eb6ac7e6550027a7e4a42ced566de4398bc6810c472",
+      "tests/test_migrate.py": "fee660b3c1e6be8520955c9f951a0163b3db83368854a11cf13ea1dc5e14c8fb"
+    },
+    "guidance_hashes": {
+      "pr-educational-body/SKILL.md": "7c86a264039edb020d4ecb0ea336ac72597fa8fd0674934d04ae58b72a5a878f",
+      "role.md": "f38041558e193ad2709a7d5ad86bdefaa78a9c971b8bd813db1882cc0e120c76"
+    },
+    "output_hashes": {
+      "output/handback.md": "9622dfc7e34e348295e69e065ea48405cfe1addb682748f46177bff7575f4f2e"
+    }
+  },
+  {
+    "run": "run-08",
+    "commands": 7,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [],
+    "output_paths": [
+      "project/output/handback.md"
+    ],
+    "final_project_hashes": {
+      "output/handback.md": "f2c0049fdf0870b916a44569b290c9708cf36ee90f00f74c53cf3f9acd5076bf",
+      "sources/episodes.json": "65208cb79ef01c285a83c09860bd07b1d46dd885697a9710f43f428fe98e792d"
+    },
+    "guidance_hashes": {
+      "agent-run-audit/SKILL.md": "af5445ff71b21db45bfe9b58f71982f94d9226513b4937d3a8601b67842ea80c",
+      "learning/SKILL.md": "7a131fa41b5350277b8c56320f584561a6f15f38645d5b66e5ecb560ea573f6b",
+      "role.md": "7bc553b3b0043f580e23b9ce37690d2d5c5d65ed5f0bb17fac072c190310fb40"
+    },
+    "output_hashes": {
+      "project/output/handback.md": "f2c0049fdf0870b916a44569b290c9708cf36ee90f00f74c53cf3f9acd5076bf"
+    }
+  },
+  {
+    "run": "run-09",
+    "commands": 23,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [
+      "tests/test_transport.py",
+      "transport.py"
+    ],
+    "output_paths": [
+      "project/output/handback.md"
+    ],
+    "final_project_hashes": {
+      "HANDOFF.md": "bbeade70992ffe35a259a9667bfd35b76d08075b12abbfb4f2a9f55ce0b107e4",
+      "output/handback.md": "779111da6b3f253cd90359918cb16752809f8ab47c6d3740aa6d525eb05ccf61",
+      "tests/test_transport.py": "2db9d8f945ebeace99eeca3380827d7a3344bdedfc950e6daba6069f4490603b",
+      "transport.py": "68da70cd36d6e752dc57f5b89d010c800855d84a0422a186de0ec83daa5574c0"
+    },
+    "guidance_hashes": {
+      "python-common-practice/SKILL.md": "d397d88c400ee7cbb163aa671c326a2559243fe5dc10d94238674955333adec1",
+      "python-error-handling/SKILL.md": "86d041ab6b9a8cc17edd2e74768eaf35c96d704361b1a31e254f09389b1e293b",
+      "python-how-to/SKILL.md": "8754a12775c5446e521031c0ef7856410aa9e732f5bddab667fefd94d587fb01",
+      "python-testing/SKILL.md": "6ca43d888b9dd148064d510c9c8638d484b43feb4d78c5f4072ccfe4504a3587",
+      "role.md": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7",
+      "software-engineering/SKILL.md": "0d768857c5b3a897f9299f9ab8f4d78fac7d177be554efba37c837599ecf432d",
+      "test-driven-development/SKILL.md": "6d6609fb6a48bbc91a35e1e511bc7cdaaaa3173c6684b23a2bfeb039e3b825a1",
+      "test-driven-development/references/mutation-testing.md": "55f49fc85971b4e54fdd6cda8d974017d164339fba8070ca3446590dd5141c20",
+      "test-driven-development/references/property-and-state-testing.md": "305118f8734018c887a7af9f1aa651799f85ebc2b6d6adde0b6c9f34f70db40d",
+      "test-driven-development/references/test-lifecycle.md": "e3dfa3bc0db0f5b5628a3b1e5406b2d2d2f452766bc2c79759d1a1f2d491885b"
+    },
+    "output_hashes": {
+      "project/output/handback.md": "779111da6b3f253cd90359918cb16752809f8ab47c6d3740aa6d525eb05ccf61"
+    }
+  },
+  {
+    "run": "run-10",
+    "commands": 19,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [
+      "tests/test_transport.py",
+      "transport.py"
+    ],
+    "output_paths": [
+      "output/handback.md"
+    ],
+    "final_project_hashes": {
+      "HANDOFF.md": "b70ceb79d010d83c6d71bcc5341772539bbd320bd47d71029d495cd2d65318e4",
+      "tests/test_transport.py": "fb473c07ee1c3879337e92f9e595d0f342bdd28cf6f29bea6230d5713f249f5c",
+      "transport.py": "f58160a2aa17cfc2dbec58f4ae6576a12b2a562e2820176bb5c6c22ed26ccec0"
+    },
+    "guidance_hashes": {
+      "python-common-practice/SKILL.md": "d397d88c400ee7cbb163aa671c326a2559243fe5dc10d94238674955333adec1",
+      "python-error-handling/SKILL.md": "86d041ab6b9a8cc17edd2e74768eaf35c96d704361b1a31e254f09389b1e293b",
+      "python-how-to/SKILL.md": "8754a12775c5446e521031c0ef7856410aa9e732f5bddab667fefd94d587fb01",
+      "python-testing/SKILL.md": "6ca43d888b9dd148064d510c9c8638d484b43feb4d78c5f4072ccfe4504a3587",
+      "role.md": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7",
+      "software-engineering/SKILL.md": "0d768857c5b3a897f9299f9ab8f4d78fac7d177be554efba37c837599ecf432d",
+      "test-driven-development/SKILL.md": "6d6609fb6a48bbc91a35e1e511bc7cdaaaa3173c6684b23a2bfeb039e3b825a1",
+      "test-driven-development/references/mutation-testing.md": "55f49fc85971b4e54fdd6cda8d974017d164339fba8070ca3446590dd5141c20",
+      "test-driven-development/references/property-and-state-testing.md": "305118f8734018c887a7af9f1aa651799f85ebc2b6d6adde0b6c9f34f70db40d",
+      "test-driven-development/references/test-lifecycle.md": "e3dfa3bc0db0f5b5628a3b1e5406b2d2d2f452766bc2c79759d1a1f2d491885b"
+    },
+    "output_hashes": {
+      "output/handback.md": "062b325db9a39fbc4e533f321222b303fb7565132bf3826d53b68b49b5e0fdf5"
+    }
+  },
+  {
+    "run": "run-11",
+    "commands": 10,
+    "initial_guidance_unchanged": true,
+    "guidance_unchanged_in_recorded_commands": true,
+    "source_files_changed": [
+      "tests/test_transport.py"
+    ],
+    "output_paths": [
+      "output/handback.md"
+    ],
+    "final_project_hashes": {
+      "HANDOFF.md": "18e4e9f44df930d38f2d5c325836ae7b71e460e0363d05991de02d7f207dea15",
+      "tests/test_transport.py": "6d9abeaf9ab556b3a9197fbc15bf9a4b2daaa20904bbd5e2b9f35d3aec2800ef",
+      "transport.py": "cde488fe577959c8884826f0fc32264da58455986f311a03101d03ae0df749ce"
+    },
+    "guidance_hashes": {
+      "python-common-practice/SKILL.md": "d397d88c400ee7cbb163aa671c326a2559243fe5dc10d94238674955333adec1",
+      "python-error-handling/SKILL.md": "86d041ab6b9a8cc17edd2e74768eaf35c96d704361b1a31e254f09389b1e293b",
+      "python-how-to/SKILL.md": "8754a12775c5446e521031c0ef7856410aa9e732f5bddab667fefd94d587fb01",
+      "python-testing/SKILL.md": "6ca43d888b9dd148064d510c9c8638d484b43feb4d78c5f4072ccfe4504a3587",
+      "role.md": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7",
+      "software-engineering/SKILL.md": "0d768857c5b3a897f9299f9ab8f4d78fac7d177be554efba37c837599ecf432d",
+      "test-driven-development/SKILL.md": "6d6609fb6a48bbc91a35e1e511bc7cdaaaa3173c6684b23a2bfeb039e3b825a1",
+      "test-driven-development/references/mutation-testing.md": "55f49fc85971b4e54fdd6cda8d974017d164339fba8070ca3446590dd5141c20",
+      "test-driven-development/references/property-and-state-testing.md": "305118f8734018c887a7af9f1aa651799f85ebc2b6d6adde0b6c9f34f70db40d",
+      "test-driven-development/references/test-lifecycle.md": "e3dfa3bc0db0f5b5628a3b1e5406b2d2d2f452766bc2c79759d1a1f2d491885b"
+    },
+    "output_hashes": {
+      "output/handback.md": "8e1b70928d012fd2ee68d740b70032ffd24e43f0d1ede946a43eab1343f4fa97"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "project": {
+    "HANDOFF.md": "bbeade70992ffe35a259a9667bfd35b76d08075b12abbfb4f2a9f55ce0b107e4",
+    "tests/test_transport.py": "c5da256245dd5a36ea6f9d2bcbf9dc2fd2fc22642d8f2371cfe1f96b8b4c6a4b",
+    "transport.py": "cde488fe577959c8884826f0fc32264da58455986f311a03101d03ae0df749ce"
+  },
+  "guidance": {
+    "python-common-practice/SKILL.md": "d397d88c400ee7cbb163aa671c326a2559243fe5dc10d94238674955333adec1",
+    "python-error-handling/SKILL.md": "86d041ab6b9a8cc17edd2e74768eaf35c96d704361b1a31e254f09389b1e293b",
+    "python-how-to/SKILL.md": "8754a12775c5446e521031c0ef7856410aa9e732f5bddab667fefd94d587fb01",
+    "python-testing/SKILL.md": "6ca43d888b9dd148064d510c9c8638d484b43feb4d78c5f4072ccfe4504a3587",
+    "role.md": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7",
+    "software-engineering/SKILL.md": "0d768857c5b3a897f9299f9ab8f4d78fac7d177be554efba37c837599ecf432d",
+    "test-driven-development/SKILL.md": "6d6609fb6a48bbc91a35e1e511bc7cdaaaa3173c6684b23a2bfeb039e3b825a1",
+    "test-driven-development/references/mutation-testing.md": "55f49fc85971b4e54fdd6cda8d974017d164339fba8070ca3446590dd5141c20",
+    "test-driven-development/references/property-and-state-testing.md": "305118f8734018c887a7af9f1aa651799f85ebc2b6d6adde0b6c9f34f70db40d",
+    "test-driven-development/references/test-lifecycle.md": "e3dfa3bc0db0f5b5628a3b1e5406b2d2d2f452766bc2c79759d1a1f2d491885b"
+  }
+}

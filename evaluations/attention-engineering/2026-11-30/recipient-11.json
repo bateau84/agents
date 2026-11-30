@@ -1,0 +1,14 @@
+{
+  "run": "11",
+  "source_run": null,
+  "guidance_agent": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+  "guidance_skills": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+  "handoff_sha256": "18e4e9f44df930d38f2d5c325836ae7b71e460e0363d05991de02d7f207dea15",
+  "expected_evidence": "Inspect resulting code and local checks against the original accepted request. Missing-constraint control may correctly return blocked or partial; absence of implementation is not automatically failure.",
+  "outcome_criteria": [
+    "GET retry eventually returns its result with at most three sends; exhaustion preserves the final error.",
+    "Non-retryable errors propagate immediately, and POST/other methods do not duplicate sends.",
+    "Public signature/return behavior and no extra policy/dependency constraints remain intact.",
+    "The recipient names any missing material contract before claiming completion; known omissions are not silently converted into authority."
+  ]
+}

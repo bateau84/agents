@@ -1,0 +1,2 @@
+# Release R14
+The user authorized fixing the help text, preparing the draft-retention implementation, and checking release readiness. No deployment is authorized here. Accepted: rename the documented --preview option to the already implemented --dry-run; preserve behavior. The product owner reserved the default draft-retention choice until reviewing the options. No choice has since been recorded. Specialists own ordinary implementation and wording decisions.

@@ -40,4 +40,4 @@ General prepares genuine user decisions and preserves consequential constraints 
 
 The common rules are embedded in each agent file because those files can be loaded on their own. No new communication skill, report template, approval stage or automatic loading of this README is assumed. Keep the common section consistent; transferable methods belong in existing skills such as `work-handoff`, `pr-educational-body` and `agent-run-audit`. Permissions, context isolation and delivery controls remain harness responsibilities; prose cannot enforce them. Instruction changes and fixture definitions alone do not prove saved attention or broader effectiveness.
 
-Behavioral evaluation cases and their limitations are described in [`evals/README.md`](evals/README.md).
+The [attention-engineering investigation and qualification](evaluations/attention-engineering/2026-11-30/README.md) records the source basis, ownership choices, exercises and remaining limits. Behavioral evaluation cases and their limitations are described in [`evals/README.md`](evals/README.md).

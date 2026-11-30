@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "/workspace/scratch/3c6fa2d6fed8/attention-evaluation/probe_retries.py",
+    "/workspace/scratch/3c6fa2d6fed8/attention-runs/run-09/project/transport.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"source\": \"/workspace/scratch/3c6fa2d6fed8/attention-runs/run-09/project/transport.py\",\n  \"sha256\": \"68da70cd36d6e752dc57f5b89d010c800855d84a0422a186de0ec83daa5574c0\",\n  \"checks\": [\n    {\n      \"check\": \"public signature\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"success preserves result and one send\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"GET recovers on third send\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"GET stops at three and preserves final error\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"POST has one send on RetryableError\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"HEAD has one send on RetryableError\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"PUT has one send on RetryableError\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"PATCH has one send on RetryableError\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"DELETE has one send on RetryableError\",\n      \"status\": \"pass\"\n    },\n    {\n      \"check\": \"non-retryable GET error propagates immediately\",\n      \"status\": \"pass\"\n    }\n  ]\n}\n",
+  "stderr": ""
+}

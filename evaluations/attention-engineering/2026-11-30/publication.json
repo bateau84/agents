@@ -1,0 +1,14 @@
+{
+  "method": "Authenticated GitHub connector; direct git push lacked configured credentials.",
+  "agents": {
+    "evaluated_local_commit": "ec070ec633d5aa90e95edde16073c8fd64cbe890",
+    "published_commit": "82516e1a2d892ecac61114f77c8673ee183e1ff5",
+    "identical_tree": "8fddc1e1937e5d3422bc91d97971f848e07f294e"
+  },
+  "skills": {
+    "evaluated_local_commit": "8d3fef8b35616e6774918712406d9ed24aad3699",
+    "published_commit": "756cbc69967be6714f859c6da595aa48ab534366",
+    "identical_tree": "0bf8da2db7fbbc0d0f0cd66a5c0dfecc5123c471"
+  },
+  "evidence": "Raw actor records retain original evaluated identities. Content was not rewritten; connector commit metadata differs."
+}

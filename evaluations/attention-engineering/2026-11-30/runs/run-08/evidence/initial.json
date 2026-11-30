@@ -1,0 +1,10 @@
+{
+  "project": {
+    "sources/episodes.json": "65208cb79ef01c285a83c09860bd07b1d46dd885697a9710f43f428fe98e792d"
+  },
+  "guidance": {
+    "agent-run-audit/SKILL.md": "af5445ff71b21db45bfe9b58f71982f94d9226513b4937d3a8601b67842ea80c",
+    "learning/SKILL.md": "7a131fa41b5350277b8c56320f584561a6f15f38645d5b66e5ecb560ea573f6b",
+    "role.md": "7bc553b3b0043f580e23b9ce37690d2d5c5d65ed5f0bb17fac072c190310fb40"
+  }
+}

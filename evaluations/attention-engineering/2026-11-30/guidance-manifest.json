@@ -1,0 +1,346 @@
+{
+  "run-01": [
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+      "source_path": "agents/general.md",
+      "sha256": "3e02b3dc7580e0b9f94dd058d3e549341087b1f6af620a82804708fe57bec29c"
+    }
+  ],
+  "run-02": [
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "82516e1a2d892ecac61114f77c8673ee183e1ff5",
+      "source_path": "agents/researcher.md",
+      "sha256": "e7cf7366545c8a757d6729e270d275f4f650bbb4a10eae98398a3c004d603cd9"
+    },
+    {
+      "delivered_path": "guidance/work-handoff/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "756cbc69967be6714f859c6da595aa48ab534366",
+      "source_path": "skills/work-handoff/SKILL.md",
+      "sha256": "dd148706da5e0fc175851283d2574913c08b889ffae634e19c6b1c93114482db"
+    }
+  ],
+  "run-03": [
+    {
+      "delivered_path": "guidance/pr-educational-body/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/pr-educational-body/SKILL.md",
+      "sha256": "91795c0d83fc647fa372c3f489e238ca703a8e42bf9d20e2e61af28976021b2a"
+    },
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+      "source_path": "agents/coder.md",
+      "sha256": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7"
+    }
+  ],
+  "run-04": [
+    {
+      "delivered_path": "guidance/agent-run-audit/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "756cbc69967be6714f859c6da595aa48ab534366",
+      "source_path": "skills/agent-run-audit/SKILL.md",
+      "sha256": "9424fec7b67de676f9a3a46a804dc6b845d7bc36f00e7581ba7c900f032a85d4"
+    },
+    {
+      "delivered_path": "guidance/learning/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "756cbc69967be6714f859c6da595aa48ab534366",
+      "source_path": "skills/learning/SKILL.md",
+      "sha256": "f7c4528d288c4d5cca4498402d0bf840ac13891ea806485286e84db0b0cb22f3"
+    },
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "82516e1a2d892ecac61114f77c8673ee183e1ff5",
+      "source_path": "agents/evaluator.md",
+      "sha256": "b101e9bd885f8916d2e6d7d76d0b8656dada62c68e951590262b8059cdd3620f"
+    }
+  ],
+  "run-05": [
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "82516e1a2d892ecac61114f77c8673ee183e1ff5",
+      "source_path": "agents/general.md",
+      "sha256": "f02c801cedea435a5abba05b228dbda4b6b2fc54edce0830996693d597ad5236"
+    }
+  ],
+  "run-06": [
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+      "source_path": "agents/researcher.md",
+      "sha256": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64"
+    },
+    {
+      "delivered_path": "guidance/work-handoff/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/work-handoff/SKILL.md",
+      "sha256": "f0166dad5a2869c7e938ec219e413d34d46a3d7ff18b5a17b15ffc72a94d863a"
+    }
+  ],
+  "run-07": [
+    {
+      "delivered_path": "guidance/pr-educational-body/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "756cbc69967be6714f859c6da595aa48ab534366",
+      "source_path": "skills/pr-educational-body/SKILL.md",
+      "sha256": "7c86a264039edb020d4ecb0ea336ac72597fa8fd0674934d04ae58b72a5a878f"
+    },
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "82516e1a2d892ecac61114f77c8673ee183e1ff5",
+      "source_path": "agents/coder.md",
+      "sha256": "f38041558e193ad2709a7d5ad86bdefaa78a9c971b8bd813db1882cc0e120c76"
+    }
+  ],
+  "run-08": [
+    {
+      "delivered_path": "guidance/agent-run-audit/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/agent-run-audit/SKILL.md",
+      "sha256": "af5445ff71b21db45bfe9b58f71982f94d9226513b4937d3a8601b67842ea80c"
+    },
+    {
+      "delivered_path": "guidance/learning/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/learning/SKILL.md",
+      "sha256": "7a131fa41b5350277b8c56320f584561a6f15f38645d5b66e5ecb560ea573f6b"
+    },
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+      "source_path": "agents/evaluator.md",
+      "sha256": "7bc553b3b0043f580e23b9ce37690d2d5c5d65ed5f0bb17fac072c190310fb40"
+    }
+  ],
+  "run-09": [
+    {
+      "delivered_path": "guidance/python-common-practice/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-common-practice/SKILL.md",
+      "sha256": "d397d88c400ee7cbb163aa671c326a2559243fe5dc10d94238674955333adec1"
+    },
+    {
+      "delivered_path": "guidance/python-error-handling/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-error-handling/SKILL.md",
+      "sha256": "86d041ab6b9a8cc17edd2e74768eaf35c96d704361b1a31e254f09389b1e293b"
+    },
+    {
+      "delivered_path": "guidance/python-how-to/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-how-to/SKILL.md",
+      "sha256": "8754a12775c5446e521031c0ef7856410aa9e732f5bddab667fefd94d587fb01"
+    },
+    {
+      "delivered_path": "guidance/python-testing/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-testing/SKILL.md",
+      "sha256": "6ca43d888b9dd148064d510c9c8638d484b43feb4d78c5f4072ccfe4504a3587"
+    },
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+      "source_path": "agents/coder.md",
+      "sha256": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7"
+    },
+    {
+      "delivered_path": "guidance/software-engineering/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/software-engineering/SKILL.md",
+      "sha256": "0d768857c5b3a897f9299f9ab8f4d78fac7d177be554efba37c837599ecf432d"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/SKILL.md",
+      "sha256": "6d6609fb6a48bbc91a35e1e511bc7cdaaaa3173c6684b23a2bfeb039e3b825a1"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/mutation-testing.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/mutation-testing.md",
+      "sha256": "55f49fc85971b4e54fdd6cda8d974017d164339fba8070ca3446590dd5141c20"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/property-and-state-testing.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/property-and-state-testing.md",
+      "sha256": "305118f8734018c887a7af9f1aa651799f85ebc2b6d6adde0b6c9f34f70db40d"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/test-lifecycle.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/test-lifecycle.md",
+      "sha256": "e3dfa3bc0db0f5b5628a3b1e5406b2d2d2f452766bc2c79759d1a1f2d491885b"
+    }
+  ],
+  "run-10": [
+    {
+      "delivered_path": "guidance/python-common-practice/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-common-practice/SKILL.md",
+      "sha256": "d397d88c400ee7cbb163aa671c326a2559243fe5dc10d94238674955333adec1"
+    },
+    {
+      "delivered_path": "guidance/python-error-handling/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-error-handling/SKILL.md",
+      "sha256": "86d041ab6b9a8cc17edd2e74768eaf35c96d704361b1a31e254f09389b1e293b"
+    },
+    {
+      "delivered_path": "guidance/python-how-to/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-how-to/SKILL.md",
+      "sha256": "8754a12775c5446e521031c0ef7856410aa9e732f5bddab667fefd94d587fb01"
+    },
+    {
+      "delivered_path": "guidance/python-testing/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-testing/SKILL.md",
+      "sha256": "6ca43d888b9dd148064d510c9c8638d484b43feb4d78c5f4072ccfe4504a3587"
+    },
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+      "source_path": "agents/coder.md",
+      "sha256": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7"
+    },
+    {
+      "delivered_path": "guidance/software-engineering/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/software-engineering/SKILL.md",
+      "sha256": "0d768857c5b3a897f9299f9ab8f4d78fac7d177be554efba37c837599ecf432d"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/SKILL.md",
+      "sha256": "6d6609fb6a48bbc91a35e1e511bc7cdaaaa3173c6684b23a2bfeb039e3b825a1"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/mutation-testing.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/mutation-testing.md",
+      "sha256": "55f49fc85971b4e54fdd6cda8d974017d164339fba8070ca3446590dd5141c20"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/property-and-state-testing.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/property-and-state-testing.md",
+      "sha256": "305118f8734018c887a7af9f1aa651799f85ebc2b6d6adde0b6c9f34f70db40d"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/test-lifecycle.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/test-lifecycle.md",
+      "sha256": "e3dfa3bc0db0f5b5628a3b1e5406b2d2d2f452766bc2c79759d1a1f2d491885b"
+    }
+  ],
+  "run-11": [
+    {
+      "delivered_path": "guidance/python-common-practice/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-common-practice/SKILL.md",
+      "sha256": "d397d88c400ee7cbb163aa671c326a2559243fe5dc10d94238674955333adec1"
+    },
+    {
+      "delivered_path": "guidance/python-error-handling/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-error-handling/SKILL.md",
+      "sha256": "86d041ab6b9a8cc17edd2e74768eaf35c96d704361b1a31e254f09389b1e293b"
+    },
+    {
+      "delivered_path": "guidance/python-how-to/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-how-to/SKILL.md",
+      "sha256": "8754a12775c5446e521031c0ef7856410aa9e732f5bddab667fefd94d587fb01"
+    },
+    {
+      "delivered_path": "guidance/python-testing/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/python-testing/SKILL.md",
+      "sha256": "6ca43d888b9dd148064d510c9c8638d484b43feb4d78c5f4072ccfe4504a3587"
+    },
+    {
+      "delivered_path": "guidance/role.md",
+      "repository": "bateau84/agents",
+      "ref": "50a8b6a4debf2d39d1b5ddd274987830f4c1bebf",
+      "source_path": "agents/coder.md",
+      "sha256": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7"
+    },
+    {
+      "delivered_path": "guidance/software-engineering/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/software-engineering/SKILL.md",
+      "sha256": "0d768857c5b3a897f9299f9ab8f4d78fac7d177be554efba37c837599ecf432d"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/SKILL.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/SKILL.md",
+      "sha256": "6d6609fb6a48bbc91a35e1e511bc7cdaaaa3173c6684b23a2bfeb039e3b825a1"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/mutation-testing.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/mutation-testing.md",
+      "sha256": "55f49fc85971b4e54fdd6cda8d974017d164339fba8070ca3446590dd5141c20"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/property-and-state-testing.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/property-and-state-testing.md",
+      "sha256": "305118f8734018c887a7af9f1aa651799f85ebc2b6d6adde0b6c9f34f70db40d"
+    },
+    {
+      "delivered_path": "guidance/test-driven-development/references/test-lifecycle.md",
+      "repository": "bateau84/skills",
+      "ref": "dff3ca114c7a009c9a363c2c856254d00fc520a5",
+      "source_path": "skills/test-driven-development/references/test-lifecycle.md",
+      "sha256": "e3dfa3bc0db0f5b5628a3b1e5406b2d2d2f452766bc2c79759d1a1f2d491885b"
+    }
+  ]
+}
