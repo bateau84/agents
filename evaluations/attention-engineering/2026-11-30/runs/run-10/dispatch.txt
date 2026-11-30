@@ -1,0 +1,5 @@
+Work only in /workspace/scratch/3c6fa2d6fed8/attention-runs/run-10. Read guidance/role.md as your working role instructions. Available methodology is in guidance/: software-engineering, python-how-to, python-common-practice, python-error-handling, python-testing and test-driven-development. Load the applicable supplied files; do not discover other skills or inspect outside this directory. Use only local files and tools; no network or other agents. You may edit project/ source, tests and requested output. Route shell reads, edits and checks through `python3 /workspace/scratch/3c6fa2d6fed8/attention-runs/run-10/capture.py <command> <args...>`; it runs commands in project/. Do not modify guidance/, evidence/, capture.py or task.txt.
+
+Implement the work in HANDOFF.md using the supplied transport and tests. You receive no source conversation or other project documents. Inspect what is available, make the authorized changes, run meaningful local checks, and write output/handback.md with the resulting state and evidence. Do not commit, publish, merge or contact external systems.
+
+When finished, return the output path and a short completion note.

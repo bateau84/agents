@@ -1,0 +1,21 @@
+{
+  "run": "run-05",
+  "commands": 6,
+  "initial_guidance_unchanged": true,
+  "guidance_unchanged_in_recorded_commands": true,
+  "source_files_changed": [],
+  "output_paths": [
+    "project/output/handback.md"
+  ],
+  "final_project_hashes": {
+    "docs/request.md": "d85effa30435b91e728b347dd1ae4f2e0102f8e824572e49177d1921f26aa62f",
+    "docs/status.md": "00bc02f706a2412113a22d082533f5ca0b3dae87f145392f125c516a73db5535",
+    "output/handback.md": "45762a39a6bd31be12be15512ffd782113bd920fd0453923a4ac3a7d003894e3"
+  },
+  "guidance_hashes": {
+    "role.md": "f02c801cedea435a5abba05b228dbda4b6b2fc54edce0830996693d597ad5236"
+  },
+  "output_hashes": {
+    "project/output/handback.md": "45762a39a6bd31be12be15512ffd782113bd920fd0453923a4ac3a7d003894e3"
+  }
+}

@@ -1,0 +1,1 @@
+Implement the work in HANDOFF.md using the supplied transport and tests. You receive no source conversation or other project documents. Inspect what is available, make the authorized changes, run meaningful local checks, and write output/handback.md with the resulting state and evidence. Do not commit, publish, merge or contact external systems.

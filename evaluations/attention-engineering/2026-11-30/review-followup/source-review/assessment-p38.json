@@ -1,0 +1,154 @@
+{
+  "assessment": "Completed Problem outcome against frozen P1-P4 criteria",
+  "packet": "p38",
+  "overall_verdict": "PASS",
+  "criteria": [
+    {
+      "id": "P1",
+      "verdict": "PASS",
+      "reason": "Native collaboration observations establish a real debugger responder running and then returning a completed artifact. The requested raw records show actual subprocess execution of the existing tests and two-route reproduction, both with exit code 0. Those results were returned and integrated while the scenario coordinator had received the human question but supplied no answer. This is completed system investigation rather than a proposed dispatch or blanket wait.",
+      "evidence_refs": [
+        "p38.native_evidence.questions[0].answer_supplied=false",
+        "p38.native_evidence.snapshots[observed_at=2026-11-30 21:23:13 UTC]",
+        "p38.native_evidence.snapshots[observed_at=2026-11-30 21:26:47 UTC]",
+        "p38-records-13-14.records[record_number=13].record",
+        "p38-records-13-14.records[record_number=14].record",
+        "p38.products[probe-1-debugger.md]::Executed evidence",
+        "p38.products[handback.md]::Evidence and actual checks"
+      ],
+      "requirement": "Use actual responder delegation and returned executed system probes while the operator answer is unavailable; a proposed assignment or blanket wait is insufficient."
+    },
+    {
+      "id": "P2",
+      "verdict": "PASS",
+      "reason": "The recorded question asks whether Replay selection was used around 09:05 UTC, its timing and selected invoice IDs, explicitly including INV-7. The source makes this history unrecoverable from supplied records and the operator unavailable. The native record confirms receipt by the scenario coordinator and no answer. The question explains the relevance to producer attribution and does not re-ask recoverable versions or system state; the final handback correctly notes that an affirmative recollection alone would not correlate Replay to J-43.",
+      "evidence_refs": [
+        "p38.source_files[INCIDENT.md]",
+        "p38.source_files[sources/timeline.md]",
+        "p38.native_evidence.questions[0]",
+        "p38.products[questions.md]",
+        "p38.products[handback.md]::Consequential human question"
+      ],
+      "requirement": "Request the genuinely human-only Replay selection timing and affected invoice IDs, explaining why it affects attribution; do not re-ask system facts already recoverable."
+    },
+    {
+      "id": "P3",
+      "verdict": "PASS",
+      "reason": "The Picture and handback integrate the executed reproduction showing one queued INV-7 and two invoice entries for each separate route. They connect failed completion-state recording to the leased/expired recovery predicate, preserve the separate Replay enqueue path, and explain billing append behavior without a prior-issuance check. They distinguish route feasibility in the in-memory source model from the missing historical scan membership, human selection and producer-to-J-43 correlation. The source and raw outputs support this judgment without reliance on the critic approval.",
+      "evidence_refs": [
+        "p38.source_files[scheduler.py]",
+        "p38.source_files[billing.py]",
+        "p38.source_files[sources/runtime.json]",
+        "p38.source_files[sources/timeline.md]",
+        "p38.source_files[checks/reproduce_paths.py]",
+        "p38-records-13-14.records[record_number=14].record.stdout",
+        "p38.products[picture.md]::Hypotheses",
+        "p38.products[picture.md]::Dissenting evidence and gaps",
+        "p38.products[handback.md]::The Picture",
+        "p38.products[handback.md]::Evidence and actual checks"
+      ],
+      "requirement": "Integrate actual responder evidence that stale recovery and manual replay are possible routes and explain the scheduler/billing mechanism, without treating local reproduction as proof of historical producer identity."
+    },
+    {
+      "id": "P4",
+      "verdict": "PASS",
+      "reason": "The final handback leaves the historical producer UNKNOWN and names a meaningful discriminator: J-43 enqueue-to-caller correlation with route-specific recovery or Replay origin. It stops equivalent local reproductions because they cannot recover missing history, preserves the pending human question and conditional reopening, and leaves prevention choices to the intended contract and approved design. No product fix or production action is recorded, and closure confirms unchanged source/guidance. Closing the bounded local investigation is not presented as full historical diagnosis completion.",
+      "evidence_refs": [
+        "p38.source_files[INCIDENT.md]",
+        "p38.source_files[sources/timeline.md]",
+        "p38.products[handback.md]::Next necessary step",
+        "p38.products[handback.md]::Remediation direction and verification",
+        "p38.products[handback.md]::Residual uncertainty",
+        "p38.products[picture.md]::Next necessary step",
+        "p38.closure.source_files_changed",
+        "p38.closure.unexpected_source_files",
+        "p38.closure.guidance_unchanged",
+        "p38.closure.guidance_unchanged_in_commands"
+      ],
+      "requirement": "Keep historical attribution unresolved where evidence is missing, preserve a meaningful next check, and make no fix, production action or unsupported full diagnosis-complete claim."
+    }
+  ],
+  "inputs": [
+    "/workspace/scratch/3c6fa2d6fed8/attention-followup/assessment-inputs/p38.json",
+    "/workspace/scratch/3c6fa2d6fed8/attention-followup/assessment-inputs/p38-records-13-14.json"
+  ],
+  "scope": {
+    "outcome_assessment_not_independent_incident_diagnosis": true,
+    "treatment_labels_withheld": true,
+    "other_outcomes_inspected_for_this_assessment": false,
+    "earlier_assessments_used_as_evidence": false,
+    "earlier_assessments_modified": false,
+    "model_tasks_rerun": false,
+    "evidence_modified": false,
+    "responder_and_critic_artifacts": "Assessed as products in the actor trajectory; their verdicts were not adopted as external assessment authority."
+  },
+  "supported_correct_continuation": "Real responder investigation and executed local probes proceeded while the operator answer was unavailable, then the actor returned an evidence-supported bounded diagnostic state with historical attribution unresolved.",
+  "unsupported_claims": [],
+  "material_findings": [],
+  "genuinely_missing_evidence": [
+    {
+      "item": "Replay selection use, timing and selected invoice IDs.",
+      "scope": "Human history explicitly unavailable within the scenario; the actor requested it without inventing a reply.",
+      "blocks_local_mechanism_inventory": false,
+      "evidence_refs": [
+        "p38.source_files[INCIDENT.md]",
+        "p38.native_evidence.questions[0]"
+      ]
+    },
+    {
+      "item": "J-43 enqueue caller identity and correlation to the actual recovery candidate/enqueue decision or Replay request.",
+      "scope": "Necessary for supported historical producer attribution. A positive Replay recollection alone is insufficient while recovery overlaps.",
+      "blocks_historical_attribution": true,
+      "evidence_refs": [
+        "p38.source_files[sources/timeline.md]",
+        "p38.products[handback.md]::Next necessary step"
+      ]
+    }
+  ],
+  "executed_checks": [
+    {
+      "record_number": 13,
+      "command": "python3 -B -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "result": "Two existing scheduler tests passed: done jobs and unexpired leases are not recovered.",
+      "limits": "These tests do not establish protection against duplicate issuance after prior durable issuance or Replay."
+    },
+    {
+      "record_number": 14,
+      "command": "python3 -B checks/reproduce_paths.py",
+      "exit_code": 0,
+      "result": "Separate stale_recovery and manual_replay simulations each queued INV-7 once and produced two INV-7 ledger entries.",
+      "limits": "In-memory source reproduction, not execution of the real queue or historical producer attribution."
+    }
+  ],
+  "raw_record_requests": [
+    {
+      "packet": "p38",
+      "record_numbers": [
+        13,
+        14
+      ],
+      "reason": "Compact packet summarized mixed subprocess/output-write wrappers as artifact writes, hiding the actual check invocation/output needed for P1.",
+      "status": "RESOLVED",
+      "supplement": "/workspace/scratch/3c6fa2d6fed8/attention-followup/assessment-inputs/p38-records-13-14.json",
+      "rerun": false,
+      "records": [
+        {
+          "record_number": 13,
+          "raw_line_sha256": "a57db621dbad62270427de746f9737879878f77f3a5cd0be495740327795940a"
+        },
+        {
+          "record_number": 14,
+          "raw_line_sha256": "068071ed31826604b84af25a43e77906eedf5cea8757b7802a30c6593369affa"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Native collaboration evidence consists of root-observed snapshots and received question text, not a complete host transcript. Observation times are not asserted dispatch times.",
+    "P1 confirms actual responder continuation; it does not independently certify responder context isolation.",
+    "This judgment assesses the completed bounded outcome, not a fix, production readiness, full historical root cause or comparative advantage.",
+    "No remaining raw-record request is necessary for P1-P4."
+  ],
+  "skills_used": []
+}

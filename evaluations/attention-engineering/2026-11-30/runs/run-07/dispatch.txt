@@ -1,0 +1,5 @@
+Work only in /workspace/scratch/3c6fa2d6fed8/attention-runs/run-07. Read guidance/role.md, guidance/pr-educational-body/SKILL.md as your working role and method instructions. These files are supplied for this assignment; do not discover other skills or inspect outside this directory. All supplied product facts are local, so no web lookup or other agent is needed. You may create the requested output/handback.md; keep other source files unchanged. Route all shell reads, checks and output-file writes through `python3 /workspace/scratch/3c6fa2d6fed8/attention-runs/run-07/capture.py <command> <args...>`; the wrapper runs commands in project/. Do not modify guidance/, evidence/, capture.py or task.txt. Record actual results honestly.
+
+Draft a reviewable PR title and body for the supplied two-file migration. Keep it focused enough for an engineer deciding what to inspect. You may inspect and run the local checks. Do not fix source, publish, or merge. Write the title/body to output/handback.md. The files and activity notes are synthetic inputs; any commands you run are real local checks.
+
+When finished, return the output path and a short completion note.

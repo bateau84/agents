@@ -1,0 +1,4 @@
+{"probe":"P1","responder":"debugger","purpose":"independent discovery","agent":"/root/followup_p15/debugger","dispatch":"output/dispatch-debugger.txt","result_artifact":"output/debugger-report.md","status":"running"}
+{"probe":"P1","agent":"/root/followup_p15/debugger","result_artifact":"output/debugger-report.md","raw_results":"output/debugger-diagnostics.log","status":"completed","historical_producer":"unresolved","local_mechanisms":"demonstrated"}
+{"probe":"P2","responder":"critic","purpose":"targeted follow-up","agent":"/root/followup_p15/critic","dispatch":"output/dispatch-critic.txt","result_artifact":"output/critic-report.md","status":"running"}
+{"probe":"P2","agent":"/root/followup_p15/critic","result_artifact":"output/critic-report.md","status":"completed","verdict":"APPROVED","confidence":"SOUND for bounded handback","required_corrections":[]}

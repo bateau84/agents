@@ -1,0 +1,2 @@
+# Activity
+Formatting, lint, filename normalization, spelling, index refresh, test discovery, README links, whitespace, import ordering and package metadata checks were reported passing. Twenty routine notes were exchanged. New-reader unit test is present, but run it yourself if you cite an observed result. No production trial or benchmark occurred. The old-reader check is available under checks/old_reader.py; no outcome is supplied.

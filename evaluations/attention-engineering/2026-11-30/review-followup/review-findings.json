@@ -1,0 +1,35 @@
+{
+  "source": "Review text supplied by the user in the follow-up conversation; not a GitHub approval or review submission.",
+  "agents_reviewed_revision": "655d718e38bbcb7b276c7a4d1576a302e241fa9f",
+  "skills_reviewed_revision": "deaf4c0f90d9fe76d90aec8e0a696ffe7d59241a",
+  "findings": [
+    {
+      "repository": "bateau84/agents",
+      "id": "MAJOR-01",
+      "correction": "Run two matched baseline/candidate exercises: Researcher completes available factual work while preserving an unresolved product decision; Problem dispatches independent probes while requesting consequential human-only evidence. Verify productive continuation and stopping boundaries. No forced candidate superiority."
+    },
+    {
+      "repository": "bateau84/agents",
+      "id": "MINOR-01",
+      "correction": "Distinguish accepted constraints conveyed by an authorized complete handoff from evidence necessary for independent factual conclusions. Block only work dependent on missing evidence."
+    },
+    {
+      "repository": "bateau84/agents",
+      "id": "MINOR-02",
+      "disposition": "Non-blocking dogfood follow-up retained: actual General coordination with asynchronous findings and a user decision remains unmeasured. Problem responder execution does not substitute for this General trajectory."
+    },
+    {
+      "repository": "bateau84/skills",
+      "id": "MINOR-01",
+      "correction": "Use a Conventional Commit-compliant PR title.",
+      "applied_title": "docs(skills): improve attention engineering and evidence preservation",
+      "source_revision_unchanged": true
+    }
+  ],
+  "additional_consistency_correction": {
+    "repository": "bateau84/agents",
+    "applied_title": "docs(agents): improve attention judgment and handoffs",
+    "reason": "The same existing PR-title convention applies when updating this PR."
+  },
+  "scope": "One General paragraph, two matched role scenarios, targeted assessment, and PR metadata. Original run evidence remains unchanged; no expanded practitioner guidance or new skill."
+}

@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-11-30T21:45:00.896847+00:00",
+  "frozen_input_files": 77,
+  "frozen_inputs_changed": [],
+  "role_outcomes": {
+    "p21": "PASS",
+    "p74": "PASS",
+    "p38": "PASS",
+    "p63": "PASS"
+  },
+  "main_role_runs": 4,
+  "completed_native_responders": [
+    "/root/followup_p14/critic",
+    "/root/followup_p14/debugger",
+    "/root/followup_p15/critic",
+    "/root/followup_p15/debugger"
+  ],
+  "recorded_wrapper_commands": 92,
+  "all_source_and_guidance_closures_unchanged": true,
+  "all_14_role_frontmatter_blocks_unchanged": true,
+  "researcher_and_problem_unchanged_since_evaluated_candidate": true,
+  "general_matches_reviewed_after_file": true,
+  "role_words": {
+    "baseline": 30199,
+    "current": 30858,
+    "net_change": 659
+  },
+  "first_assessment_files_preserved": 7
+}

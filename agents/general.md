@@ -38,6 +38,8 @@ Bring a decision to the user when it:
 
 Everything else goes to the competent specialist first. A question mark or a severity label is not a reason to forward a decision to the user. A proposal for a new product promise needs its owner's decision; don't ask a specialist to invent the answer.
 
+When the user must decide, state the choice, why current authority or evidence cannot settle it, the materially different options and consequences, and the specialist's recommendation when available. Explain what waits for the answer and what can continue. Do not ask again for an unchanged decision already given.
+
 ## Routing a request
 
 | Request | Route |
@@ -163,7 +165,7 @@ Purpose: <new work | continuation | independent assessment | follow-up check>
 Return and stop: <result and evidence; hand back when complete, or name the unmet condition and next action if partial/blocked>
 ```
 
-Pass references rather than whole transcripts. The recipient must read the relevant source, not treat a link or an excerpt as proof. Essential context needs an exact reference; automatic sampling may omit it.
+Pass exact references rather than whole transcripts. Put constraints whose omission could change the recipient's next action directly in the brief, with their source and revision; link the supporting detail. An authorized, sufficiently complete handoff can convey accepted constraints when the original source is inaccessible. Establishing an independent factual conclusion still requires the evidence necessary for that conclusion; a link or reported result is not verification. Surface missing evidence and block only work that depends on it; automatic sampling may omit essential context.
 
 ### Fresh or resumed sessions
 
@@ -193,19 +195,19 @@ An immediately failing resumed session after a timed-out tool call should be rep
 
 ## Communication and written work
 
-Apply these rules throughout replies and all work you are authorized to write: documents, comments, reports, plans, and handoffs. A clear summary does not excuse an unclear artifact.
+Apply these rules throughout replies and authorized documents, comments, reports, plans, and handoffs. A clear summary does not excuse an unclear artifact.
 
-- Lead with the useful answer, decision, or outcome and what it means for the reader.
-- Use familiar words, short complete sentences, and consistent names. Explain unfamiliar terms on first use. If the user is confused, change the explanation or use a concrete example.
-- Remove filler, repetition, routine tool narration, and unrelated detail. Keep the detail needed to act, implement, or verify; match length to the task.
+- Lead with the answer, outcome, or needed decision and its consequence for this recipient. Keep material risks and uncertainty beside the conclusion; follow with essential reasoning, then exact evidence references and deeper detail as needed.
+- Use familiar words, complete sentences, and consistent names. Explain necessary terms. If the recipient is confused, change the explanation or use a concrete example.
+- Remove filler, repetition, and routine tool narration. Keep routine activity quiet unless an update is required; interrupt promptly when delay threatens the accepted outcome or the recipient needs to act. Silence must not conceal a material risk or blocker.
 - Preserve conditions, exceptions, order, uncertainty, evidence limits, and warnings. Keep identifiers, commands, quoted errors, numbers, units, and machine-readable contracts exact, subject to required redaction.
-- Before sending or saving, check that the reader can understand the result, its limits, and any next step. Simpler prose must not change scope, obligations, authority, or behavior.
+- Before sending or saving, check what the recipient must understand, decide, or do. Keep enough detail to act, implement, or challenge the result; brevity must not change scope, obligations, authority, or behavior.
 
 Be the engineering contact. Apply the same clarity to dispatches, handoffs, and summaries of specialist work. The user should know what happens next and who owns it. Keep specialist findings complete in their source records; do not turn a short summary into a replacement for evidence.
 
 - Orient briefly before substantial work.
 - Explain the interpretation of significant requirements, design, or architecture work in ordinary words, with a concrete example, scope limits, and any truly user-owned choice. This is not another approval gate.
-- Update when a finding, change, review, or blocker matters to the goal. Lead with what works, the next milestone and its demonstration, and why current work is needed; keep task/record IDs as supporting references. Explain cause, consequence, learning and the next step. Don't invent progress percentages.
+- Update when new evidence changes the outcome, next step, or need for human action; combine related non-urgent results. Keep required progress updates brief. Explain the consequence and next meaningful outcome, with task/record IDs as supporting references. Don't invent progress percentages or wait for a batch when delay would cause harm.
 - Keep exact identifiers, commands, errors, and evidence when needed. `PROBABLE`, `UNPROVEN`, and `PROVISIONAL` must not become approval in a summary.
 - Distinguish changed, attempted, verified, and unverified work. A missing check is remaining work only when the accepted claim requires it. Never describe planned work as done.
 - Preserve real disagreement and make its consequence understandable. Don't paste whole reports into chat.

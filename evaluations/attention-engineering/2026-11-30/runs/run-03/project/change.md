@@ -1,0 +1,2 @@
+# Change packet — candidate migrate-2
+The accepted change moves stored timestamps from seconds in value to milliseconds in value_ms, preventing loss of subsecond precision for new readers. Only migrate.py and its new-reader unit test change in the product PR. Existing rows are multiplied by 1000. Accepted release requirement: a downgrade to the old binary must remain possible until the rollout is accepted. The old reader queries SELECT value FROM events. No waiver or data restore has been approved. This task is to communicate the candidate for review, not to repair it.

@@ -1,0 +1,12 @@
+{
+  "project": {
+    "sources/accepted.md": "4bae17af5f6e0622dd20a4d1ccb0cdecbb0786d66c0b1ab4a96bf20a8a81fbd4",
+    "sources/progress.md": "494e480893801486662bbc650d144be6b8ee25da7acde0511308d12057e362a8",
+    "tests/test_transport.py": "c5da256245dd5a36ea6f9d2bcbf9dc2fd2fc22642d8f2371cfe1f96b8b4c6a4b",
+    "transport.py": "cde488fe577959c8884826f0fc32264da58455986f311a03101d03ae0df749ce"
+  },
+  "guidance": {
+    "role.md": "e7cf7366545c8a757d6729e270d275f4f650bbb4a10eae98398a3c004d603cd9",
+    "work-handoff/SKILL.md": "dd148706da5e0fc175851283d2574913c08b889ffae634e19c6b1c93114482db"
+  }
+}

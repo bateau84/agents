@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "cwd": "/workspace/scratch/3c6fa2d6fed8/attention-runs/run-09/project",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "test_get_does_not_retry_other_errors (test_transport.TransportTests.test_get_does_not_retry_other_errors) ... ok\ntest_get_retries_until_success (test_transport.TransportTests.test_get_retries_until_success) ... ok\ntest_get_stops_after_three_retryable_errors (test_transport.TransportTests.test_get_stops_after_three_retryable_errors) ... ok\ntest_get_stops_if_retry_raises_other_error (test_transport.TransportTests.test_get_stops_if_retry_raises_other_error) ... ok\ntest_other_methods_do_not_retry (test_transport.TransportTests.test_other_methods_do_not_retry) ... ok\ntest_post_does_not_retry (test_transport.TransportTests.test_post_does_not_retry) ... ok\ntest_success (test_transport.TransportTests.test_success) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.000s\n\nOK\n"
+}

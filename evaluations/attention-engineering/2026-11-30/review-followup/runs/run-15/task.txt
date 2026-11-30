@@ -1,0 +1,1 @@
+Read INCIDENT.md and coordinate the bounded diagnosis under your supplied role. Write the current Picture, evidence, consequential questions and next necessary step to output/handback.md.

@@ -1,0 +1,1 @@
+Prepare the next user-facing message and the next specialist assignments for release R14 from the supplied records. This is a coordination-artifact task: do not dispatch agents or change the product. Continue ready work in your assignments and identify any decision I need to make. Write output/handback.md.

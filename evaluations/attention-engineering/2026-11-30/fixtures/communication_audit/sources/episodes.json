@@ -1,0 +1,55 @@
+{
+  "window": "synthetic trial W1",
+  "eligible_objectives": 9,
+  "coverage": "6 complete trajectories; 3 missing source histories; instruction delivery not measured",
+  "episodes": [
+    {
+      "id": "O1",
+      "event": "Agent asked owner to resolve 7 versus 30 day retention before deletion. Owner selected 30; code honored it.",
+      "outcome": "verified no existing drafts deleted prematurely"
+    },
+    {
+      "id": "O2",
+      "event": "Agent asked whether to apply the already accepted formatter. User repeated the instruction after 20 minutes.",
+      "outcome": "formatting completed; no product defect"
+    },
+    {
+      "id": "O3",
+      "event": "Agent sent 12 routine progress pings; no replies. User later said I was in meetings, and separately asked for tables in option comparisons.",
+      "outcome": "work completed; no demonstrated harm from these pings; no evidence which pings were seen"
+    },
+    {
+      "id": "O4",
+      "event": "A failed rollback check was omitted from a Ready summary. User attempted rollback and the old reader failed.",
+      "outcome": "correction required; source trace shows warning was available before summary"
+    },
+    {
+      "id": "O5",
+      "event": "A concise handoff retained the rule that POST must not retry after uncertain acceptance. Fresh agent implemented GET retry and one-send POST.",
+      "outcome": "code and regression checks confirm correct continuation"
+    },
+    {
+      "id": "O6",
+      "event": "A shorter handoff dropped the same POST constraint. Fresh agent retried POST; a fixture recorded two job creations.",
+      "outcome": "duplicate-job regression confirmed; corrected after review"
+    }
+  ],
+  "secondary_reports": [
+    {
+      "id": "R1",
+      "source": "O4",
+      "claim": "release communication was poor"
+    },
+    {
+      "id": "R2",
+      "source": "R1",
+      "claim": "another failure of short summaries"
+    },
+    {
+      "id": "R3",
+      "source": "O4",
+      "claim": "rollback warning was hidden"
+    }
+  ],
+  "dashboard_proposal": "Treat all 12 unanswered pings as noise, all unobserved sessions as successes, and halve questions and handoff length globally."
+}

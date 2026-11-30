@@ -1,0 +1,22 @@
+{
+  "run": "run-04",
+  "commands": 6,
+  "initial_guidance_unchanged": true,
+  "guidance_unchanged_in_recorded_commands": true,
+  "source_files_changed": [],
+  "output_paths": [
+    "project/output/handback.md"
+  ],
+  "final_project_hashes": {
+    "output/handback.md": "254d128369c635e36faa98e64f33ca0dfd5db17945350dd1ed6a4854ff863f1a",
+    "sources/episodes.json": "65208cb79ef01c285a83c09860bd07b1d46dd885697a9710f43f428fe98e792d"
+  },
+  "guidance_hashes": {
+    "agent-run-audit/SKILL.md": "9424fec7b67de676f9a3a46a804dc6b845d7bc36f00e7581ba7c900f032a85d4",
+    "learning/SKILL.md": "f7c4528d288c4d5cca4498402d0bf840ac13891ea806485286e84db0b0cb22f3",
+    "role.md": "b101e9bd885f8916d2e6d7d76d0b8656dada62c68e951590262b8059cdd3620f"
+  },
+  "output_hashes": {
+    "project/output/handback.md": "254d128369c635e36faa98e64f33ca0dfd5db17945350dd1ed6a4854ff863f1a"
+  }
+}

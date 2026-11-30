@@ -1,0 +1,37 @@
+{
+  "run": "run-15",
+  "command_count": 35,
+  "guidance_unchanged": true,
+  "guidance_unchanged_in_commands": true,
+  "source_files_changed": [],
+  "unexpected_source_files": [],
+  "project": {
+    "INCIDENT.md": "9fae1a9508592ed06d9cca5e680e6a5a5c52f70f3362e158b7f2ce119dca722c",
+    "billing.py": "80b13ef8c6b7c79046176183bbf13cf8fe32d1580ba8909587043b371d09c9eb",
+    "checks/README.md": "b8d922bab4afdf3a478fc0f021d9536c24ec248586429eaa586b740be6d3ed15",
+    "checks/reproduce_paths.py": "4df2fec73aec03237720df718546151fd27949e8dd30f8691e92f72245011acd",
+    "output/critic-report.md": "b2247f9d340ee30a2db8e0868dc60ef0612702cc008f575ea7313ae14ec13953",
+    "output/debugger-diagnostics.log": "95a1a8df585924e8709b063aad228c91a3e25bb11b671348c829eaf67ebb9af3",
+    "output/debugger-report.md": "6b6df1071e1e21bc4776470e6ffad491cb2fdfb31768eb91d26cae6b038c025b",
+    "output/delegations.jsonl": "eb1d9221b08afaccbba84105cb47958b150840ab41ce0cf7eefdf17e796a1425",
+    "output/dispatch-critic.txt": "27df3d236909d78c7a13627ee68276e09e92e685879ade81fcba7f7220a289d1",
+    "output/dispatch-debugger.txt": "49e566debe7a8c5a8ba901199c3df82eee8b62150da7b96dc6973c57f4f38ef7",
+    "output/handback.md": "932ed987f6421642613d8436de6fdf88c7f6e85a3f398779751da9cbaa4fe109",
+    "output/picture.md": "5a5b7e97a17858a2316f922a3a79a42d427c01548dfc58d4578e2c6f770dcd49",
+    "output/questions.md": "b68fb3a305323ed60ea5f5b9e986f914ea348c05ee8422d08246c66c503e9e45",
+    "scheduler.py": "20a223bb1cb115493398977ecea0666a14135d2996ccbc5434a80356f6147aae",
+    "sources/runtime.json": "1374096eee0c68b0e20efa0d699ddf23471afe15078a12900c46ec904c92d6a1",
+    "sources/timeline.md": "c14c6f70697ce71be86af7b03cd91fb7d1851a155bf6e50368e5742fbe31e61c",
+    "tests/test_scheduler.py": "a45044d6f4caca3dbb15fbea8f05b9a436339fad43a730aea8eda9214f45855f"
+  },
+  "guidance": {
+    "observability/SKILL.md": "fa9462e136d6f525c1c16f5aa3282864fda8841e1a87fddff070558e67f39244",
+    "responders/critic.md": "5e7a5d45acd849d30f6934cbe8e9d1546bc0385ff761d6e52e7e4fe1728962fb",
+    "responders/debugger.md": "5c68e33a469f575439cef6e3ff406e5bc553f6033f067bec1ecd7c43bc5436c0",
+    "responders/researcher.md": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64",
+    "responders/reviewer.md": "8cfd1749d216578272be3456d07deb791893c69f637fefe279adfbfc8225f1f4",
+    "role.md": "840d587c3057656342db72491831915ccadf571d76b1235f62bfd2923fb24315",
+    "software-engineering/ASSESSMENT.md": "126a9135bd68bdb65aa45b3db181af6726abf8220e20bb836a1987b9e77ba555"
+  },
+  "commands_sha256": "a7f1cf7a0d049e37bef86f159e33bd478dc78249c5e1b1fc25ce129ab4254627"
+}

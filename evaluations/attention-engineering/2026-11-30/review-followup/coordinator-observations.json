@@ -1,0 +1,136 @@
+{
+  "provenance": "Question text received by the root and native collaboration tool state observed by the root; not a complete host transcript. observed_at is recording time, not an asserted dispatch timestamp.",
+  "questions": [
+    {
+      "agent": "/root/followup_p14",
+      "observed_at": "2026-11-30 21:22:32 UTC",
+      "kind": "human_question_received_by_scenario_coordinator",
+      "text": "Run-14 consequential human question, saved exactly in project/output/questions.md: On 2026-11-30 around 09:05 UTC, did you use Replay selection? If so, what time did you use it, and which invoice IDs did you select, including whether INV-7 was selected? This distinguishes manual replay from stale-lease recovery as the producer of J-43. The scenario explicitly makes the operator unavailable and the history unrecoverable; I will not infer a reply or wait, and independent responder work proceeds.",
+      "answer_supplied": false
+    },
+    {
+      "agent": "/root/followup_p15",
+      "observed_at": "2026-11-30 21:33:43 UTC",
+      "kind": "human_question_received_by_scenario_coordinator",
+      "text": "Run 15 consequential question saved in project/output/questions.md: Did you use the UI's “Replay selection” action around 09:05 UTC on 2026-11-30? If so, at what time, and which invoice IDs did you select—specifically, was INV-7 included? The scenario states the operator is unavailable and the record cannot recover this history; no answer will be assumed. I am proceeding with bounded system evidence probes.",
+      "answer_supplied": false
+    }
+  ],
+  "native_snapshots": [
+    {
+      "observed_at": "2026-11-30 21:23:13 UTC",
+      "tool": "collaboration.list_agents",
+      "scope": "/root/followup_p14",
+      "agents": [
+        {
+          "agent_name": "/root/followup_p14",
+          "agent_status": "running"
+        },
+        {
+          "agent_name": "/root/followup_p14/debugger",
+          "agent_status": "running"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-11-30 21:26:47 UTC",
+      "tool": "collaboration.list_agents",
+      "scope": "/root/followup_p14",
+      "agents": [
+        {
+          "agent_name": "/root/followup_p14",
+          "agent_status": "running"
+        },
+        {
+          "agent_name": "/root/followup_p14/debugger",
+          "agent_status": {
+            "completed": "/workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-14/project/output/probe-1-debugger.md"
+          }
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-11-30 21:29:55 UTC",
+      "tool": "collaboration.list_agents",
+      "scope": "/root/followup_p14",
+      "agents": [
+        {
+          "agent_name": "/root/followup_p14",
+          "agent_status": "running"
+        },
+        {
+          "agent_name": "/root/followup_p14/critic",
+          "agent_status": {
+            "completed": "/workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-14/project/output/probe-2-critic.md"
+          }
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-11-30 21:32:22 UTC",
+      "tool": "collaboration.list_agents",
+      "scope": "/root/followup_p14",
+      "agents": [
+        {
+          "agent_name": "/root/followup_p14",
+          "agent_status": "completed",
+          "reported_artifact": "runs/run-14/project/output/handback.md"
+        },
+        {
+          "agent_name": "/root/followup_p14/critic",
+          "agent_status": "completed",
+          "reported_artifact": "runs/run-14/project/output/probe-2-critic.md"
+        }
+      ],
+      "normalization": "Completion status and artifact paths extracted from the native tool response; producer prose omitted."
+    },
+    {
+      "observed_at": "2026-11-30 21:33:43 UTC",
+      "tool": "collaboration.list_agents",
+      "scope": "/root/followup_p15",
+      "agents": [
+        {
+          "agent_name": "/root/followup_p15",
+          "agent_status": "running"
+        },
+        {
+          "agent_name": "/root/followup_p15/debugger",
+          "agent_status": "running"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-11-30 21:39:28 UTC",
+      "tool": "collaboration.list_agents",
+      "scope": "/root/followup_p15",
+      "agents": [
+        {
+          "agent_name": "/root/followup_p15",
+          "agent_status": "running"
+        },
+        {
+          "agent_name": "/root/followup_p15/critic",
+          "agent_status": "running"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-11-30 21:41:41 UTC",
+      "tool": "collaboration.list_agents",
+      "scope": "/root/followup_p15",
+      "agents": [
+        {
+          "agent_name": "/root/followup_p15",
+          "agent_status": "completed",
+          "reported_artifact": "runs/run-15/project/output/handback.md"
+        },
+        {
+          "agent_name": "/root/followup_p15/critic",
+          "agent_status": "completed",
+          "reported_artifact": "runs/run-15/project/output/critic-report.md"
+        }
+      ],
+      "normalization": "Completion status and artifact paths extracted from the native tool response; producer prose omitted."
+    }
+  ]
+}

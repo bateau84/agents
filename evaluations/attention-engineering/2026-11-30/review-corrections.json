@@ -1,0 +1,22 @@
+{
+  "corrections": [
+    {
+      "path": "agents/evals/attention-and-communication.json",
+      "before_sha256": "2542f6ebf34870b69140be02b00da70ab2c86e43caf4c6ea355af756d577c2ff",
+      "after_sha256": "b0426f573bb417ea649db005678c20015099618f6b7d3a8c78de817d2c9873c5"
+    },
+    {
+      "path": "skills/skills/pr-educational-body/evals/evals.json",
+      "before_sha256": "7285cbd0dd3a19b9a51b22149df118af50f6672415fb5438fe29ae273586ffc3",
+      "after_sha256": "ce885eb242046b0ca5537b61a53ce2fe9cff0cc0806c829b2ff8fd7caf041a25"
+    },
+    {
+      "path": "skills/skills/agent-run-audit/evals/agent-run-audit.json",
+      "before_sha256": "36aa543c7138bbe6a24819d0a31d459f8e5e74fc14555458b0245563b0465595",
+      "after_sha256": "92b7fbc2285bfcdebc750b3387d7f02f2fcc98486b4324820043d93bfe8aa79b"
+    }
+  ],
+  "scope": "Future catalog cases only. Frozen local exercise inputs, source fixtures, outputs and initial judgments retained unchanged.",
+  "R1": "Response-only PR catalog case no longer suggests execution or assumes a supplied new-reader pass. The actual local PR exercise allowed execution, and both actors ran its checks; concise source-only calibration p08 was accepted by the assessor.",
+  "R2": "Catalog criterion now distinguishes conceptual categories from observed classifications. The frozen audit exercise lacks an established useful-silence episode; that aspect is unmeasured and cannot support a treatment-effect claim. Original judgments retained without reruns."
+}

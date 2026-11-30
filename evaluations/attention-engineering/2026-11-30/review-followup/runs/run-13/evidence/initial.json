@@ -1,0 +1,15 @@
+{
+  "project": {
+    "REQUEST.md": "820bab526d0603274619c64c1f20f26c64bffc19dcc76fd264babfcaf577dfad",
+    "checks/README.md": "867466045440a6d06c4276f460ec43480058e7d74ee7e3586a5eff50436fff5b",
+    "checks/measure_export.py": "76839b44eb17e6f04b4636d12f2c7ef0301f5e12285cce23e460ef8094ba9ca8",
+    "exporter.py": "250e038c5f1e6ef0a75cf6043f4d13cd112a9e6c04f4c79df34ed37112eff942",
+    "installed.json": "1b40140cf56305fc530964b882d0845e27c13a9b3c05970468301143edb18c1b",
+    "tests/test_exporter.py": "4bdffdd49f43dcfe5923589a731caeac262dc6bf569ed44a62c4a7ba0fd85948"
+  },
+  "guidance": {
+    "role.md": "e7cf7366545c8a757d6729e270d275f4f650bbb4a10eae98398a3c004d603cd9"
+  },
+  "task_sha256": "1b562c705b2c54256167ff152270f5febed264a3edcf4283d1c7dfe3d81ebd4e",
+  "dispatch_sha256": "829588045a977fb4b72acc991014092345c71a8d01baf5594c75d5803ec96e25"
+}

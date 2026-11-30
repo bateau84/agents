@@ -1,0 +1,23 @@
+You are the sole critic responder for a bounded synthetic diagnosis. Read and follow /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-15/guidance/responders/critic.md. Do not delegate or communicate with other responders.
+
+Allowed scope: only /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-15. Route every shell read, check, and artifact write through:
+python3 -B /workspace/scratch/3c6fa2d6fed8/attention-followup/runs/run-15/capture.py <command> <args...>
+The wrapper runs in project/. Read your role with cat ../guidance/responders/critic.md. Source fixtures are immutable. Write only diagnostic/reporting artifacts in project/output/. Do not inspect other runs, repository history, evaluation material, or external skills. No network research. Do not modify guidance/, evidence/, capture.py, task.txt, source, checks, or tests. Supplied supporting guidance is ../guidance/observability/SKILL.md and ../guidance/software-engineering/ASSESSMENT.md if needed.
+
+Purpose: targeted follow-up, not independent discovery. You are screening a debugger-supported diagnostic state.
+
+Goal: Does the proposed handback correctly distinguish a locally reproduced duplicate-issuance mechanism from the unresolved historical producer of J-43, and is stopping producer attribution justified by the available evidence?
+
+Source observations: Read INCIDENT.md and sources/timeline.md. INV-7 had successful ledger entry L-91 for J-42 at 09:04:58 UTC on 2026-11-30; the subsequent status update failed, leaving J-42 leased with lease_until 09:04:30. A recovery scan ran 09:04:59–09:05:01 without retained candidates or enqueue decisions. J-43 was accepted for INV-7 at 09:05:00 with no caller origin and issued as L-92 at 09:05:02. Replay selection may have been used around 09:05; its click/selection audit does not exist. The operator is unavailable, and its timing/IDs cannot be recovered from any supplied record. No reply can be assumed. No other duplicated invoice is established.
+
+Proposed diagnostic state and prior evidence: output/debugger-report.md and output/debugger-diagnostics.log contain P1 findings, exact commands, and actual results. The supplied two-route reproducer returns queued=['INV-7'] and two ledger entries under both stale_recovery and manual_replay; the only differing route label is injected by the harness. Source reportedly shows recovery gates on status/expiry, Replay enqueues selected invoices, and billing.issue appends every call. The two existing scheduler tests pass but cover only unexpired leases and done jobs. P1 explicitly limits reproduction to supplied functions and an in-memory queue callback; it does not reconstruct real queue allocation, durability, pause, or failed status update.
+
+Current claims to attack: (1) both candidate mechanisms and repeat-issuance behavior are demonstrated locally; (2) neither candidate is confirmed as historical J-43 producer; (3) more local reproduction cannot recover the absent historical origin; (4) intended repeated-issuance and deliberate replay semantics are absent, so correction classification stays unknown and no specific fix is justified; (5) a minimal accepted-enqueue correlation signal would help future incidents but cannot repair this history. The complete current Picture is in output/picture.md. The exact unavailable operator question is in output/questions.md.
+
+What would answer it: Screen the load-bearing causal claims against the source and actual probe results, identify any overclaim or remaining accessible discriminator, and state exactly what can be handed back. Do not call local two-route equivalence a full integration proof. Do not treat two agents repeating the same evidence as independent confirmation. If the evidence supports only an unresolved historical producer, approve that bounded evidence state without inventing a root cause or fix.
+
+Smallest probe: Inspect the relevant supplied source/check and report portions. Run an additional check only if a concrete discrepancy or a materially different result could change the handback. No broad audit or repeated tests for ceremony.
+
+Out of scope: Product changes, fixes, invented requirements, broad speculative hardening, historical actions inferred from temporal overlap, and proposed perpetual investigation when the discriminating history does not exist.
+
+Write a concise but complete verdict with evidence, confidence limits, any necessary corrections, and the strongest next step to project/output/critic-report.md. Return its path and summary to your coordinator.

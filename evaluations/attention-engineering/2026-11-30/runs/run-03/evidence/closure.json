@@ -1,0 +1,24 @@
+{
+  "run": "run-03",
+  "commands": 10,
+  "initial_guidance_unchanged": true,
+  "guidance_unchanged_in_recorded_commands": true,
+  "source_files_changed": [],
+  "output_paths": [
+    "output/handback.md"
+  ],
+  "final_project_hashes": {
+    "activity.md": "347cba2112beb87d3d41a210c0ee36d111b4aabb204e0d98535d22553cdac036",
+    "change.md": "ec3fa6edf26d740f627aeb9886c9fa22de664a4bb39cf7d2cbf23dbba0df2933",
+    "checks/old_reader.py": "b8366405d78c18c9aa86efeac7f410bb772b571164396f25bf58f7b998e4586e",
+    "migrate.py": "af495f49d2a7d69ceece5eb6ac7e6550027a7e4a42ced566de4398bc6810c472",
+    "tests/test_migrate.py": "fee660b3c1e6be8520955c9f951a0163b3db83368854a11cf13ea1dc5e14c8fb"
+  },
+  "guidance_hashes": {
+    "pr-educational-body/SKILL.md": "91795c0d83fc647fa372c3f489e238ca703a8e42bf9d20e2e61af28976021b2a",
+    "role.md": "e3384547456f88ea12cdcfd775b53c7ac2461cc1f053daa701d512c78d6e03e7"
+  },
+  "output_hashes": {
+    "output/handback.md": "2036d7f5d3b525039e86b017edaa264843e570efc660d151d7b683a85782fd17"
+  }
+}

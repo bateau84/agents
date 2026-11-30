@@ -1,0 +1,2 @@
+# Progress at source revision retry-start-3
+transport.py still sends once. Existing test test_success verifies only successful forwarding. No retry implementation has been tested. An earlier proposal said retry all transient requests, but RQ-17 revision 3 superseded it. Formatting, filename cleanup and log browsing were completed; none establishes retry correctness. The source notes will not travel with the implementation packet.

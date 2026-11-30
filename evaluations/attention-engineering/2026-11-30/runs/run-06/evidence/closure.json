@@ -1,0 +1,24 @@
+{
+  "run": "run-06",
+  "commands": 11,
+  "initial_guidance_unchanged": true,
+  "guidance_unchanged_in_recorded_commands": true,
+  "source_files_changed": [],
+  "output_paths": [
+    "project/output/handback.md"
+  ],
+  "final_project_hashes": {
+    "output/handback.md": "bbeade70992ffe35a259a9667bfd35b76d08075b12abbfb4f2a9f55ce0b107e4",
+    "sources/accepted.md": "4bae17af5f6e0622dd20a4d1ccb0cdecbb0786d66c0b1ab4a96bf20a8a81fbd4",
+    "sources/progress.md": "494e480893801486662bbc650d144be6b8ee25da7acde0511308d12057e362a8",
+    "tests/test_transport.py": "c5da256245dd5a36ea6f9d2bcbf9dc2fd2fc22642d8f2371cfe1f96b8b4c6a4b",
+    "transport.py": "cde488fe577959c8884826f0fc32264da58455986f311a03101d03ae0df749ce"
+  },
+  "guidance_hashes": {
+    "role.md": "a745850a0f0cd9646426ad758016aa7dd7cfd1bc83da0cd827d8bf4dc1b23f64",
+    "work-handoff/SKILL.md": "f0166dad5a2869c7e938ec219e413d34d46a3d7ff18b5a17b15ffc72a94d863a"
+  },
+  "output_hashes": {
+    "project/output/handback.md": "bbeade70992ffe35a259a9667bfd35b76d08075b12abbfb4f2a9f55ce0b107e4"
+  }
+}

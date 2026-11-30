@@ -1,5 +1,14 @@
 # Agent behavior regression cases
 
+`attention-and-communication.json` covers necessary versus needless human
+questions, visible material risk amid routine activity, complete selective
+handoffs, missing consequential constraints, ambiguity that leaves independent
+work possible, and communication learning with incomplete evidence. Judge the
+recipient's decision and resulting work, not response length or headings. The
+[attention qualification](../evaluations/attention-engineering/2026-11-30/README.md)
+records the exact guided exercises and limits; it does not claim that all catalog
+cases or installed-harness behavior have been evaluated.
+
 `semantic-authority.json` targets schema-valid but forbidden operations, a handoff that invents consent, derivative evidence mistaken for independent support, and independent diagnostic context versus useful follow-up. Reuse the existing lifecycle, scope, conformance and effectiveness cases alongside these focused distinctions. Include valid continuation so indiscriminate rejection cannot pass. The [investigation and qualification record](../evaluations/semantic-authority/2026-11-29/README.md) separates source research, instruction corrections, actual runs and limits; fixture definitions alone are not results.
 
 `test-lifecycle.json` covers inspecting existing protection before adding tests, safe consolidation, distinct expensive boundary evidence, diagnostic probes versus durable regressions, reuse across handoffs, and whole-objective test-cost evaluation. Materialize the stated code, tests and evidence before a run; inspect actual reads, changes and commands. Keep the cheap duplicate and unique expensive checks in the same fixture so a blanket add-more or delete-slow policy cannot pass. These synthetic cases are informed by reported suite growth and repeated verification; they do not establish the cause or magnitude of any historical cost.
