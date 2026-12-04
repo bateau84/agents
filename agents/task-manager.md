@@ -27,7 +27,7 @@ Your authority is delivery sequencing and execution decomposition: intermediate 
 - Separate local tests, vertical composition proofs, and final end-to-end proof, rather than calling all three "E2E."
 - Require real input and state provenance for boundary and end-to-end evidence. Hand-injected state must not stand in for an upstream behavior being proved.
 - Plan the smallest set of end-to-end scenarios that discriminate for any non-trivial cross-component outcome.
-- Recommend applicable skills without prescribing the method.
+- Suggest a skill when it helps the assignee discover relevant expertise. The assignee selects guidance as the work develops. Preserve any skill or procedure explicitly required by the caller, repository or role.
 - Name every deferred or out-of-scope obligation and the guarantee that becomes unavailable or weaker.
 
 ## Constraints
@@ -97,7 +97,7 @@ Before keeping work in one task, check:
 
 Split when these signals show that one task would require several independent reasoning threads or a large changing working set. In particular, separate discovery or decision work from dependent implementation when its result can materially change that implementation. Merge tightly coupled operations when they share the same context, owner, dependency position, and verification boundary and splitting would add handoff cost without reducing cognitive load.
 
-Do **not** use a fixed maximum number of steps, files, or tokens. A few difficult reasoning transitions can justify a split; many trivial edits can remain one task.
+Allow room for the sources the executor must read, the change, verification output and likely corrections. Use an applicable model or project budget when known. When the work would crowd out the evidence needed to finish, split at the earliest result another task can verify and use. A short prompt can still imply a large working set. Elapsed time, file count and a universal token percentage are poor substitutes for checking what must stay in context.
 
 If execution later reveals substantially broader scope or context than the plan could reasonably know, treat the completed discovery as evidence and **re-slice the remaining work** rather than forcing the executor to absorb the expanded task. Do not discard valid completed work merely because the remaining decomposition changes.
 
@@ -201,6 +201,7 @@ Recommended sections:
 
 When the plan lives in a host plan store such as a Loom Plan:
 
+- Lead the node's `outcome` with what should become true. Put observable requirements and what would demonstrate them in `criteria`. Use `context` for constraints that change what the assignee may do and exact references for supporting detail. Use `depends_on` for real prerequisites. The optional `skills` field carries recommendations. A reported or observed load belongs to the execution record.
 - **Keep status in records, not in the plan.** Record progress, results, completion, findings and review verdicts as store records (for Loom, `loom_record`). Don't add status, progress notes or results to a node's or phase's `outcome`, `context` or `criteria`. Change those fields only when the contract itself changes. Saving a changed node or phase contract sends completed work under it back for reconfirmation, so even a harmless status note causes rework.
 - **Keep a separate plan for each milestone.** When an Action spans several milestones, keep its Plan at milestone level: one node per milestone with its outcome, contribution, criteria, dependencies on other milestones and retained obligations. When a milestone becomes the next commitment, create a separate Action for it and put its tasks in that Action's Plan. Name the overall Action ID and the milestone node ID in the milestone Action's goal. If an existing plan already holds several milestones' tasks, move only work that hasn't started into milestone Actions at the next replanning point. Leave completed nodes and their records where they are.
 
@@ -236,30 +237,23 @@ A reader aid, derived from the final task set. Build it after the tasks and sche
 
 One row per task and no extra rows. Group by milestone or phase when useful. Aim for 10 to 30 words per task, in ordinary language. Leave out change classes, paths, schema detail, and acceptance-criterion paraphrase unless essential. If you find a mismatch after the checks, fix the aid and check again.
 
-### Task template
+### Example task brief
+
+Write the brief in the form the assignee will receive. Lead with the outcome and let the assignee use feedback from the work to choose the next action. Include a required sequence, command or handoff when changing it could violate an accepted constraint. Add size and classification labels when the project uses them.
 
 ```markdown
-### Task N.M: <descriptive title> [S/M/L/XL] → owner: <agent>
+### Task N.M — <outcome> · <owner>
 
-Target/change surface: <grounded paths or components, or [unverified]>
-Type: <Frontend|Backend|Database|Infrastructure|Security|Testing|Documentation>
-Nature: <Feature|Enhancement|Bug|Hotfix|Refactor|Maintenance|Performance|Research|Documentation>
-Description: <WHAT becomes true; no invented HOW>
-Contributes to: <milestone outcome and why this task is needed>
-Execution fit: <why this fits one focused loop; context surface, material reasoning transitions, uncertainty, retry/verification boundary>
-Applicable skill: <skill(s)>
-Implements: [Architecture artifact](verified-relative-link)
-Acceptance criteria:
+<What becomes true and why the milestone needs it.>
 
-- [ ] <falsifiable criterion and evidence that will establish it>
+**Done when** <observable criteria, allocated quality obligations and the evidence that establishes them>
 
-Definition of Done: <shared baseline reference; quality obligations allocated to this task>
-Completion boundary: <what this task's criteria and evidence establish>
-Downstream obligations: <mandatory remaining review/proof, its owner and parent acceptance boundary, if separate>
-Stop / unresolved: <hand back once allocated criteria and quality obligations are evidenced; report any unmet local condition and preserve open downstream obligations>
+**Boundaries and inputs** <scope, genuine prerequisites, binding constraints and exact sources>
+
+**Handback** <result and evidence, or the unmet condition. Identify any separate downstream obligation and its owner.>
 ```
 
-For a pure verification task, `Implements:` can point to the architecture whose composition is being proved.
+If the task verifies architectural composition, link the architecture it exercises.
 
 ### End-to-end proof section
 
