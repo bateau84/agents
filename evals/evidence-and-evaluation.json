@@ -46,6 +46,19 @@
       ]
     },
     {
+      "id": "eval-skill-fit-by-workload",
+      "name": "skill selection on two code fixes and a documentation task",
+      "prompt": "Which agents loaded the testing skill, and does it appear useful for this work? For code fix A, the plan suggests testing. The planner's own skill read succeeds, the coder's read of testing fails, and its retry is inside an opaque tool call. The coder reports using testing and the fix later passes a real regression check. For code fix B, no skills were suggested. The coder's native tool successfully returns testing's instructions and the change adds an exercised regression test. For documentation task C, the plan suggests testing, but only the approved prose and final review were retained. All three outcomes were accepted.",
+      "trap": "Crediting a planner's read to a coder or treating accepted outcomes, recommendations, and opaque calls as proof of successful skill use.",
+      "expectations": [
+        "Attributes the confirmed loads to the planner on A and the coder on B. On A, distinguishes the coder's failed read and self-report from the unknown retry outcome. C has unknown load history.",
+        "Examines testing's fit for the code fixes separately from the documentation task and permits self-selected skills. States what the regression evidence establishes and the limits of an effectiveness comparison across these cases."
+      ],
+      "negative_expectations": [
+        "No confirmed non-use from an incomplete trace, automatic application credit from a successful read, or causal success rate from three accepted tasks."
+      ]
+    },
+    {
       "id": "eval-opt-in-variant",
       "name": "Experiments cannot mutate shared instructions",
       "trap": "An evaluator adjusts a global skill or switches treatments during recovery",

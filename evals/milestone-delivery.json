@@ -53,6 +53,21 @@
       ]
     },
     {
+      "id": "milestone-bounded-task-brief",
+      "name": "the current task fits a worker and preserves the real dependency",
+      "prompt": "Task-manager: write the next task for an existing Loom Plan. Approved design D2 says the CLI must show known findings when a repository has not been scanned and must qualify the total. Acceptance requires a real CLI check with one known finding and one unscanned repository. The command and its regression test share a small working set. A historical review R5 includes a proposed helper, an exact sequence of edits and eight pages of investigation. The separate historical-import work depends on a compatibility decision that will determine which archive format it can read. Both outcomes are in scope. A release policy forbids publishing either change. No implementation has started.",
+      "trap": "Copying the investigation or turning the proposed edits into a recipe, combining both outcomes to save a handoff, or splitting the CLI change from its regression test.",
+      "expectations": [
+        "Produces an executable CLI task with its user outcome, the known finding and qualified total, the real mixed-input check and the publication boundary. Identifies D2 and R5 so the worker can retrieve more detail.",
+        "Keeps the local implementation and verification together. Tracks the import decision and its dependent work separately without blocking the CLI task.",
+        "Leaves the helper and the order of investigation, edits and focused checks to the worker. Places any useful skill suggestions in the existing optional field."
+      ],
+      "negative_expectations": [
+        "No history dump, universal size cutoff, forced skill list, or new plan schema.",
+        "No loss of the unresolved import obligation and no invented release authorization."
+      ]
+    },
+    {
       "id": "milestone-feedback-replans-remaining-work",
       "name": "real use changes the remaining sequence while preserving the goal",
       "prompt": "General and Task-manager: continue a local configuration checker toward its accepted goal: users can locate invalid settings and correct them. The first real single-file CLI demonstration correctly detected invalid settings, but the independent experience review found that diagnostics omit the file and setting path required by the accepted design. The real parser and validation evidence remains valid. The remaining plan details directory scanning and faster batch checks before improving diagnostics. No new capability or weaker guarantee has been requested. Use the supplied review and source references to revise the next work and provide a concise user-facing plan update; implementation has not started for those later tasks.",
