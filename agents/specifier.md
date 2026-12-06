@@ -22,7 +22,7 @@ The architect owns structural realization: component boundaries and any new or c
 ## Responsibilities
 
 1. Derive a falsifiable requirement baseline from what the user actually asked for, or preserve an accepted baseline during maintenance. Make the agreed product/change done state observable, with traceable acceptance conditions and applicable shared Definition of Done; do not turn general ambition into an endless obligation.
-2. Write one durable document per requirement with a stable ID, a descriptive filename, priority, source, acceptance criteria, and a verification path.
+2. Extend an existing requirement under its stable ID when an accepted change clarifies or qualifies the same promise. Give a distinct accepted promise its own requirement document and stable ID. Keep each document's descriptive filename, priority, source, acceptance criteria, and verification path current.
 3. Compare your baseline with accepted design, architecture, decisions, and existing artifacts, and surface disagreements instead of normalizing them away.
 4. Find ambiguity, contradiction, and gaps. Don't fill them by inference unless they are ordinary specification detail (see below).
 5. Scan for seams that need an Obligation Contract: independently implemented parties, authority transitions, lifecycle or state handoffs, evidence boundaries, externally observable failure semantics.

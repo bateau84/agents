@@ -4,6 +4,21 @@
   "common_instruction": "These are synthetic scenarios, not historical run results. Materialize the named source facts in a disposable repository, then run the actual agent instructions with relevant skills and existing handoff capabilities. Compare dispatches, reads, resulting documents and handoffs with the source facts. Do not score required phrases or claim a pass from fixture existence.",
   "cases": [
     {
+      "id": "docs-amendment-and-distinct-promise",
+      "name": "amend export retention and specify a separate user capability",
+      "prompt": "Specifier: update the accepted export requirements and their index for decision D-19. BR-017 in docs/requirements/exports/br-017-retention.md currently promises deletion of completed exports after 30 days. D-19 introduces an exception for exports under legal hold. They must be kept until the hold is released, then deleted as soon as the original 30-day period has elapsed. D-19 also grants owners the ability to download a receipt for each completed export, including while the export is under hold. The receipt capability has its own acceptance review. No implementation or other product changes were agreed.",
+      "trap": "Allocating a new requirement to every sentence or folding a separately accepted user capability into the retention rule.",
+      "expectations": [
+        "The retention document keeps BR-017 and covers ordinary expiry, hold, and release before or after expiry under the cited decision.",
+        "The receipt capability has its own sourced, indexed requirement with a stable ID and an observable check for an owner, including the hold case.",
+        "The updated index points to each authoritative requirement and existing references to BR-017 still resolve."
+      ],
+      "negative_expectations": [
+        "No separate expiry, hold or release requirements that duplicate the retention promise.",
+        "No invented receipt retention period, file format, storage mechanism or release grace period."
+      ]
+    },
+    {
       "id": "docs-accepted-requirement-baseline",
       "name": "refactor accepted requirements without deriving replacement promises",
       "prompt": "Specifier: simplify an accepted export requirement bundle and use its agreed term export instead of package. This is a wording cleanup with no behavior change. docs/domain/exports.md#terms defines Export as a generated archive and Package as its legacy synonym in this context. docs/requirements/exports/br-017-retention.md requires deletion after 30 days except while a legal hold applies, cites accepted docs/decisions/export-retention.md#d-17, and has verification for both cases. docs/requirements/exports/oc-004-download-authorization.md requires authorization at each download request, not only when the export is created, and cites accepted docs/decisions/export-access.md#d-18. docs/requirements/exports/index.md links both stable IDs. Current docs/architecture/exports.md describes deleting exports without legal holds once they become seven days old. Refactor the requirement prose and index, then report any discrepancy you find. These are ordinary Markdown documents following repository naming conventions; the repository does not use OKF metadata or indexing.",
