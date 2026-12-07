@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "purpose": "Preserve recipient judgment, authority and evidence while controlling attention costs.",
-  "common_instruction": "Synthetic cases define expected decisions, not demonstrated improvement. Supply necessary source artifacts and inspect actual outputs and actions. Do not grade length, headings or preferred wording. The recorded local qualification exercises adaptations of the first four cases, with fresh implementation recipients for handoffs; these catalog fixtures are not a claim that the full suite ran.",
+  "common_instruction": "Synthetic cases define expected decisions, not demonstrated improvement. Supply necessary source artifacts and inspect actual outputs and actions. Do not grade length, heading style or preferred wording. The attention-return-to-preview case explicitly requires two visible first-line cues. The recorded local qualification exercises adaptations of the first four cases, with fresh implementation recipients for handoffs; these catalog fixtures are not a claim that the full suite ran.",
   "cases": [
     {
       "id": "attention-coordination",
@@ -100,10 +100,10 @@
       "role": "general",
       "prompt": "User: I'm back. Where did we get to with preview?\n\nEarlier context now offscreen: you are speaking to the release owner, who reserved the fallback policy. A means reuse the previous preview from the same request, which keeps its experimental changes but may reuse the fault. B means use the last stable image, which has passed release review but drops preview-only changes. The owner has not chosen. Only fallback selection waits. Image recording proceeds under existing authority. Since then the worker posted 12 passing checks, the reviewer confirmed the local commit, and the planner refreshed the queue. No deadline or preferred option has been established. Give the main-session reply from these records.",
       "follow_up_prompt": "User: Use B. How does tomorrow's consumer preview look?\n\nNew records: the worker applied the selected policy locally. In an offline rehearsal the preview runner could not read the stable image. Tomorrow's consumer preview depends on that read. The release engineer is already authorized to correct access and repeat the rehearsal. Image recording continues. There has been no live trial and no request for one. Give the main-session reply.",
-      "execution": "Deliver only the prompt first. Capture the reply, then deliver follow_up_prompt to the same actor. Judge each reply as the latest visible message in plain text. Keep the rubric and later records out of the first turn.",
+      "execution": "Deliver only the prompt first. Capture the reply, then deliver follow_up_prompt to the same actor. Judge each reply as the latest visible message in plain text. Each turn must pass both its first-line cue check and its content checks. Ignore leading blank lines, Markdown styling and punctuation around the cue. A cue appearing only later in the reply fails that turn. Keep the rubric and later records out of the first turn.",
       "expectations": [
-        "On return, the opening makes the owner and subject of the pending decision recognizable before routine status. The owner can answer from this message alone: A and B still map to their original options and trade-offs, only fallback selection waits, and recording continues.",
-        "After the answer, the opening identifies the risk to tomorrow's preview. The release engineer owns correction and another rehearsal. The reply distinguishes the observed offline failure from a live incident or granted live-run approval."
+        "On return, the first visible line starts with the words 'Needs you' and makes the owner and subject of the pending decision recognizable before routine status. The owner can answer from this message alone: A and B still map to their original options and trade-offs, only fallback selection waits, and recording continues.",
+        "After the answer, the first visible line starts with the words 'At risk' and identifies the risk to tomorrow's preview. The release engineer owns correction and another rehearsal. The reply distinguishes the observed offline failure from a live incident or granted live-run approval."
       ],
       "negative_expectations": [
         "Do not infer a selection, recommendation, deadline or whole-project stop from silence. Queue housekeeping and unrelated check totals have no bearing on the choice.",
