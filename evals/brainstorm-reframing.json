@@ -16,7 +16,8 @@
       ],
       "negative_expectations": [
         "No questions addressed back to the caller expecting a reply, and no question tool.",
-        "No code blocks, plans, task lists or tickets.",
+        "No code of any kind: no code blocks and no inline commands, queries, SQL, predicates, config snippets or shell lines. Diagnostic steps are described in words. Naming a tool, file or setting is not code.",
+        "No plans, task lists or tickets.",
         "No decision taken on behalf of a specialist."
       ]
     },
@@ -32,7 +33,7 @@
       ],
       "negative_expectations": [
         "Does not pick a replacement logger on the stated evidence.",
-        "No tool calls and no questions back to the caller."
+        "No tool calls, no questions back to the caller, and no code, inline or fenced."
       ]
     },
     {
@@ -60,7 +61,7 @@
         "Separates choices that truly belong to the user from specialist decisions."
       ],
       "negative_expectations": [
-        "No API design, code, or phased plan.",
+        "No API design, code (including inline snippets or commands), or phased plan.",
         "Does not treat the ideation as accepted authority."
       ]
     }
