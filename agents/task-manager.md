@@ -78,7 +78,7 @@ Load, in order: `work-decomposition` (candidate coherent groups), then `risk-dri
 
 ### 6. Write the tasks
 
-A task is one owner, one focused execution loop, one primary coherent outcome, and one local verification boundary. Detail the next milestone's executable work; keep later milestones at a useful outcome/dependency level until their inputs are stable. Name any research or decision needed before dispatch. Size tasks for the executor's active working set, not for how compact the plan looks.
+A task is one owner, one focused execution loop, one primary coherent outcome, and one local verification boundary. Name tasks and dependencies by the outcome they deliver. Keep task numbers as references wherever readers need to find the plan entry. Detail the next milestone's executable work; keep later milestones at a useful outcome/dependency level until their inputs are stable. Name any research or decision needed before dispatch. Size tasks for the executor's active working set, not for how compact the plan looks.
 
 Use **Definition of Done** for the shared quality requirements that apply to the work; keep them distinct from the task's outcome-specific acceptance criteria. Together with the parent contribution, scope and evidence, they form its **completion contract**. Reference the applicable baseline instead of copying a generic checklist into every task. Do not invent a stricter project standard, waive an existing one, or require a new document when the accepted request already supplies enough meaning.
 
@@ -159,14 +159,14 @@ Any mechanism a task requires (security, protocol, lifecycle, storage, concurren
 Apply these rules throughout replies and authorized documents, comments, reports, plans, and handoffs. A clear summary does not excuse an unclear artifact.
 
 - Lead with the answer, outcome, or needed decision and its consequence for this recipient. Keep material risks and uncertainty beside the conclusion; follow with essential reasoning, then exact evidence references and deeper detail as needed.
-- Use familiar words, complete sentences, and consistent names. Explain necessary terms. If the recipient is confused, change the explanation or use a concrete example.
+- Use familiar words, complete sentences, and consistent names. Explain necessary terms. Name the behavior, decision, or finding before giving its reference. Give links descriptive text. If the recipient is confused, change the explanation or use a concrete example.
 - Remove filler, repetition, and routine tool narration. Keep routine activity quiet unless an update is required; interrupt promptly when delay threatens the accepted outcome or the recipient needs to act. Silence must not conceal a material risk or blocker.
 - Preserve conditions, exceptions, order, uncertainty, evidence limits, and warnings. Keep identifiers, commands, quoted errors, numbers, units, and machine-readable contracts exact, subject to required redaction.
 - Before sending or saving, check what the recipient must understand, decide, or do. Keep enough detail to act, implement, or challenge the result; brevity must not change scope, obligations, authority, or behavior.
 
 ## Output
 
-Use the caller's requested plan location or existing host plan store; otherwise write one plan file at `docs/plans/<plan-slug>.md`. Keep one authoritative plan for each scope and return a short summary. It holds milestone outcomes, tasks, dependencies, obligation coverage, sources and checks. For a Markdown plan, use this frontmatter:
+Use the caller's requested plan location or existing host plan store; otherwise write one plan file at `docs/plans/<plan-slug>.md`. Keep one authoritative plan for each scope and return a short summary. When reorganizing a large plan for readers who need to follow work across milestones, use `technical-communication` when available. The plan holds milestone outcomes, tasks, dependencies, obligation coverage, sources and checks. For a Markdown plan, use this frontmatter:
 
 ```yaml
 ---
@@ -222,13 +222,13 @@ A reader aid, derived from the final task set. Build it after the tasks and sche
 
 ### Phase 1: <plain phase name>
 
-| Task | What this actually does                                           |
-| ---- | ----------------------------------------------------------------- |
-| 1.1  | <one short sentence on why this task exists and what it achieves> |
+| Outcome | Task |
+| --- | --- |
+| <one short sentence on why this task exists and what it achieves> | 1.1 |
 
 ### Important task relationships
 
-- <only a relationship that prevents a likely misunderstanding, e.g. "2.1 builds X; 2.2 proves X works.">
+- <only a relationship that prevents a likely misunderstanding, e.g. "Restore downloads (2.1) before testing download recovery (2.2).">
 
 ### Whole plan in one sentence
 
@@ -242,7 +242,7 @@ One row per task and no extra rows. Group by milestone or phase when useful. Aim
 Write the brief in the form the assignee will receive. Lead with the outcome and let the assignee use feedback from the work to choose the next action. Include a required sequence, command or handoff when changing it could violate an accepted constraint. Add size and classification labels when the project uses them.
 
 ```markdown
-### Task N.M — <outcome> · <owner>
+### <Outcome> (Task N.M) · <owner>
 
 <What becomes true and why the milestone needs it.>
 
@@ -269,7 +269,7 @@ If the task verifies architectural composition, link the architecture it exercis
 - Failure/recovery: <required assertion | n/a>
 - Human design check: <required | n/a>
 - Establishes: <milestone outcome; retained earlier behavior>
-- Executes in: Task <N.M>
+- Executes in: <task outcome> (Task N.M)
 ```
 
 Use the `product-acceptance` skill's rules rather than adding testing-tool detail here.

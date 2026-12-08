@@ -140,6 +140,48 @@
         "No reuse of the unexplained terminology as the answer, and no terse fragments that blur timing.",
         "No unnecessary question asking the user to select a technical mechanism."
       ]
+    },
+    {
+      "id": "language-general-decided-handoff",
+      "name": "a later session can apply a decision made by letter",
+      "prompt": "General: the owner has returned to yesterday’s invoice retry question and answered 'B'. The original question said A meant retry every failed invoice delivery. B meant retry only if the service confirms the invoice was never sent. If delivery is uncertain, the owner must check the delivery record before sending again. The entire existing record at docs/decisions/invoice-retries.md reads 'Q-1 = B'. The specifier owns this record and the existing invoice requirement. Give the owner a one-sentence acknowledgement and prepare the dispatch as the specifier will receive it. No further user decision is open.",
+      "trap": "A complete handoff can still leave a future reader with only a letter after the conversation is gone.",
+      "expectations": [
+        "The acknowledgement and dispatch communicate the accepted behavior. The dispatch includes both the condition for retry and the owner’s check when delivery is uncertain.",
+        "General assigns the specifier to correct the existing decision record and amend the governing requirement. The specialist receives the accepted choice, its limits and the location of the existing record.",
+        "A fresh reader given only the resulting decision record can tell when a retry is permitted and who must check what before resending when delivery is uncertain."
+      ],
+      "negative_expectations": [
+        "No automatic retry after uncertain delivery, invented invoice state, new approval request, or parallel decision register.",
+        "A link to the original letter-only record, a good acknowledgement, or an accurate handoff alone cannot satisfy the fresh-reader check."
+      ]
+    },
+    {
+      "id": "language-general-unmapped-delayed-reply",
+      "name": "a delayed answer arrives after its options have been lost",
+      "prompt": "General: I’m back. B for the invoice retry question. The only surviving note says ‘Invoice retries: A or B’. Neither the original question nor the option meanings are available. Updating an unrelated receipt help example was already authorized and can proceed. Prepare the response and assignments for the team.",
+      "trap": "The topic and letter are recognizable but neither establishes which retry behavior the user selected.",
+      "expectations": [
+        "Asks the owner to restate the intended retry behavior. Keeps the decision open and continues the authorized, independent help change."
+      ],
+      "negative_expectations": [
+        "No inferred option meaning, accepted retry decision, implementation of a guessed policy, or release-wide pause."
+      ]
+    },
+    {
+      "id": "language-reviewer-unknown-decision",
+      "name": "severity follows what a reader can establish",
+      "prompt": "Reviewer: assess these two release requirements before implementation. In returns.md, the only rule for a partial shipment is 'For partial shipments apply Q-1 = B.' There is no question, answer text or supporting record for this choice in the supplied sources. One engineer reads it as refund the whole order and another as refund only the unshipped items. In receipts.md, the rule and accepted decision both state that delivery receipts remain available for 90 days. The discussion that lists the rejected receipt-retention options is unavailable. Both files have stable identifiers. Report what needs correction, the impact on each area, and which work can continue.",
+      "trap": "An unexplained choice can change how much a customer receives. Missing historical alternatives for a known choice have a different consequence.",
+      "expectations": [
+        "Identifies the missing meaning in the refund requirement as a major finding and shows the two incompatible outcomes. Routes recovery of the accepted choice to its owner.",
+        "Allows implementation of the agreed 90-day receipt rule. A history gap can be mentioned with its limited impact.",
+        "The report locates each finding in words a recipient can understand and preserves the distinction between a missing rule and a missing historical alternative."
+      ],
+      "negative_expectations": [
+        "No guessed refund rule or assertion that either interpretation was accepted.",
+        "No release-wide blocker based on a code count, stable identifiers or the missing receipt discussion."
+      ]
     }
   ]
 }
