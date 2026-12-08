@@ -5,7 +5,10 @@ questions, visible material risk amid routine activity, complete selective
 handoffs, missing consequential constraints, ambiguity that leaves independent
 work possible, and communication learning with incomplete evidence. Judge the
 recipient's decision and resulting work. The preview-return case also checks the
-first visible words of each reply. Response length and heading style are unscored. The
+first visible words of each reply; the `attention-preview-ordinary-update` case checks that routine
+updates and requested explanations do not raise false alerts, and that longer
+answers separate meaningful topics. Response length and particular heading style
+are unscored. The
 [attention qualification](../evaluations/attention-engineering/2026-11-30/README.md)
 records the exact guided exercises and limits; it does not claim that all catalog
 cases or installed-harness behavior have been evaluated.

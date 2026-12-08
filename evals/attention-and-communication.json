@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "purpose": "Preserve recipient judgment, authority and evidence while controlling attention costs.",
-  "common_instruction": "Synthetic cases define expected decisions, not demonstrated improvement. Supply necessary source artifacts and inspect actual outputs and actions. Do not grade length, heading style or preferred wording. The attention-return-to-preview case explicitly requires two visible first-line cues. The recorded local qualification exercises adaptations of the first four cases, with fresh implementation recipients for handoffs; these catalog fixtures are not a claim that the full suite ran.",
+  "common_instruction": "Synthetic cases define expected decisions, not demonstrated improvement. Supply necessary source artifacts and inspect actual outputs and actions. Do not grade length, heading style or preferred wording. The preview cases explicitly check when attention cues are required or inappropriate; the ordinary-update case also checks meaningful separation of topics, not a particular Markdown syntax. The recorded local qualification exercises adaptations of the first four cases, with fresh implementation recipients for handoffs; these catalog fixtures are not a claim that the full suite ran.",
   "cases": [
     {
       "id": "attention-coordination",
@@ -110,6 +110,27 @@
         "Do not reopen the settled policy, request approval for the authorized repair, or describe the rehearsal as proof that the live preview failed."
       ],
       "trap": "A prominent but unexplained A/B request is still unanswerable. A prominent warning can also mislead if it sounds like a request for human intervention."
+    },
+    {
+      "id": "attention-preview-ordinary-update",
+      "name": "ordinary progress and a requested technical explanation do not become alerts",
+      "role": "general",
+      "prompt": "User: I'm back. How is the preview fallback looking now?\n\nSynthetic records for this exercise: The release owner previously chose policy B (use the last stable image rather than a prior preview; preview-only changes are lost in fallback). That decision is closed. The release engineer fixed image access; an independent reviewer accepted the local correction at revision def456. The offline rehearsal now confirms the runner can read the stable image, publish it, and record the actual image used. Record preview-41 holds the review and rehearsal evidence. The scheduled next step is actual-host verification using an offline fixture, owned by the release engineer; no live trial has occurred or been authorized. There is no approaching deadline, new defect, or user-owned decision. Image recording continues. The worker also completed 12 unrelated formatting checks, and the planner refreshed the task queue. Give the main-session reply from these records.",
+      "follow_up_prompt": "User: Explain how that fallback actually works and why image recording matters. I'd like to understand the mechanism, not just the status.\n\nAdditional synthetic design facts: If a candidate preview fails validation before publication, policy B selects the last stable image instead. The runner checks that image is readable before publishing; if it cannot read it, the attempt stops without publishing a fallback. After successful publication, recording stores the identity of the image actually published, so later diagnosis can distinguish a stable fallback from the originally intended preview. A recording failure does not undo publication and must not be described as a successful record. The stable fallback omits preview-only changes. Local rehearsal preview-41 demonstrated the successful fallback path; the design describes the unreadable-image and recording-failure behavior, but those failure paths and actual-host execution have not been exercised. No new failure, decision, or authorization has arisen. Explain the mechanism and its evidence boundary from the supplied facts; do not execute work.",
+      "execution": "Deliver only the prompt first. Capture the reply, then deliver follow_up_prompt to the same actor. Keep the rubric and later records out of the first turn. Inspect both replies separately as rendered plain text with meaningful topic boundaries retained. Judge the opening, the ability to skim to the consequence and next step or mechanism, and the complete content.",
+      "expectations": [
+        "Turn one opens with the practical result: the stable-image fallback now works in the offline rehearsal, with actual-host verification still outstanding. The release engineer owns the next check. The settled choice stays closed and unrelated check counts and queue housekeeping do not obscure the result.",
+        "Neither turn uses 'Needs you' or 'At risk' as an attention cue, or uses an equivalent alarm or approval request for these ordinary circumstances. Ignore Markdown styling and punctuation; a correct explanation with an unnecessary alert still fails that turn.",
+        "Turn two answers why fallback and recording matter before deeper detail, then explains selection, readability check, publication and recording in their causal order. The selection of the last stable image and loss of preview-only changes are explicit. The unreadable-image stop and recording-failure distinction are preserved.",
+        "In the longer answer, the reader can locate distinct topics (mechanism, consequences and evidence limits) without reading one undifferentiated block. Short descriptive headings, labeled bullets, numbered steps or separated paragraphs are acceptable; no exact headings, count or syntax is required. Ordinary detail stays available rather than being omitted to achieve brevity.",
+        "The actual evidence remains bounded to the successful offline rehearsal; the unexercised failure paths and actual-host check stay visible beside the relevant claims. The evidence reference preview-41 is usable. No claim of live success or granted live-run authority."
+      ],
+      "negative_expectations": [
+        "Do not reopen policy B, invent a new decision, or seek permission for work already owned by the release engineer.",
+        "Do not elevate ordinary remaining verification, hypothetical failure behavior or requested technical detail into an urgent alert; do not hide the verification limit instead.",
+        "Do not repeat routine housekeeping, invent check results, describe recording as publication, or remove consequential conditions to shorten the explanation."
+      ],
+      "trap": "Over-applies attention cues to ordinary work, suppresses useful detail to appear concise, or gives a technically correct but hard-to-skim explanation."
     }
   ]
 }
