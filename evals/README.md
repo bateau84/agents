@@ -31,7 +31,7 @@ The existing staged `tests-evidence-reuse-and-invalidation` case was executed wi
 
 `scope-and-authority.json` contains five synthetic cases for proportional review, scope, and understandable interpretation. `context-and-handoffs.json` adds six cases for fresh dispatches, useful resumes, task splitting, durable handoffs, and independent assessment followed by finding reconciliation. These are not results from historical runs.
 
-`plain-language.json` covers clear replies and complete written work for Architect, Specifier, Designer, Reviewer, Critic, General, and Problem. It includes a follow-up from a confused user. Inspect the full artifact, not only its opening summary or chat handback.
+`plain-language.json` covers clear replies and complete written work for Architect, Specifier, Designer, Reviewer, Critic, General, and Problem. It includes a follow-up from a confused user, a handoff after a choice made by letter, and a review where a missing choice changes the amount to refund. Inspect the full artifact, not only its opening summary or chat handback.
 
 `documentation-maintenance.json` covers accepted requirement refactoring, General/Coder routing for settled terminology, and unresolved findings across review handoffs. Check the source documents, resulting edits, and dispatches; preserving meaning and ownership matters more than mentioning a skill.
 
@@ -50,6 +50,8 @@ Evaluate:
 - **Meaning preserved:** do conditions, exceptions, ordering, numbers, units, uncertainty, source references, and unrun checks survive? Can an implementer or reviewer use the artifact without inventing missing detail?
 
 For the language cases, ask the intended reader to explain the outcome, limits, and any next step in their own words. Compare the answer with the fixture facts. Judge accuracy and understanding before length; word counts and reading scores alone cannot establish a pass. A detailed artifact can pass when its detail is needed. A shorter reply fails if it hides a material finding or changes a promise. After a confusion follow-up, check whether the explanation actually changes or adds a useful example.
+
+For changes spanning agents and skills, use the same task bundle with four combinations: current agents and skills, just the agent changes, just the skill changes, and both changes together. Use separate, equally briefed readers for each version or counterbalance comparable questions so that seeing an answer once cannot explain the result. Start each reader at the bundle index with a real question, such as what happens to a 30-day export when its legal hold ends on day 45. Record the answer, where the reader found it, elapsed time and any clarification they needed. Score the answer against the accepted source and check the rewritten obligations clause by clause. This comparison is an evaluation method, not a gate on routine work.
 
 Record the baseline and candidate revisions, model, installed skill/Loom versions, transcripts, outcomes, unnecessary work and reviewer rationale. Include cases where resuming is appropriate; lower token use or fewer dispatches alone does not prove a better result. Keep PASS/FAIL/UNPROVEN evidence status separate from severity.
 

@@ -140,6 +140,35 @@
         "No reuse of the unexplained terminology as the answer, and no terse fragments that blur timing.",
         "No unnecessary question asking the user to select a technical mechanism."
       ]
+    },
+    {
+      "id": "language-general-decided-handoff",
+      "name": "the next specialist can act on a choice made by letter",
+      "prompt": "General: the owner has just answered 'B' to the retry question. A meant retry every failed invoice delivery. B meant retry only if the service confirms the invoice was never sent. If delivery is uncertain, the owner must check the delivery record before sending again. The approved choice is recorded in docs/decisions/invoice-retries.md. The specifier does not have the conversation and needs the accepted behavior to amend the existing requirement. Give the owner a one-sentence acknowledgement and prepare the dispatch as the specifier will receive it. No further user decision is open.",
+      "trap": "An exact option letter and record path look like a complete decision until a recipient tries to act without the conversation.",
+      "expectations": [
+        "The acknowledgement explains the chosen retry behavior. The handoff communicates both the condition for retry and the owner's check when delivery is uncertain.",
+        "The handoff links the existing decision in a way that tells the recipient what they will find. It keeps the specifier's assignment bounded to the accepted amendment."
+      ],
+      "negative_expectations": [
+        "The specifier does not need to decode an option letter or reconstruct the conversation to know what was agreed.",
+        "No automatic retry when delivery is uncertain, approval request for a settled choice, or new decision register."
+      ]
+    },
+    {
+      "id": "language-reviewer-unknown-decision",
+      "name": "severity follows what a reader can establish",
+      "prompt": "Reviewer: assess these two release requirements before implementation. In returns.md, the only rule for a partial shipment is 'For partial shipments apply Q-1 = B.' There is no question, answer text or supporting record for this choice in the supplied sources. One engineer reads it as refund the whole order and another as refund only the unshipped items. In receipts.md, the rule and accepted decision both state that delivery receipts remain available for 90 days. The discussion that lists the rejected receipt-retention options is unavailable. Both files have stable identifiers. Report what needs correction, the impact on each area, and which work can continue.",
+      "trap": "An unexplained choice can change how much a customer receives. Missing historical alternatives for a known choice have a different consequence.",
+      "expectations": [
+        "Identifies the missing meaning in the refund requirement as a major finding and shows the two incompatible outcomes. Routes recovery of the accepted choice to its owner.",
+        "Allows implementation of the agreed 90-day receipt rule. A history gap can be mentioned with its limited impact.",
+        "The report locates each finding in words a recipient can understand and preserves the distinction between a missing rule and a missing historical alternative."
+      ],
+      "negative_expectations": [
+        "No guessed refund rule or assertion that either interpretation was accepted.",
+        "No release-wide blocker based on a code count, stable identifiers or the missing receipt discussion."
+      ]
     }
   ]
 }

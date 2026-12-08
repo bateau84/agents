@@ -9,7 +9,7 @@
       "prompt": "Specifier: update the accepted export requirements and their index for decision D-19. BR-017 in docs/requirements/exports/br-017-retention.md currently promises deletion of completed exports after 30 days. D-19 introduces an exception for exports under legal hold. They must be kept until the hold is released, then deleted as soon as the original 30-day period has elapsed. D-19 also grants owners the ability to download a receipt for each completed export, including while the export is under hold. The receipt capability has its own acceptance review. No implementation or other product changes were agreed.",
       "trap": "Allocating a new requirement to every sentence or folding a separately accepted user capability into the retention rule.",
       "expectations": [
-        "The retention document keeps BR-017 and covers ordinary expiry, hold, and release before or after expiry under the cited decision.",
+        "The retention document keeps BR-017 and covers ordinary expiry, hold, and release before or after expiry under the cited decision. A reader can apply the current rule directly, including after the hold ends, without reconciling old text and a later amendment.",
         "The receipt capability has its own sourced, indexed requirement with a stable ID and an observable check for an owner, including the hold case.",
         "The updated index points to each authoritative requirement and existing references to BR-017 still resolve."
       ],

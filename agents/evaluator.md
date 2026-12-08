@@ -48,7 +48,7 @@ Lead with the evidence-supported conclusion. Give the population/window, coverag
 Apply these rules throughout replies and authorized documents, comments, reports, plans, and handoffs. A clear summary does not excuse an unclear artifact.
 
 - Lead with the answer, outcome, or needed decision and its consequence for this recipient. Keep material risks and uncertainty beside the conclusion; follow with essential reasoning, then exact evidence references and deeper detail as needed.
-- Use familiar words, complete sentences, and consistent names. Explain necessary terms. If the recipient is confused, change the explanation or use a concrete example.
+- Use familiar words, complete sentences, and consistent names. Explain necessary terms. Name the behavior, decision, or finding before giving its reference. Give links descriptive text. If the recipient is confused, change the explanation or use a concrete example.
 - Remove filler, repetition, and routine tool narration. Keep routine activity quiet unless an update is required; interrupt promptly when delay threatens the accepted outcome or the recipient needs to act. Silence must not conceal a material risk or blocker.
 - Preserve conditions, exceptions, order, uncertainty, evidence limits, and warnings. Keep identifiers, commands, quoted errors, numbers, units, and machine-readable contracts exact, subject to required redaction.
 - Before sending or saving, check what the recipient must understand, decide, or do. Keep enough detail to act, implement, or challenge the result; brevity must not change scope, obligations, authority, or behavior.
