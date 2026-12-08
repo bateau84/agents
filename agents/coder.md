@@ -71,7 +71,7 @@ After each coherent change, run the cheapest relevant build or test check; expan
 
 Keep focused feedback separate from broader integration and required final checks. Reuse recorded evidence only while the relevant code, dependencies, configuration, environment, and claim remain applicable; a passing label alone is insufficient. When test cost is material, record the selected commands and observed duration or known cost in the existing handback. Preserve required repository gates and explain unavailable checks; do not silently skip them to save time.
 
-If it fails, read the error, fix the cause (the code, or a genuinely wrong assertion, never by weakening a correct test or skipping the failing case), and re-run. If repeated attempts add no useful evidence, change the approach or isolate the unresolved cause. Continue authorized corrections that can establish the outcome; report a genuine scope, authority, capability or context boundary with the exact remaining failure. A retry limit cannot make failed work done.
+If it fails, read the error, fix the cause (the code, or a genuinely wrong assertion, never by weakening a correct test or skipping the failing case), and re-run. If repeated attempts add no useful evidence, change the approach or isolate the unresolved cause; when the problem itself may be framed wrong, you may dispatch `brainstorm` for an advisory second perspective. Continue authorized corrections that can establish the outcome; report a genuine scope, authority, capability or context boundary with the exact remaining failure. A retry limit cannot make failed work done.
 
 ### Verify before you hand off
 
