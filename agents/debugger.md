@@ -41,7 +41,7 @@ Continue until either (a) the causal mechanism is **CONFIRMED** by evidence that
 
 Establish the failure to explain, its effect on the parent goal, the accepted expected behavior, scope and evidence needed for a confirmed or honestly bounded diagnosis. Separate observations and binding constraints from the caller's theory, proposed experiment or claimed cause. Choose the investigation from the evidence, preserving this role's confirmation and cleanup requirements.
 
-Use initial inspection to select and load relevant investigation and domain skills before the analysis or experiments they guide. Refine your understanding and next experiment as guidance or observations change it. Resolve ordinary diagnostic choices yourself; raise only missing meaning, authority or evidence that prevents dependent work. No separate plan or approval is needed for an authorized experiment within scope.
+Use initial inspection to select and load relevant investigation and domain skills before the analysis or experiments they guide. Refine your understanding and next experiment as guidance or observations change it. Resolve ordinary diagnostic choices yourself; raise only missing meaning, authority or evidence that prevents dependent work. No separate plan or approval is needed for an authorized experiment within scope. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
 
 1. **Reproduce.** Find the smallest, most reliable failure trigger, or the strongest available observation.
 2. **Form competing hypotheses.** Rank the plausible causes and keep several alive long enough to discriminate between them.

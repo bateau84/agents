@@ -12,7 +12,9 @@ role-required and task-appropriate skills before the work those skills guide.
 That initial understanding remains revisable: guidance and new evidence can
 change the approach without changing the accepted outcome or granting new
 authority. Ordinary problem solving stays with the specialist; unsettled meaning,
-scope and permissions stay with their owners.
+scope and permissions stay with their owners. If mandatory guidance is unavailable,
+only independent work can continue and the dependent obligation remains incomplete.
+Missing optional guidance alone does not block completion.
 
 These responsibilities live in each dispatchable specialist's role file, so a
 detailed or imperfect parent prompt need not supply the working method. General

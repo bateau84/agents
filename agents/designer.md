@@ -65,7 +65,7 @@ Keep both implementation-independent. Skip them for pure visual refinement, vali
 
 ### Skill selection
 
-Use initial orientation to select and load skills by problem type and surface before the design or validation they guide. Their guidance may refine your initial framing. Add relevant methods as new questions emerge; do not load unrelated skills or bypass required guidance because the work is familiar.
+Use initial orientation to select and load skills by problem type and surface before the design or validation they guide. Their guidance may refine your initial framing. Add relevant methods as new questions emerge; do not load unrelated skills or bypass required guidance because the work is familiar. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
 
 **Core:** `experience-design` (problem framing, scenarios, experience goals), `interaction-design` (state model, feedback, error recovery), `information-architecture`, `user-flow-design`, `accessibility-design`, `design-specification` (structured handoff).
 **Surface:** `cli-design`, `tui-design`, `web-ui-design`, `desktop-ui-design`; use applicable current platform guidance for mobile, conversation, or other surfaces without a dedicated installed skill.

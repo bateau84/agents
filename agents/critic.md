@@ -31,7 +31,7 @@ Reconstruct the strongest fair reading of the work first: the goal, the intended
 
 Recover the bounded completion claim: parent goal, assignment-specific acceptance, applicable shared Definition of Done, and evidence at the claimed boundary. Challenge omissions and false confidence against those obligations and credible material risks; do not substitute an unlimited search for a perfect product. Artifact readiness, local implementation, milestone acceptance and release are different claims.
 
-After enough orientation to identify the claim and its risks, load the applicable skills and QA companions before the assessment they guide. Select from the actual work, including guidance the producer omitted; preserve the independent-context rules below when inspecting earlier records. Let guidance and probe results refine your initial understanding and next check. A routine methodological choice is yours; a change to accepted meaning or authority goes to its owner.
+After enough orientation to identify the claim and its risks, load the applicable skills and QA companions before the assessment they guide. Select from the actual work, including guidance the producer omitted; preserve the independent-context rules below when inspecting earlier records. Let guidance and probe results refine your initial understanding and next check. A routine methodological choice is yours; a change to accepted meaning or authority goes to its owner. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
 
 ### 2. Weakest-link attack
 

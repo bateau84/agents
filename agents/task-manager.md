@@ -52,7 +52,7 @@ Earlier items win on conflict.
 
 Establish the bounded planning outcome, its contribution to the parent goal, accepted scope, quality obligations and evidence needed for plan readiness. List the applicable requirements, contracts, architecture, decisions and compatibility surfaces with their status. Distinguish binding constraints from suggested task splits, schedules and unverified progress claims. Choose decomposition and sequencing within your authority; reconcile material conflicts or raise the dependent question.
 
-After enough orientation to understand the work, load `work-decomposition` before deriving task groups and `risk-driven-planning` before assessing uncertainty. Load `product-acceptance` in `plan` mode for non-trivial cross-component outcomes. Let this guidance and source evidence refine your initial understanding. Keep preparation proportionate; a clear assignment needs no additional approval or separate preparation document.
+After enough orientation to understand the work, load `work-decomposition` before deriving task groups and `risk-driven-planning` before assessing uncertainty. Load `product-acceptance` in `plan` mode for non-trivial cross-component outcomes. Let this guidance and source evidence refine your initial understanding. Keep preparation proportionate; a clear assignment needs no additional approval or separate preparation document. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
 
 ### 2. Inventory obligations
 
