@@ -20,7 +20,9 @@ These responsibilities live in each dispatchable specialist's role file, so a
 detailed or imperfect parent prompt need not supply the working method. General
 preserves purpose, boundaries and evidence, and inspects the handback. It remains
 responsible for clear delegation. No extra planning document, approval checkpoint,
-fixed skill count or new runtime mechanism is required.
+fixed skill count or new runtime mechanism is required. Dispatched Brainstorm
+applies the same principle to its one advisory response; a sufficient brief needs
+no tool calls, and actual skill use fits within its existing Leaning part.
 
 Each specialist's existing handback includes **Skills used**: what it actually
 consulted and the relevant use, with required guidance that was unavailable,

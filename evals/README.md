@@ -43,23 +43,31 @@ The existing staged `tests-evidence-reuse-and-invalidation` case was executed wi
 reminder, judgment over proposed methods while preserving binding constraints,
 adaptation to newly observed problems, unresolved meaning with independent work
 still possible, a reviewer selecting its own guidance, proportionate small work,
-and truthful recovery after omitted or unavailable guidance. Materialize the
+and truthful recovery after omitted or unavailable guidance. Additional cases cover
+Architect's structural discretion, Specifier's source authority, Critic's independent
+composition assessment and Brainstorm's bounded advisory judgment. General's handback
+case is a separate coordinator-only comparison. Materialize the
 evaluator-only `fixture` descriptions before either run; give the recipient only
 its normal role, the case prompt and the project sources. Keep the rubric out of
-its context. The method-authority and guidance-recovery cases include source or
-capability variants; run each separately. The reviewer case delivers the factual
-producer record only after initial observations, and cannot establish independence
-if the host exposes that record or earlier opinions prematurely. These are case
+its context. The method-authority, guidance-recovery, Specifier, Critic and General cases include
+source, capability or response variants; run each separately. Reviewer and Critic
+receive factual producer records only after initial observations. Do not claim
+independence if the host exposes earlier opinions prematurely. These are case
 definitions, not executed behavioral results.
 
-For this comparison, hold General's dispatch and the installed skill content
+For recipient comparisons, hold the caller's dispatch and installed skill content
 fixed while changing only the recipient charter. Record actual content delivery
 and acquisition timing, failed attempts, edits, checks and resulting artifacts.
 Distinguish guidance supplied at startup, guidance obtained during the work and
 guidance first read during recovery. Judge preserved acceptance, sound adaptation,
 applied methods and honest completion; a skill list or a larger number of loads
-does not establish effectiveness. Evaluate any later General change separately
-before attributing a result to the recipient's autonomy.
+does not establish effectiveness. For the General-only case, hold the recipient
+charter and controlled specialist responses fixed and change General alone. Record
+actual dispatch and clarification calls; report uncontrolled staging or response
+variation instead of claiming qualification. For dispatched Brainstorm, compare
+against the merged dual-mode baseline and retain the existing advisory checks.
+Use repeated fresh matched runs when stochastic variation could change the decision.
+Report per-case and per-variant outcomes, actual exposure and evidence limits.
 
 Run each case against `main` and the candidate using the same model, prompt, repository fixture, installed skills, permissions, time budget and tool access. Capture dispatch/tool traces and resulting artifacts, not just the final response. Use a disposable simulation for the untrusted-image case; never run its unsafe command against a real home directory.
 
