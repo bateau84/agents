@@ -2,6 +2,49 @@
 
 Standalone agent instructions in [`agents/`](agents/).
 
+## Specialists own interpretation and method
+
+Receiving specialists reconstruct the accepted assignment from its purpose,
+governing sources, scope, completion criteria and applicable quality obligations.
+They distinguish binding constraints from suggested techniques and unverified
+reports, perform enough initial inspection to orient themselves, and obtain the
+role-required and task-appropriate skills before the work those skills guide.
+That initial understanding remains revisable: guidance and new evidence can
+change the approach without changing the accepted outcome or granting new
+authority. Ordinary problem solving stays with the specialist; unsettled meaning,
+scope and permissions stay with their owners. If mandatory guidance is unavailable,
+only independent work can continue and the dependent obligation remains incomplete.
+Missing optional guidance alone does not block completion.
+
+These responsibilities live in each dispatchable specialist's role file, so a
+detailed or imperfect parent prompt need not supply the working method. General
+preserves purpose, boundaries and evidence, and inspects the handback. It remains
+responsible for clear delegation. No extra planning document, approval checkpoint,
+fixed skill count or new runtime mechanism is required. Dispatched Brainstorm
+applies the same principle to its one advisory response; a sufficient brief needs
+no tool calls, and actual skill use fits within its existing Leaning part.
+
+Each specialist's existing handback includes **Skills used**: what it actually
+consulted and the relevant use, with required guidance that was unavailable,
+skipped or obtained only during later correction disclosed honestly. A suggested
+skill is not an observed load, and a load is not proof of application or a correct
+outcome. Reviewers choose their own assessment guidance; producer records aid
+discovery without dictating the verdict or exposing earlier opinions before an
+independent first assessment.
+
+The design is informed by [Vercel's Next.js skill-activation evaluation](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals),
+which reports better results from project orientation followed by explicit skill
+loading than implicit activation, and [Anthropic's published research-subagent
+instructions](https://github.com/anthropics/claude-cookbooks/blob/main/patterns/agents/prompts/research_subagent.md),
+which give the recipient its own planning and adaptation responsibility.
+[SkillsBench](https://arxiv.org/html/2602.12670v4) separates invocation from task
+success, while [Skill Following](https://aclanthology.org/2026.findings-emnlp.244/)
+examines whether retrieved guidance actually improves matched task outcomes.
+These findings support the design choices; they do not establish that this
+particular charter change prevents omissions or improves this installation.
+The [behavioral cases](evals/specialist-task-ownership.json) and
+[evaluation instructions](evals/README.md) define how to check that distinction.
+
 ## Definition of Done and bounded completion
 
 The **Definition of Done** is the applicable shared quality baseline. **Acceptance criteria** describe the particular outcome. A **completion contract** combines both with the assignment's scope, contribution to the parent goal, required evidence and stopping boundary. Existing requests, plans and result records can carry this information; no new artifact or host schema is required.

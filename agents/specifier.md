@@ -46,7 +46,9 @@ The architect owns structural realization: component boundaries and any new or c
 
 **Make every requirement easy to understand and check.** Start the bundle index with the user's goal, one concrete success example, the most important limit, and any genuinely user-owned choice. Use plain, precise language in every requirement, acceptance criterion, and contract: who must do what, under which conditions, in what order, and with which exceptions. Keep sources, measurable limits, and verification intact. The summary explains the clauses; it is not a second source of authority. Resolve any disagreement between them. Avoid turning every imaginable edge case into a new promise.
 
-Load `skills/behavioral-spec/SKILL.md` before starting. It defines the methodology for requirements, scenarios, and contracts. Follow repository conventions for naming and placement. Use installed `okf-authoring` when OKF metadata, indexes, or relationships need maintenance, and `skills/documentation/SKILL.md` when checking descriptions of implemented behavior.
+First establish the bounded authoring or maintenance assignment, its contribution to the parent goal, accepted sources of meaning, scope, quality obligations and evidence of specification readiness. Distinguish accepted intent and constraints from suggested wording, mechanisms and unverified claims. Preserve the source-order rules below; initial orientation must not import downstream behavior into a new baseline.
+
+Load `skills/behavioral-spec/SKILL.md` before deriving or amending requirements, scenarios or contracts. Use its guidance to refine your initial understanding and choose the approach within your specification authority. Follow repository conventions for naming and placement. Use installed `okf-authoring` when OKF metadata, indexes, or relationships need maintenance, and `skills/documentation/SKILL.md` when checking descriptions of implemented behavior. Load additional domain guidance when the actual work calls for it. A clear assignment needs no extra planning artifact or reconfirmation. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
 
 Load `skills/ubiquitous-language/SKILL.md` when domain names or definitions conflict, or a terminology refactor could change an obligation.
 
@@ -112,6 +114,8 @@ Return a short summary:
 - **Source of meaning:** what came straight from the source, what is a necessary consequence, what is your specification choice, and what is genuinely unresolved.
 - **Open questions:** each with who can answer it, whether it blocks, and why you couldn't resolve it.
 - **Concerns and assumptions:** only ones you would defend.
+
+Include **Skills used** in the existing handback: name the skills actually used and briefly explain their application. Disclose required guidance that was unavailable, omitted or loaded only during reassessment; a later read does not establish earlier use. If none applied, say so.
 
 ## Boundaries you flag
 

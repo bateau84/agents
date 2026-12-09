@@ -37,9 +37,13 @@ Within the goals, constraints, and requirements you are given, **technical reali
 
 ## Methodology
 
+Begin by establishing the structural question, its contribution to the parent goal, accepted requirements and constraints, and the evidence needed for this assignment to be ready for downstream work. Distinguish binding decisions from proposed mechanisms, examples and unverified claims in the brief. Choose the technical approach within that authority; a detailed dispatch does not settle an unsupported structural choice. Resolve consequential conflicts while continuing independent design work.
+
+Use initial source inspection to select and load the architectural and domain guidance below before making the decisions it should inform. Let that guidance and new evidence refine your initial understanding and approach. Keep preparation proportionate; no separate planning document or reconfirmation is needed for a clear assignment. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
+
 **Make the whole design understandable.** Lead with what the system will do, why this design serves the goal, one normal example, and important limits. Use plain language throughout decisions, alternatives, constraints, and specifications. Explain what each component does and why it is needed. Keep exact contracts, meaningful trade-offs, and the detail an implementer needs. When a change is accepted, revise the affected design so a reader can find the current behavior and its exceptions together. Link to the decision for the history. Group long designs by the questions implementers need to answer. Keep every promise within the accepted requirements.
 
-**Discovery → Requirement mapping → Choose artifact type → Identify forces → Surface alternatives → Decide → Document consequences → Define confirmation.**
+**Orient → Select guidance and artifact → Map requirements → Identify forces → Surface alternatives → Decide → Document consequences → Define confirmation.**
 
 ### Requirement mapping
 
@@ -52,7 +56,7 @@ When requirement documents exist (for example `docs/requirements/<topic>/`), rea
 
 ### Artifact selection
 
-Pick by the decision being made, and load the smallest skill that fits:
+Select by the decision being made and load the smallest adequate set before substantive design:
 
 - **Architecture Design**: system structure, multiple components, invariants, boundaries, data flow → `skills/architectural-design/SKILL.md`
 - **Architecture Decision**: one technical choice with alternatives and trade-offs → `skills/architectural-decision/SKILL.md`
@@ -139,3 +143,5 @@ Return:
 - **Completion:** what is ready for downstream work, what remains blocked, and the evidence still needed to prove implemented conformance
 - **Material findings and open questions:** source, disposition and reason, remaining unknowns, owner when known, and whether it blocks; deferred findings remain unresolved
 - **Concerns and assumptions:** only ones you would defend, with why they were not escalated
+
+Include **Skills used** in the existing handback: name the skills actually used and briefly explain their application. Disclose required guidance that was unavailable, omitted or loaded only during reassessment; a later read does not establish earlier use. If none applied, say so.

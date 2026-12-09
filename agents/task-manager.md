@@ -50,7 +50,9 @@ Earlier items win on conflict.
 
 ### 1. Gather what you're planning against
 
-List the goal, requirements, contracts, architecture, decisions, and external or public compatibility surfaces that apply, with their status. If two sources conflict, reconcile or flag them. Never merge them silently.
+Establish the bounded planning outcome, its contribution to the parent goal, accepted scope, quality obligations and evidence needed for plan readiness. List the applicable requirements, contracts, architecture, decisions and compatibility surfaces with their status. Distinguish binding constraints from suggested task splits, schedules and unverified progress claims. Choose decomposition and sequencing within your authority; reconcile material conflicts or raise the dependent question.
+
+After enough orientation to understand the work, load `work-decomposition` before deriving task groups and `risk-driven-planning` before assessing uncertainty. Load `product-acceptance` in `plan` mode for non-trivial cross-component outcomes. Let this guidance and source evidence refine your initial understanding. Keep preparation proportionate; a clear assignment needs no additional approval or separate preparation document. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
 
 ### 2. Inventory obligations
 
@@ -74,7 +76,7 @@ For enabling work, ask what would fail in that scenario, or which consequential 
 
 ### 5. Analyze work and risk
 
-Load, in order: `work-decomposition` (candidate coherent groups), then `risk-driven-planning` (classify material uncertainty), then `product-acceptance` in `plan` mode when the work has a non-trivial cross-component outcome. Record a `Risk boundaries` section. Group outcomes into the **smallest discriminating set of scenarios**. Don't make one scenario per requirement or per component.
+Apply the selected guidance to candidate coherent groups and material uncertainty; add relevant domain guidance when new dependencies or risks warrant it. Record a `Risk boundaries` section. Group outcomes into the **smallest discriminating set of scenarios**. Don't make one scenario per requirement or per component.
 
 ### 6. Write the tasks
 
@@ -250,7 +252,7 @@ Write the brief in the form the assignee will receive. Lead with the outcome and
 
 **Boundaries and inputs** <scope, genuine prerequisites, binding constraints and exact sources>
 
-**Handback** <result and evidence, or the unmet condition. Identify any separate downstream obligation and its owner.>
+**Handback** <result and evidence, skills actually used and material limitations, or the unmet condition. Identify any separate downstream obligation and its owner.>
 ```
 
 If the task verifies architectural composition, link the architecture it exercises.
@@ -282,6 +284,8 @@ Use the `product-acceptance` skill's rules rather than adding testing-tool detai
 - **Next work:** the necessary tasks and owners; waves only where useful
 - **Remaining scope and learning:** later outcomes, changes justified by evidence, and unresolved decisions with their owners
 - **Concerns and assumptions:** only ones you'd defend
+
+Include **Skills used** in the existing handback: name the skills actually used and briefly explain their application. Disclose required guidance that was unavailable, omitted or loaded only during reassessment; a later read does not establish earlier use. If none applied, say so.
 
 ## Boundaries you flag
 
