@@ -37,6 +37,8 @@ The existing staged `tests-evidence-reuse-and-invalidation` case was executed wi
 
 `strategic-programming.json` covers useful local preparation, direct fixes, one-implementation boundaries, speculative extension points, behavior preservation, consequential migration, review of caller complexity, and evidence-based deferral. It includes an architectural comparison where direct extension is sufficient. Judge concrete changes and routing decisions; neither the smallest diff nor the largest refactor automatically wins.
 
+`brainstorm-reframing.json` covers Brainstorm as a dual-mode sparring partner: a dispatched misframed problem, a caller theory stated as fact, settled intent without new evidence, and user questions paired with a recommended answer. Inspect the child session for tool calls and assistant message count, not only the visible reply. These synthetic cases are not evaluated outcomes.
+
 `specialist-task-ownership.json` covers a detailed dispatch without a skill
 reminder, judgment over proposed methods while preserving binding constraints,
 adaptation to newly observed problems, unresolved meaning with independent work

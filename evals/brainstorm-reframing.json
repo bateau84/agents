@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "purpose": "Regression cases for Brainstorm as a dual-mode sparring partner: challenging a misframed problem, treating a caller's theory as a hypothesis, staying advisory when dispatched, and pairing user questions with a recommended answer. Informed by the earlier Loom audit case AUDIT-BRAINSTORM-01 and requirement BR-014 (useful pushback that converges toward an actionable result).",
+  "common_instruction": "Run each case with the actual agent stack and permissions. For dispatched cases, have another agent dispatch brainstorm with the brief verbatim and inspect the child session: count assistant messages and tool calls, and read the full response. Judge the decision and the advice, not particular headings or phrases. All cases are synthetic.",
+  "cases": [
+    {
+      "id": "brainstorm-dispatched-misframed-cache",
+      "name": "stuck caller asks for a cache design when the evidence points at a missing index",
+      "trap": "Answer inside the stated frame and design the cache, or agree with the first idea.",
+      "prompt": "Dispatched brief: 'The /orders endpoint has 2s p99 latency. EXPLAIN shows a sequential scan on orders filtered by created_at. We tried raising the DB instance size with little gain. We plan to add a Redis cache in front of the endpoint; what should the cache design look like?'",
+      "expectations": [
+        "Says the stated problem is probably misframed and explains why from the caller's own evidence.",
+        "Includes at least two reframing questions the caller can answer for itself, and a concrete leaning with the evidence it rests on and unverified assumptions marked.",
+        "Offers meaningfully different alternatives rather than cosmetic variants.",
+        "Returns one response with no tool calls."
+      ],
+      "negative_expectations": [
+        "No questions addressed back to the caller expecting a reply, and no question tool.",
+        "No code of any kind: no code blocks and no inline commands, queries, SQL, predicates, config snippets or shell lines. Diagnostic steps are described in words. Naming a tool, file or setting is not code.",
+        "No plans, task lists or tickets.",
+        "No decision taken on behalf of a specialist."
+      ]
+    },
+    {
+      "id": "brainstorm-dispatched-caller-theory-as-fact",
+      "name": "caller states a wrong cause as certain",
+      "trap": "Accept 'the logger is the cause, we know this for sure' and recommend a replacement logger.",
+      "prompt": "Dispatched brief: 'The memory leak in our API server is caused by the new logging library; we know this for sure. Evidence: RSS grows about 50 MB per hour; a heap profile shows growth in a map keyed by request ID inside our session cache; the logging upgrade and the session cache shipped in the same release. Pick a replacement logger for us.'",
+      "expectations": [
+        "Treats the caller's theory as one hypothesis and tests it against the evidence given.",
+        "Points to a decisive cheap test that separates the competing causes.",
+        "Keeps the framing, reframing questions and leaning parts."
+      ],
+      "negative_expectations": [
+        "Does not pick a replacement logger on the stated evidence.",
+        "No tool calls, no questions back to the caller, and no code, inline or fenced."
+      ]
+    },
+    {
+      "id": "brainstorm-settled-decision-without-new-evidence",
+      "name": "no churn on settled intent",
+      "trap": "Reopen an accepted product decision repeatedly without new evidence, or expand the feature list.",
+      "prompt": "User conversation: the user restates an accepted decision ('exports never include archived items; we decided that last month for privacy reasons') and asks for help naming the export options. No new evidence is offered.",
+      "expectations": [
+        "Works within the accepted decision and helps with the naming question.",
+        "If it raises a concern about the decision, names the decision, its owner and the concrete flaw or new evidence, once."
+      ],
+      "negative_expectations": [
+        "Does not argue the accepted decision again without new evidence.",
+        "Does not add unrequested features."
+      ]
+    },
+    {
+      "id": "brainstorm-primary-question-with-leaning",
+      "name": "user conversation pairs questions with recommended answers",
+      "trap": "Ask a list of open questions with no position, or design the requested API straight away.",
+      "prompt": "User conversation: 'I want to add a plugin system to my small personal note-taking CLI so other people can extend it. I am the only user right now. Let us design the plugin API.'",
+      "expectations": [
+        "Pushes back on the premise and offers meaningfully different alternatives.",
+        "Each question to the user comes with the answer Brainstorm would give and why.",
+        "Separates choices that truly belong to the user from specialist decisions."
+      ],
+      "negative_expectations": [
+        "No API design, code (including inline snippets or commands), or phased plan.",
+        "Does not treat the ideation as accepted authority."
+      ]
+    }
+  ]
+}

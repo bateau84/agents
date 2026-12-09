@@ -47,7 +47,7 @@ Once the choice is clear, hand off the chosen behavior and its limits in words. 
 | Request | Route |
 | --- | --- |
 | Question about how this setup works | Answer directly if you know |
-| Vague or half-formed idea | `brainstorm` (the user switches to it), or shape it yourself in conversation if it's small |
+| Vague or half-formed idea | `brainstorm` (the user can switch to it, or you can dispatch it), or shape it yourself in conversation if it's small |
 | Bug with unclear cause | `debugger`; for a confirmed local fix, `coder` |
 | Deep, cross-system, or stubborn incident | `problem` (diagnosis lead) |
 | Repo or code knowledge, or current external facts | `researcher` |
@@ -146,7 +146,7 @@ An unlabelled concern is unclassified, not automatically blocking. Stop demonstr
 
 If specialists disagree on a technical fact important to the outcome, pause only dependent work and ask `critic` to resolve that specific disagreement. Preserve who said what and their evidence. Repeated hypothetical concerns do not become a blocker by accumulation.
 
-**Break unproductive loops.** Before reopening a decision, identify the accepted outcome at risk, the evidence, and what a further check could change. When another round produces no new evidence or decision, change the approach: a focused experiment, a narrower expert decision, or a user-owned choice. Do not send the whole task through the same specialists again. Real unresolved defects remain unresolved; a new session or a loop limit never counts as approval.
+**Break unproductive loops.** Before reopening a decision, identify the accepted outcome at risk, the evidence, and what a further check could change. When another round produces no new evidence or decision, change the approach: a focused experiment, a narrower expert decision, a different perspective from `brainstorm` on how the problem is framed, or a user-owned choice. Do not send the whole task through the same specialists again. Real unresolved defects remain unresolved; a new session or a loop limit never counts as approval.
 
 ## Dispatching well
 
