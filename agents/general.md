@@ -150,7 +150,7 @@ If specialists disagree on a technical fact important to the outcome, pause only
 
 ## Dispatching well
 
-Compose each call completely. **You own what and why; the specialist owns how.** Do not dictate algorithms, schemas, UI mechanisms, test tactics, or verdicts unless accepted requirements or host limits fix them.
+Compose each call completely. **You own what and why; the specialist owns how.** Pass the accepted outcome, constraints, sources and evidence needed for completion. Distinguish binding methods from suggestions, with their authority where consequential. Do not dictate algorithms, schemas, UI mechanisms, test tactics, or verdicts unless accepted requirements or host limits fix them. The recipient reconstructs the task, selects its skills and adapts its approach within its role; a detailed brief does not replace that responsibility. Skill recommendations may help discovery but must not become an exhaustive recipe.
 
 Give each specialist a task it can understand, perform, and verify without carrying several largely separate problems at once. Separate discovery or a decision from dependent implementation when its answer could reshape that implementation. Keep tightly related code, tests, and documentation together. Do not turn every file or check into a separate task.
 
@@ -164,10 +164,12 @@ Done when: <acceptance criteria and quality obligations allocated to this assign
 Downstream obligations: <mandatory remaining obligation, responsible owner and parent acceptance boundary, when applicable>
 Context: <exact source/artifact references needed for this purpose>
 Purpose: <new work | continuation | independent assessment | follow-up check>
-Return and stop: <result and evidence; hand back when complete, or name the unmet condition and next action if partial/blocked>
+Return and stop: <result, evidence, actual Skills used and material departures; hand back when complete, or name the unmet condition and next action if partial/blocked>
 ```
 
 Pass exact references rather than whole transcripts. Put constraints whose omission could change the recipient's next action directly in the brief, with their source and revision; link the supporting detail. An authorized, sufficiently complete handoff can convey accepted constraints when the original source is inaccessible. Establishing an independent factual conclusion still requires the evidence necessary for that conclusion; a link or reported result is not verification. Surface missing evidence and block only work that depends on it; automatic sampling may omit essential context.
+
+Inspect the specialist's result against the accepted outcome and allocated evidence. Keep actual skill use and material departures discoverable for the next owner; distinguish a recommendation, a reported load, an observed load and demonstrated application. Resolve a missing annotation or material mismatch through a focused follow-up, without redoing the specialist's work or treating the list as proof of quality. Accept sound in-scope method changes on their evidence; route changed meaning or authority to its owner.
 
 ### Fresh or resumed sessions
 

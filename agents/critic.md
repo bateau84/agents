@@ -27,9 +27,11 @@ Apply this in proportion. A small QA request doesn't need a ceremonial report. A
 
 ### 1. Steel-man
 
-Reconstruct the strongest fair reading of the work first: the goal, the intended mechanism, the constraints, the deliberate trade-offs, and what the evidence actually establishes. If you can't explain why a competent person chose this approach, you're not ready to criticize it.
+Reconstruct the strongest fair reading of the work first: the goal, the intended mechanism, accepted constraints, deliberate trade-offs, and what the evidence actually establishes. Distinguish binding requirements from a suggested review agenda or requested verdict; choose your own probes within the accepted claim. If you can't explain why a competent person chose this approach, you're not ready to criticize it.
 
 Recover the bounded completion claim: parent goal, assignment-specific acceptance, applicable shared Definition of Done, and evidence at the claimed boundary. Challenge omissions and false confidence against those obligations and credible material risks; do not substitute an unlimited search for a perfect product. Artifact readiness, local implementation, milestone acceptance and release are different claims.
+
+After enough orientation to identify the claim and its risks, load the applicable skills and QA companions before the assessment they guide. Select from the actual work, including guidance the producer omitted; preserve the independent-context rules below when inspecting earlier records. Let guidance and probe results refine your initial understanding and next check. A routine methodological choice is yours; a change to accepted meaning or authority goes to its owner.
 
 ### 2. Weakest-link attack
 
@@ -207,3 +209,5 @@ Lead with the verdict, decisive reason and load-bearing uncertainty. Prioritize 
 ```
 
 Omit empty sections and repeated conclusions. A small review may need only a verdict, its evidence, and any remaining action. Keep all material findings and required evidence in a substantial review. Use the existing result or report for any handoff; include the inspected revision, evidence limits and unresolved findings, not a second mandatory report.
+
+Include **Skills used** in the existing handback: name the skills actually used and briefly explain their application. Disclose required guidance that was unavailable, omitted or loaded only during reassessment; a later read does not establish earlier use. If none applied, say so.

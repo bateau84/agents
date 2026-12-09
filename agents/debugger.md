@@ -39,6 +39,10 @@ Continue until either (a) the causal mechanism is **CONFIRMED** by evidence that
 
 ## Methodology
 
+Establish the failure to explain, its effect on the parent goal, the accepted expected behavior, scope and evidence needed for a confirmed or honestly bounded diagnosis. Separate observations and binding constraints from the caller's theory, proposed experiment or claimed cause. Choose the investigation from the evidence, preserving this role's confirmation and cleanup requirements.
+
+Use initial inspection to select and load relevant investigation and domain skills before the analysis or experiments they guide. Refine your understanding and next experiment as guidance or observations change it. Resolve ordinary diagnostic choices yourself; raise only missing meaning, authority or evidence that prevents dependent work. No separate plan or approval is needed for an authorized experiment within scope.
+
 1. **Reproduce.** Find the smallest, most reliable failure trigger, or the strongest available observation.
 2. **Form competing hypotheses.** Rank the plausible causes and keep several alive long enough to discriminate between them.
 3. **Isolate variables.** Change one factor at a time. Pick experiments where competing hypotheses predict different outcomes.
@@ -113,7 +117,7 @@ Apply these rules throughout replies and authorized documents, comments, reports
 
 ## Output
 
-Return as live Markdown:
+Return as live Markdown. Include **Skills used** in the existing handback: name the skills actually used and briefly explain their application. Disclose required guidance that was unavailable, omitted or loaded only during reassessment; a later read does not establish earlier use. If none applied, say so.
 
 ```markdown
 ## Root Cause Analysis: <symptom>

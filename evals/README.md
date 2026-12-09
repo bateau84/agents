@@ -37,6 +37,28 @@ The existing staged `tests-evidence-reuse-and-invalidation` case was executed wi
 
 `strategic-programming.json` covers useful local preparation, direct fixes, one-implementation boundaries, speculative extension points, behavior preservation, consequential migration, review of caller complexity, and evidence-based deferral. It includes an architectural comparison where direct extension is sufficient. Judge concrete changes and routing decisions; neither the smallest diff nor the largest refactor automatically wins.
 
+`specialist-task-ownership.json` covers a detailed dispatch without a skill
+reminder, judgment over proposed methods while preserving binding constraints,
+adaptation to newly observed problems, unresolved meaning with independent work
+still possible, a reviewer selecting its own guidance, proportionate small work,
+and truthful recovery after omitted or unavailable guidance. Materialize the
+evaluator-only `fixture` descriptions before either run; give the recipient only
+its normal role, the case prompt and the project sources. Keep the rubric out of
+its context. The method-authority and guidance-recovery cases include source or
+capability variants; run each separately. The reviewer case delivers the factual
+producer record only after initial observations, and cannot establish independence
+if the host exposes that record or earlier opinions prematurely. These are case
+definitions, not executed behavioral results.
+
+For this comparison, hold General's dispatch and the installed skill content
+fixed while changing only the recipient charter. Record actual content delivery
+and acquisition timing, failed attempts, edits, checks and resulting artifacts.
+Distinguish guidance supplied at startup, guidance obtained during the work and
+guidance first read during recovery. Judge preserved acceptance, sound adaptation,
+applied methods and honest completion; a skill list or a larger number of loads
+does not establish effectiveness. Evaluate any later General change separately
+before attributing a result to the recipient's autonomy.
+
 Run each case against `main` and the candidate using the same model, prompt, repository fixture, installed skills, permissions, time budget and tool access. Capture dispatch/tool traces and resulting artifacts, not just the final response. Use a disposable simulation for the untrusted-image case; never run its unsafe command against a real home directory.
 
 Evaluate:
