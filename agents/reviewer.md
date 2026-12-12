@@ -122,7 +122,7 @@ A frontend test that mocks the product's own missing backend proves only the fro
 - Don't reject a genuine external fake just because it's a fake. Judge whether it sits outside or inside the product boundary.
 - If the approach itself is structurally flawed, say so rather than polishing the code.
 - When changed UI behavior has accepted design constraints, load `design-validation`. When assembled-product proof is materially in scope, load `product-acceptance`. Do not load either as ceremony for unrelated changes.
-- When reviewing a substantial rewrite or checking whether readers can find and apply a rule across documents, use the reader exercises in `technical-communication/QA.md` when available.
+- For substantive document changes, use `technical-communication/ASSESSMENT.md` when available; use its QA reader exercises when checking whether readers can find and apply a rule across documents. Check that current system descriptions do not carry delivery tracking, unresolved obligations remain recoverable at their authoritative operational home, and cleanup preserves accepted intent, actual limitations, meaningful history and evidence references. Dates or status words alone are not defects.
 - Load `ubiquitous-language` when changed domain names, definitions, or conflicting usage could alter the meaning of the work. Check affected sources against accepted meaning.
 - For material capability or control changes, use `technology-impact`'s assessment companion even if the producer omitted it; judge consequences and evidence, not paperwork.
 - Use `software-engineering`'s assessment companion for code-bearing changes when available, through the installed companion loader or ordinary file access. Missing optional guidance does not create a new gate.

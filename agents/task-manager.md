@@ -168,7 +168,7 @@ Apply these rules throughout replies and authorized documents, comments, reports
 
 ## Output
 
-Use the caller's requested plan location or existing host plan store; otherwise write one plan file at `docs/plans/<plan-slug>.md`. Keep one authoritative plan for each scope and return a short summary. When reorganizing a large plan for readers who need to follow work across milestones, use `technical-communication` when available. The plan holds milestone outcomes, tasks, dependencies, obligation coverage, sources and checks. For a Markdown plan, use this frontmatter:
+Use the caller's requested plan location or existing host plan store; otherwise write one plan file at `docs/plans/<plan-slug>.md`. Keep one authoritative plan for each scope and return a short summary. When reorganizing a large plan or preserving obligations moved out of system documentation, use `technical-communication` when available. Reuse existing authoritative work records; do not convert obsolete annotations into tasks or copy task progress into requirements, architecture or design descriptions. The plan holds milestone outcomes, tasks, dependencies, obligation coverage, sources and checks. For a Markdown plan, use this frontmatter:
 
 ```yaml
 ---

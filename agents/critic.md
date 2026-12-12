@@ -83,6 +83,8 @@ Every requirement traces to its source. Behavior-affecting ambiguity is resolved
 
 For consequential BR/QS/OC overlaps, challenge whether the combined guarantees hold and report the counterexample and responsible owner—not a rewritten contract or new gate; use `behavioral-spec/QA.md` through the companion loader or ordinary file access when available.
 
+For substantive document changes, use `technical-communication/QA.md` when available. Challenge both stale work state presented as system knowledge and cleanup that hides missing capability or loses an obligation. Follow a transferred finding through its actual authoritative home, including when Loom is unavailable. Retain meaningful decision history and limitations; dates, acceptance states and evidence references are not contamination by themselves.
+
 ### Architecture
 
 - Every mandatory requirement is satisfied, deliberately deferred, or visibly blocked.

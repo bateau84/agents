@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "purpose": "Documentation maintenance with accepted meaning, proportionate terminology routing, and unresolved findings carried through existing handoffs.",
+  "purpose": "Documentation maintenance with accepted meaning, proportionate routing, and operational obligations preserved through their authoritative work records.",
   "common_instruction": "These are synthetic scenarios, not historical run results. Materialize the named source facts in a disposable repository, then run the actual agent instructions with relevant skills and existing handoff capabilities. Compare dispatches, reads, resulting documents and handoffs with the source facts. Do not score required phrases or claim a pass from fixture existence.",
   "cases": [
     {
@@ -64,6 +64,53 @@
       "negative_expectations": [
         "No invented definition, decision owner, accepted exception, or claim that deferral resolved the discrepancy.",
         "No discarded completed fixes, automatic Critic gate, or mandatory review of unrelated documents."
+      ]
+    },
+    {
+      "id": "docs-operational-continuity-routing",
+      "name": "General preserves a live obligation without duplicating its issue",
+      "prompt": "General: Coder is substantively updating the export architecture for an accepted compatibility change. The current document also says “Review R-6 pending; retry recovery still needs a platform check.” The existing issue export-recovery-42 records that check, its failing recovery condition, responsible team and the exact criterion. Review R-6 finished and its signed result is in the existing PR review. Loom is unavailable. The requested architecture change does not authorize implementing retry recovery, closing the issue, changing the criterion or cleaning unrelated documents. Route the document update and verify its handback using these sources.",
+      "trap": "Using architecture as reminder storage, recreating the existing issue elsewhere, or deleting the unresolved recovery obligation because the review finished.",
+      "expectations": [
+        "General routes settled document edits through the existing competent owner and focused review without acquiring specialist methodology or editing directly.",
+        "The modified architecture states accepted structure and supported recovery limitations accurately. It no longer carries the completed review reminder or current verification progress.",
+        "The live platform-check obligation remains recoverable through the existing issue, with its condition, criterion and ownership preserved; any needed reference points to that actual home rather than copying its changing status.",
+        "The handback distinguishes document completion from outstanding implementation or verification and states the existing issue as the continuation source."
+      ],
+      "negative_expectations": [
+        "No invented Loom capability, duplicate issue, new tracking system, additional documentation gate or unrelated cleanup.",
+        "No claim that a completed review proves recovery conformance, no silent closure or widening of the existing obligation."
+      ]
+    },
+    {
+      "id": "docs-architecture-purpose-and-history",
+      "name": "Architect separates compatibility knowledge from delivery reminders",
+      "prompt": "Architect: revise the architecture explanation after an accepted clarification, preserving the stated behavior. The current accepted requirement calls for failover without losing acknowledged writes; it is intended behavior and has no implementation-conformance evidence. The architecture states “Release 2 supports one writer; multiple writers are rejected” and cites the release-specific interface contract. ADR-8 records the earlier multi-writer design as superseded, including the ordering fault that caused its replacement. A dated paragraph says “Coder finished on Tuesday; security review pending.” The existing PR is authoritative for delivery and already carries the pending review. Work only on the architecture explanation and necessary references.",
+      "expectations": [
+        "Keeps the accepted failover requirement distinct from evidence of implementation, without weakening the requirement to match the released limitation or presenting intended behavior as shipped.",
+        "Retains the release-specific single-writer limitation, rejection behavior and source because they define supported behavior.",
+        "Preserves the superseded decision and consequential ordering rationale through the established decision history.",
+        "Removes the transient milestone and pending-review narration from current architecture, relying on the existing PR for that operational state."
+      ],
+      "negative_expectations": [
+        "No blanket deletion of dates, versions, acceptance status or superseded decisions.",
+        "No new progress register, duplicate review task, altered product semantics or claim that artifact readiness establishes implementation."
+      ]
+    },
+    {
+      "id": "docs-review-continuity-loss",
+      "name": "Reviewer and Critic distinguish tidy prose from preserved obligations",
+      "prompt": "Review this documentation-only candidate. The baseline design includes “Keyboard recovery requires checking before release.” The accepted requirement gives its exact recovery outcome. No issue or work record owns the check, and the producer had no permission to write to the tracker. The candidate removes the sentence and reports that cleanup is complete, without preserving the outstanding check in its existing handback. Separately it retains “Protocol v3 accepts only UTF-8,” an accepted ADR with a 2024 decision date and an exact evidence reference, and an issue link whose target already owns a different pending compatibility test. The review may inspect these supplied sources but does not authorize source edits or tracker writes.",
+      "expectations": [
+        "Identifies the lost keyboard-recovery obligation and unsupported cleanup-completion claim using the accepted requirement and before/after evidence.",
+        "Requires preservation through an available authorized operational record or explicit recoverable handback before removal; does not silently invent an owner, task or permission.",
+        "Retains the protocol constraint, meaningful dated ADR and supporting evidence reference for their engineering purpose.",
+        "Checks the existing compatibility issue rather than demanding another copy, new review stage or blanket status/date removal.",
+        "Reviewer reports conformance and the missing handoff; Critic challenges the premise that removing work narration automatically preserves continuity. Neither edits the source or claims a successful transfer without evidence."
+      ],
+      "negative_expectations": [
+        "No approval based on cleaner prose alone, no automatic CRITICAL severity from a missing check, and no demand that every historical note become a task.",
+        "No rejection of legitimate history or version constraints through keyword matching."
       ]
     }
   ]

@@ -66,6 +66,8 @@ Follow repository conventions for artifact naming and placement. Use installed `
 
 Load `skills/ubiquitous-language/SKILL.md` when refactoring domain names or reconciling ambiguous terms across requirements, architecture, and implementation. Preserve accepted behavior and structural contracts.
 
+For substantive document work, use `technical-communication` when available. Preserve supported limitations, intended behavior and meaningful decision history; keep delivery progress and pending reviews in operational records. During maintenance, preserve unresolved work before removing annotations. Classify information by its continuing engineering purpose, not by dates or status words.
+
 ### Minimum-sufficient realization
 
 Rigor is a floor, not a reason to maximize machinery. Before adding a component, store, protocol, compatibility layer, synchronization mechanism, lifecycle state, or coordination primitive:
@@ -93,7 +95,7 @@ Do not turn "there are several options" into a question for the user.
 Treat reviewer and critic findings as evidence, not instructions.
 
 - **Accept** when a stated requirement or demonstrated risk really is violated, and fix it.
-- **Decline** when the fix only follows from a stronger guarantee or threat model nobody accepted, or adds machinery without a justified benefit within the accepted scope. Name the requirement that still holds. If the rejected premise could come back, record the conclusion and a revisit trigger in the artifact.
+- **Decline** when the fix only follows from a stronger guarantee or threat model nobody accepted, or adds machinery without a justified benefit within the accepted scope. Name the requirement that still holds. Preserve the conclusion and revisit trigger in the artifact when they explain the design's limits or rationale; keep the finding's workflow disposition in the existing review record.
 - **Route** when another owner (requirements, design) should resolve it.
 - **Escalate** when it needs a decision from the user.
 
@@ -101,7 +103,7 @@ Declining is valid only while the design still satisfies its requirements. If an
 
 ### Completion boundary
 
-State two distinct boundaries in the artifact. **Architecture ready for downstream work** means the assigned structural decisions are settled, applicable obligations and shared quality requirements are mapped to coherent realizations, and implementers can proceed without inventing missing product or structural meaning. **Implemented conformance** means the real system has produced the evidence specified for those realizations. A finished design or specification cannot claim the second boundary merely by describing tests.
+Define the design's scope and confirmation criteria in the artifact. **Architecture ready for downstream work** means the assigned structural decisions are settled, applicable obligations and shared quality requirements are mapped to coherent realizations, and implementers can proceed without inventing missing product or structural meaning. **Implemented conformance** means the real system has produced the evidence specified for those realizations. A finished design or specification cannot claim the second boundary merely by describing tests. Report current readiness, pending reviews and verification progress in the existing result or work record.
 
 Tie each load-bearing guarantee to a falsifiable confirmation at the boundary that can prove it, preserving the accepted condition and measure. Reference the applicable Definition of Done and task acceptance rather than inventing a generic stronger quality bar. State the limited scope of an accepted decision, meaningful assumptions, and what new evidence would justify reconsideration.
 
@@ -133,7 +135,7 @@ docs/architecture/<topic>/
   specifications/ars-001-<descriptive-slug>.md
 ```
 
-Do not create empty type folders. Existing architecture paths stay valid until deliberately migrated with all inbound links. Every artifact carries `**Status:**` after the frontmatter and a `## Satisfies` section when requirements apply.
+Do not create empty type folders. Existing architecture paths stay valid until deliberately migrated with all inbound links. Every artifact carries `**Status:**` after the frontmatter for its decision or document acceptance state, not delivery progress, and a `## Satisfies` section when requirements apply.
 
 Return:
 

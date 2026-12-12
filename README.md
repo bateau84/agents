@@ -65,6 +65,24 @@ Specifier owns observable meaning; Architect chooses its realization and necessa
 
 These responsibilities live in the individual role files. Modeling and validation procedures remain in reusable skills; consequential constraints needing deterministic enforcement belong in executable controls. No ontology, graph store, new role, mandatory labeling scheme or runtime integration is required. The [investigation and qualification record](evaluations/semantic-authority/2026-11-29/README.md) explains the existing strengths, precise changes, research basis and limits of the behavioral comparison.
 
+## Engineering knowledge and work continuity
+
+Requirements, architecture and design describe the system, its intended behavior,
+supported limits and meaningful decisions. The shared
+[`technical-communication` methodology](https://github.com/bateau84/skills/tree/main/skills/technical-communication)
+separates that knowledge from current work state and historical execution evidence
+by purpose and continuing relevance. Acceptance states, version constraints and
+decision history can belong in system documents; pending reviews and verification
+progress belong in existing operational records.
+
+Producers preserve unresolved obligations before removing annotations during
+substantive document work. General keeps the operational home recoverable across
+handoffs, Task-manager preserves actual commitments, and Reviewer and Critic check
+both information placement and loss of meaning in their existing assessments.
+An issue, pull request, existing work log or ordinary handback remains usable when
+Loom is unavailable. No additional review stage, documentation role, parallel
+document structure or blanket historical cleanup is required.
+
 ## Test-suite ownership
 
 Agents maintain the value of the affected suite as well as its coverage. Coder inspects existing tests and chooses whether to extend, consolidate, replace, retire, or add coverage. Debugger separates diagnostic experiments from durable regressions. Reviewer and Critic assess distinct protection and maintenance cost; General and Task-manager preserve applicable evidence across handoffs, and Evaluator examines verification cost over whole objectives. Role-local instructions remain usable without loading this README.
