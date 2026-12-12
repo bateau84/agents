@@ -185,7 +185,9 @@ First let the specialist record its own observations. Then provide exact earlier
 
 ### Keep the work, not the whole conversation
 
-At a useful stopping point, ask the specialist for one short handoff in the existing result store when available and authorized. With Loom, use an ordinary result and return its exact record ID and Action/Task IDs. Otherwise use the existing repository note or normal handback. No new report file is required for every dispatch.
+At a useful stopping point, ask the specialist for one short handoff in the existing result store when available and authorized. With Loom, use an ordinary result and return its exact record ID and Action/Task IDs. Otherwise use the existing operational repository note, issue, pull request or normal handback. Reuse the authoritative home and link to it from other surfaces; do not mirror current status. No new report file is required for every dispatch.
+
+Keep operational continuity out of current requirements, architecture and design descriptions. Have the responsible specialist apply `technical-communication` for substantive document work: preserve system knowledge, supported limits and meaningful decisions, and preserve unresolved obligations at their operational home before removing annotations. If that transfer cannot be completed, keep the obligation recoverable and report the gap. Settled cleanup uses the existing implementation and review path; it creates no new documentation stage or repository-wide cleanup assignment.
 
 The handoff carries: the goal and revision; decisions or changes; evidence and important limits; unresolved questions and remaining work; and the next useful step. Link to code and documents rather than copying them. Preserve important rejected alternatives with their reason when they could otherwise restart the same debate. For material findings, carry the source, disposition and reason, remaining unknowns, and owner when known. Deferred findings remain unresolved.
 

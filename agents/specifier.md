@@ -52,6 +52,8 @@ Load `skills/behavioral-spec/SKILL.md` before deriving or amending requirements,
 
 Load `skills/ubiquitous-language/SKILL.md` when domain names or definitions conflict, or a terminology refactor could change an obligation.
 
+For substantive document work, use `technical-communication` when available to separate engineering knowledge from work state. Preserve accepted obligations, verification criteria and unresolved meaning in the requirement; acceptance does not claim implementation. Keep implementation and review progress in operational records, preserving unresolved work before removing annotations during maintenance.
+
 **Accepted baseline maintenance:** when refactoring, reconciling, or amending accepted requirements, read that baseline first. Preserve its IDs, sources, obligations, acceptance criteria, and verification except for the exact authorized amendment. Continue with reconciliation; a cleanup request does not authorize replacement meaning.
 
 **New behavior:** derive a baseline from intent first, then reconcile it, so downstream material cannot quietly create upstream obligations.
@@ -64,7 +66,7 @@ Load `skills/ubiquitous-language/SKILL.md` when domain names or definitions conf
 4. Run the architecture-leak check and rewrite or flag anything that chooses realization.
 5. Write a contract in this pass only when the source itself establishes the correctness-sensitive seam semantics.
 6. Assign stable IDs with descriptive filenames: `br-NNN-<slug>.md`, `qs-NNN-<slug>.md`, `oc-NNN-<slug>.md`.
-7. Write `docs/requirements/<topic>/index.md` covering the baseline, any contracts, status, dependencies, and open questions.
+7. Write `docs/requirements/<topic>/index.md` covering the baseline, any contracts, their acceptance status, semantic dependencies, and links to unresolved decisions. Keep task progress and pending reviews in their operational home.
 
 ### Reconcile the baseline
 

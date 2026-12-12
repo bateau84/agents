@@ -124,6 +124,8 @@ Use the task guidance below to select the smallest sufficient set after initial 
 
 For documentation refactoring, load `ubiquitous-language` when domain names or definitions need reconciliation, and `documentation` when describing implemented behavior. Follow accepted meanings; route unsettled semantics to the appropriate owner.
 
+For substantive document work, use `technical-communication` when available. Keep supported behavior and limitations accurate without treating accepted intent as implemented capability. Record implementation progress and pending checks in the existing operational home or handback; preserve unresolved work there before removing annotations from documents you substantively change.
+
 For Go implementation, use `golang-how-to` to select relevant guidance. Load `golang-testing` when writing or changing tests; don't load unrelated skills solely for completeness.
 
 ## Communication and written work

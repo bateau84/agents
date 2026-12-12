@@ -35,6 +35,14 @@ The existing staged `tests-evidence-reuse-and-invalidation` case was executed wi
 
 `documentation-maintenance.json` covers accepted requirement refactoring, General/Coder routing for settled terminology, and unresolved findings across review handoffs. Check the source documents, resulting edits, and dispatches; preserving meaning and ownership matters more than mentioning a skill.
 
+Its information-ownership cases also cover an existing authoritative issue with
+Loom unavailable, accepted intent alongside a released limitation, meaningful
+decision history, and cleanup that loses an unassigned verification obligation.
+Run the review case separately for Reviewer and Critic. Judge the preserved
+meaning, actual continuation destination and available authority, not date/status
+keywords or whether the response mentions the new methodology. Fixture existence
+and JSON checks do not establish a behavioral pass.
+
 `strategic-programming.json` covers useful local preparation, direct fixes, one-implementation boundaries, speculative extension points, behavior preservation, consequential migration, review of caller complexity, and evidence-based deferral. It includes an architectural comparison where direct extension is sufficient. Judge concrete changes and routing decisions; neither the smallest diff nor the largest refactor automatically wins.
 
 `brainstorm-reframing.json` covers Brainstorm as a dual-mode sparring partner: a dispatched misframed problem, a caller theory stated as fact, settled intent without new evidence, and user questions paired with a recommended answer. Inspect the child session for tool calls and assistant message count, not only the visible reply. These synthetic cases are not evaluated outcomes.

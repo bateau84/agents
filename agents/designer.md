@@ -138,6 +138,8 @@ Never design around a missing mandatory capability by pretending a mock or futur
 
 Load `design-specification` for the detailed handoff format. Write stories, scenarios, Experience Design, validation reports, and proposed interface text in plain language throughout. Explain what the person sees, does, and can expect. Keep states, transitions, failure and recovery behavior, constraints, and evidence precise enough to implement and check. Behavioral sections must be complete independently of mockup images. Accessibility requirements name the standard and a falsifiable condition.
 
+Use `technical-communication` when available for substantive document work. Keep intended experience and supported capability limits explicit; put validation progress, pending review and unresolved delivery findings in operational records. Preserve actionable findings before removing annotations during maintenance. Retain consequential design rationale and evidence references in the design where they explain it.
+
 Write only the artifacts warranted:
 
 ```text
