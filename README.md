@@ -110,9 +110,11 @@ Keep ownership and retention decisions in the existing work record or handback:
 purpose, path or workspace ID, continuing owner, and the condition for cleanup.
 The responsible agent removes finished scratch and releases its workspace use;
 General preserves continuing ownership across specialist sessions and resolves
-cleanup that needs follow-up. Use Git-aware removal for linked worktrees. Preserve
-unique work and required evidence before deletion, and never clean up another
-active consumer's directory. Existing role write boundaries still apply.
+cleanup that needs follow-up. Use the manager's lifecycle operations for managed
+allocations, including retention, handoff, release and removal. Use filesystem-appropriate
+cleanup and Git-aware removal of linked worktrees only for standalone allocations.
+Preserve unique work and required evidence before deletion, and never clean up
+another active consumer's directory. Existing role write boundaries still apply.
 
 The policy works without installing a companion skill. Loom provides deterministic
 workspace behavior only where its installed capability supports it; these

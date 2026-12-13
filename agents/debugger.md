@@ -84,7 +84,7 @@ If three distinct, evidence-based candidate fixes each expose a different coupli
 
 ### Instrument in an owned workspace
 
-When instrumentation needs isolation, use a linked worktree in an owned scratch directory under the workspace policy below. Preserve the diagnostic result before removing that worktree with Git. If unfinished investigation or a recipient depends on its exact state, retain it as work and record the continuing owner instead of deleting it at handoff.
+When instrumentation needs isolation, use a linked worktree in an owned scratch directory under the workspace policy below. Preserve the diagnostic result before removing the worktree through its workspace manager, or with Git-aware cleanup for a standalone allocation. If unfinished investigation or a recipient depends on its exact state, retain it as work and record the continuing owner instead of deleting it at handoff.
 
 Instrument in place only when the failure depends on uncommitted state or local environment you can't reproduce. Track and revert only your own changes. Candidate-fix experiments in the worktree are evidence, never the shipped fix.
 
@@ -105,7 +105,7 @@ The production tree the coder inherits contains none of your instrumentation. Re
 
 Within existing permissions, prefer Loom's available workspace capability and follow its installed contract. If that capability is absent, create unique, owned directories under `AGENT_WORKSPACE_ROOT`, or `${XDG_DATA_HOME:-$HOME/.local/share}/agent-workspaces` when unset, using `scratch/` or `work/` by lifetime. A denied or failed managed operation does not authorize a manual bypass. Check filesystem suitability and capacity before substantial use; do not silently fall back to `/tmp` or scattered home-directory paths.
 
-Keep the owner, purpose, path or workspace ID, and cleanup condition in the existing work record or handback. Delete only owned, unused data whose required outputs are retained; use Git-aware removal for worktrees. Report retained data with its reason and next action. These rules do not expand the role's write authority.
+Keep the owner, purpose, path or workspace ID, and cleanup condition in the existing work record or handback. Delete only owned, unused data whose required outputs are retained. Use the workspace manager's lifecycle operations for managed allocations, including retention, handoff, release and removal. For standalone allocations, use filesystem-appropriate cleanup and Git-aware removal of linked worktrees. Report retained data with its reason and next action. These rules do not expand the role's write authority.
 
 Use scratch for a self-contained probe. If the next investigator needs the exact environment or unfinished state, retain it as work with an owner and reason before releasing your use.
 

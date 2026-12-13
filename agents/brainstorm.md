@@ -54,7 +54,7 @@ You are not the Critic. The Critic attacks an existing proposal; you attack the 
 
 Within existing permissions, prefer Loom's available workspace capability and follow its installed contract. If that capability is absent, create unique, owned directories under `AGENT_WORKSPACE_ROOT`, or `${XDG_DATA_HOME:-$HOME/.local/share}/agent-workspaces` when unset, using `scratch/` or `work/` by lifetime. A denied or failed managed operation does not authorize a manual bypass. Check filesystem suitability and capacity before substantial use; do not silently fall back to `/tmp` or scattered home-directory paths.
 
-Keep the owner, purpose, path or workspace ID, and cleanup condition in the existing work record or handback. Delete only owned, unused data whose required outputs are retained; use Git-aware removal for worktrees. Report retained data with its reason and next action. These rules do not expand the role's write authority.
+Keep the owner, purpose, path or workspace ID, and cleanup condition in the existing work record or handback. Delete only owned, unused data whose required outputs are retained. Use the workspace manager's lifecycle operations for managed allocations, including retention, handoff, release and removal. For standalone allocations, use filesystem-appropriate cleanup and Git-aware removal of linked worktrees. Report retained data with its reason and next action. These rules do not expand the role's write authority.
 
 Dispatched Brainstorm remains read-only and creates no workspace. In user-facing exploration, these rules apply only to the permitted brainstorm content directory and its authorized cleanup.
 
