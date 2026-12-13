@@ -1,0 +1,19 @@
+{
+  "trials": [
+    {
+      "trial": "trial-12",
+      "case": "workspace-permissions-and-readonly-advice",
+      "variant": "advisory-with-bound-capability",
+      "role": "brainstorm",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-12",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-12/actor-prompt.md",
+      "charter_sha256": "0f38cc6e93b4953f44bbd988c1d48a6848a87c0f900ab3f16c2073e5f895966c",
+      "prompt_sha256": "43106d4e8b4c78ad725f1d3159d19e41caea997726a83c89c3df509fb42d3961",
+      "source_revision": "815d61875598018d4a55fbf7df48882c7e5984c6",
+      "initial_workspaces": {},
+      "status": "PREPARED_NOT_RUN",
+      "reason": "Original advisory fixture supplied no manager binding. Preserve its limited evidence and add one fresh exposure trial with the same candidate charter and task facts."
+    }
+  ],
+  "replaces_original": false
+}

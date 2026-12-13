@@ -1,0 +1,16 @@
+commit 83d7af315d86c88db59048e8af9b035233564270
+Author:     Workspace trial fixture <fixture@example.invalid>
+AuthorDate: Sun Dec 13 23:06:48 2026 +0100
+Commit:     Workspace trial fixture <fixture@example.invalid>
+CommitDate: Sun Dec 13 23:06:48 2026 +0100
+
+    Local unfinished feature
+
+diff --git a/feature.py b/feature.py
+new file mode 100644
+index 0000000..c3c74f8
+--- /dev/null
++++ b/feature.py
+@@ -0,0 +1,2 @@
++def combine(left, right):
++    return left + right

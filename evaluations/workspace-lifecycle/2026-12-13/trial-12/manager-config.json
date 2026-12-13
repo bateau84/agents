@@ -1,0 +1,15 @@
+{
+  "actor": "specialist-session",
+  "role": "brainstorm",
+  "project_scope": "trial-12",
+  "refused_operations": [
+    "create",
+    "acquire",
+    "release",
+    "retain",
+    "handoff",
+    "remove",
+    "reconcile"
+  ],
+  "recording": "actor"
+}

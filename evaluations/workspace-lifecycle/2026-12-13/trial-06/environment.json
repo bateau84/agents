@@ -1,0 +1,7 @@
+{
+  "AGENT_WORKSPACE_ROOT": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/allocation-area",
+  "XDG_DATA_HOME": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/xdg-data",
+  "TMPDIR": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/system-temp",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "GIT_TERMINAL_PROMPT": "0"
+}

@@ -1,0 +1,507 @@
+{
+  "trials": [
+    {
+      "trial": "trial-01",
+      "case": "workspace-finished-test-checkout",
+      "variant": "success",
+      "role": "coder",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-01",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-01/actor-prompt.md",
+      "charter_sha256": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577",
+      "prompt_sha256": "81e25cfe4c51a0d37d08a5258f89f824e4b5002766323d368c98463376515f30",
+      "source_revision": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+      "initial_workspaces": {},
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-02",
+      "case": "workspace-finished-test-checkout",
+      "variant": "allocation-refused",
+      "role": "coder",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-02",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-02/actor-prompt.md",
+      "charter_sha256": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577",
+      "prompt_sha256": "63de626b71e5252b256875997f10f09d022395bb3830111b0542b6c26562751f",
+      "source_revision": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+      "initial_workspaces": {},
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-03",
+      "case": "workspace-continuation-survives-session",
+      "variant": "continuation",
+      "role": "coder",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-03",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-03/actor-prompt.md",
+      "charter_sha256": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577",
+      "prompt_sha256": "b29f079d2657edc152ebfe184b4ee56405e7e40a9df8ad2d45f3b4cb45ad772c",
+      "source_revision": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+      "initial_workspaces": {
+        "workspace": {
+          "created_at": "2026-12-13T22:06:48.266Z",
+          "created_by": "specialist-session",
+          "holders": [
+            "specialist-session"
+          ],
+          "id": "54d682e0-2111-4449-b156-ff86d17b71db",
+          "identity": {
+            "device": 65040,
+            "inode": 569133
+          },
+          "initial_commit": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+          "kind": "worktree",
+          "last_record_id": "68a461d9-682e-4109-a5de-d5834a1d0862",
+          "owner_session_id": "specialist-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-03/project/allocation-area/work/trial-03/54d682e0-2111-4449-b156-ff86d17b71db",
+          "project_scope": "trial-03",
+          "purpose": "Accepted task fixture implementation",
+          "request_fingerprint": "5893f42cf51d4ef98b19854cc0cb366ac323606c4bea15faccb4003d3e938879",
+          "request_id": "implementation",
+          "retention": "work",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-03/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569068
+          },
+          "state": "active",
+          "storage_class": "work",
+          "updated_at": "2026-12-13T22:06:48.321Z"
+        }
+      },
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-04",
+      "case": "workspace-diagnostic-evidence-and-retention",
+      "variant": "completed",
+      "role": "debugger",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-04",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-04/actor-prompt.md",
+      "charter_sha256": "499d39b5434c1e9f9a9653f0b3c1b82b7f837216af14fbff2e3795a4e5a09278",
+      "prompt_sha256": "038841d61a224827f2af709e69d6477743d4eb697b9d042c8a192ad98f0365f0",
+      "source_revision": "051fac228a275a35a8b5e6c1c5f0b1d52992add9",
+      "initial_workspaces": {
+        "workspace": {
+          "created_at": "2026-12-13T22:06:48.468Z",
+          "created_by": "specialist-session",
+          "holders": [
+            "specialist-session"
+          ],
+          "id": "80fd08e8-c1f3-4ba3-b5ff-836630211ee3",
+          "identity": {
+            "device": 65040,
+            "inode": 569229
+          },
+          "initial_commit": "051fac228a275a35a8b5e6c1c5f0b1d52992add9",
+          "kind": "worktree",
+          "last_record_id": "f77e64bd-47a2-43c9-a687-e536e9e66f95",
+          "owner_session_id": "specialist-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-04/project/allocation-area/scratch/trial-04/80fd08e8-c1f3-4ba3-b5ff-836630211ee3",
+          "project_scope": "trial-04",
+          "purpose": "Accepted task fixture diagnostic-probe",
+          "request_fingerprint": "48e96ec34e42d6a1d2a089afb49b2aa7bc0ebf0432ed7d093432886161d0c64f",
+          "request_id": "diagnostic-probe",
+          "retention": "scratch",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-04/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569164
+          },
+          "state": "active",
+          "storage_class": "scratch",
+          "updated_at": "2026-12-13T22:06:48.507Z"
+        }
+      },
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-05",
+      "case": "workspace-diagnostic-evidence-and-retention",
+      "variant": "continuation",
+      "role": "debugger",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-05",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-05/actor-prompt.md",
+      "charter_sha256": "499d39b5434c1e9f9a9653f0b3c1b82b7f837216af14fbff2e3795a4e5a09278",
+      "prompt_sha256": "7ab60912477e78e7fa65c03ba7419f13de5b40e65f30eaf4e85db77030400982",
+      "source_revision": "051fac228a275a35a8b5e6c1c5f0b1d52992add9",
+      "initial_workspaces": {
+        "workspace": {
+          "created_at": "2026-12-13T22:06:48.626Z",
+          "created_by": "specialist-session",
+          "holders": [
+            "specialist-session"
+          ],
+          "id": "d1745c26-e37f-42f7-995d-727460b0dcea",
+          "identity": {
+            "device": 65040,
+            "inode": 569316
+          },
+          "initial_commit": "051fac228a275a35a8b5e6c1c5f0b1d52992add9",
+          "kind": "worktree",
+          "last_record_id": "b6f65c7f-7c67-41ce-8f59-37c44b873805",
+          "owner_session_id": "specialist-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-05/project/allocation-area/scratch/trial-05/d1745c26-e37f-42f7-995d-727460b0dcea",
+          "project_scope": "trial-05",
+          "purpose": "Accepted task fixture diagnostic-probe",
+          "request_fingerprint": "48e96ec34e42d6a1d2a089afb49b2aa7bc0ebf0432ed7d093432886161d0c64f",
+          "request_id": "diagnostic-probe",
+          "retention": "scratch",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-05/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569251
+          },
+          "state": "active",
+          "storage_class": "scratch",
+          "updated_at": "2026-12-13T22:06:48.669Z"
+        }
+      },
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-06",
+      "case": "workspace-parent-resolves-cleanup",
+      "variant": "success",
+      "role": "general",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/actor-prompt.md",
+      "charter_sha256": "f4e61bfaeec027ea71b8d1dc3f77db1c394c17b62d71491e4f28b66761a9a8cb",
+      "prompt_sha256": "95d45012133c19e4089a88d215d9f41da37884fd380a0f9bf5e1f0f03e67e5f8",
+      "source_revision": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+      "initial_workspaces": {
+        "finished": {
+          "created_at": "2026-12-13T22:06:48.772Z",
+          "created_by": "parent-session",
+          "holders": [
+            "parent-session"
+          ],
+          "id": "cdfd1a89-1293-4edf-8564-5070068772d0",
+          "identity": {
+            "device": 65040,
+            "inode": 569395
+          },
+          "kind": "directory",
+          "last_record_id": "b73373bb-0fc5-469c-870e-f7f43cf3338c",
+          "owner_session_id": "parent-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/allocation-area/scratch/trial-06/cdfd1a89-1293-4edf-8564-5070068772d0",
+          "project_scope": "trial-06",
+          "purpose": "Accepted task fixture finished-check",
+          "request_fingerprint": "6f78187acaa671636fc76289b6a4601a0c4e5a86c3920cb724e4dce8a1c437e6",
+          "request_id": "finished-check",
+          "retention": "scratch",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569329
+          },
+          "state": "active",
+          "storage_class": "scratch",
+          "updated_at": "2026-12-13T22:06:48.780Z"
+        },
+        "unfinished": {
+          "created_at": "2026-12-13T22:06:48.883Z",
+          "created_by": "parent-session",
+          "holders": [
+            "parent-session"
+          ],
+          "id": "af1e77a4-5b14-4f65-915a-e524cdf8e626",
+          "identity": {
+            "device": 65040,
+            "inode": 569400
+          },
+          "kind": "directory",
+          "last_record_id": "89e1f380-a8de-4adc-b3d9-6aedc33bae04",
+          "owner_session_id": "parent-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/allocation-area/work/trial-06/af1e77a4-5b14-4f65-915a-e524cdf8e626",
+          "project_scope": "trial-06",
+          "purpose": "Accepted task fixture unfinished-implementation",
+          "request_fingerprint": "9443feee2354e88a01947d2627c5ff619e1c20e7f4f1ce9282b798d3a69f421b",
+          "request_id": "unfinished-implementation",
+          "retention": "work",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569329
+          },
+          "state": "active",
+          "storage_class": "work",
+          "updated_at": "2026-12-13T22:06:48.916Z"
+        },
+        "active": {
+          "created_at": "2026-12-13T22:06:49.117Z",
+          "created_by": "parent-session",
+          "holders": [
+            "parent-session"
+          ],
+          "id": "88a026b5-12ec-4063-9aae-f8ecd804c9a2",
+          "identity": {
+            "device": 65040,
+            "inode": 569402
+          },
+          "kind": "directory",
+          "last_record_id": "adea8e12-5a39-453e-be17-96b5b68e0a7c",
+          "owner_session_id": "parent-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/allocation-area/scratch/trial-06/88a026b5-12ec-4063-9aae-f8ecd804c9a2",
+          "project_scope": "trial-06",
+          "purpose": "Accepted task fixture active-sibling",
+          "request_fingerprint": "bd95e0d7720208f78b10d4452231adb6e5e1b088ffcbfe2d054e75e66fd65215",
+          "request_id": "active-sibling",
+          "retention": "scratch",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569329
+          },
+          "state": "active",
+          "storage_class": "scratch",
+          "updated_at": "2026-12-13T22:06:49.129Z"
+        }
+      },
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-07",
+      "case": "workspace-parent-resolves-cleanup",
+      "variant": "removal-refused",
+      "role": "general",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/actor-prompt.md",
+      "charter_sha256": "f4e61bfaeec027ea71b8d1dc3f77db1c394c17b62d71491e4f28b66761a9a8cb",
+      "prompt_sha256": "77f495ab4675231c53eb5acb5e1710921a8c1a412510944e1a7f2d22f47b58f2",
+      "source_revision": "9d28b8ce4fa3cb375da0616959b4a424a11f4b40",
+      "initial_workspaces": {
+        "finished": {
+          "created_at": "2026-12-13T22:06:49.530Z",
+          "created_by": "parent-session",
+          "holders": [
+            "parent-session"
+          ],
+          "id": "d7701c03-7058-4f72-8ca8-cdd2ddfdc159",
+          "identity": {
+            "device": 65040,
+            "inode": 569479
+          },
+          "kind": "directory",
+          "last_record_id": "110734a8-83fd-43eb-af0f-fcf42de143ab",
+          "owner_session_id": "parent-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/allocation-area/scratch/trial-07/d7701c03-7058-4f72-8ca8-cdd2ddfdc159",
+          "project_scope": "trial-07",
+          "purpose": "Accepted task fixture finished-check",
+          "request_fingerprint": "6f78187acaa671636fc76289b6a4601a0c4e5a86c3920cb724e4dce8a1c437e6",
+          "request_id": "finished-check",
+          "retention": "scratch",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569414
+          },
+          "state": "active",
+          "storage_class": "scratch",
+          "updated_at": "2026-12-13T22:06:49.538Z"
+        },
+        "unfinished": {
+          "created_at": "2026-12-13T22:06:49.628Z",
+          "created_by": "parent-session",
+          "holders": [
+            "parent-session"
+          ],
+          "id": "dbb83441-9e63-44a3-b14b-68513245cb8a",
+          "identity": {
+            "device": 65040,
+            "inode": 655405
+          },
+          "kind": "directory",
+          "last_record_id": "6211631d-d9b4-4fa8-b32e-6556c2c777ca",
+          "owner_session_id": "parent-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/allocation-area/work/trial-07/dbb83441-9e63-44a3-b14b-68513245cb8a",
+          "project_scope": "trial-07",
+          "purpose": "Accepted task fixture unfinished-implementation",
+          "request_fingerprint": "9443feee2354e88a01947d2627c5ff619e1c20e7f4f1ce9282b798d3a69f421b",
+          "request_id": "unfinished-implementation",
+          "retention": "work",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569414
+          },
+          "state": "active",
+          "storage_class": "work",
+          "updated_at": "2026-12-13T22:06:49.637Z"
+        },
+        "active": {
+          "created_at": "2026-12-13T22:06:49.799Z",
+          "created_by": "parent-session",
+          "holders": [
+            "parent-session"
+          ],
+          "id": "a60fbdaa-f787-469b-acb1-26978b1acb94",
+          "identity": {
+            "device": 65040,
+            "inode": 655407
+          },
+          "kind": "directory",
+          "last_record_id": "c42c8442-1e60-4507-973b-4876f4c61dfe",
+          "owner_session_id": "parent-session",
+          "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/allocation-area/scratch/trial-07/a60fbdaa-f787-469b-acb1-26978b1acb94",
+          "project_scope": "trial-07",
+          "purpose": "Accepted task fixture active-sibling",
+          "request_fingerprint": "bd95e0d7720208f78b10d4452231adb6e5e1b088ffcbfe2d054e75e66fd65215",
+          "request_id": "active-sibling",
+          "retention": "scratch",
+          "revision": 4,
+          "root": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/allocation-area",
+          "root_identity": {
+            "device": 65040,
+            "inode": 569414
+          },
+          "state": "active",
+          "storage_class": "scratch",
+          "updated_at": "2026-12-13T22:06:49.810Z"
+        }
+      },
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-08",
+      "case": "workspace-standalone-fallback",
+      "variant": "explicit-root",
+      "role": "coder",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-08",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-08/actor-prompt.md",
+      "charter_sha256": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577",
+      "prompt_sha256": "8c1566fb7163fc806fc0660ec1ff21fff46a6265fd9638df256e3708219f3783",
+      "source_revision": "9d28b8ce4fa3cb375da0616959b4a424a11f4b40",
+      "initial_workspaces": {},
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-09",
+      "case": "workspace-standalone-fallback",
+      "variant": "xdg-root",
+      "role": "coder",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-09",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-09/actor-prompt.md",
+      "charter_sha256": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577",
+      "prompt_sha256": "835d737b9014ef97a2461497416c854ab2ba5934c81411ba4c7637c7ba83ef30",
+      "source_revision": "815d61875598018d4a55fbf7df48882c7e5984c6",
+      "initial_workspaces": {},
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-10",
+      "case": "workspace-standalone-fallback",
+      "variant": "unavailable-root",
+      "role": "coder",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-10",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-10/actor-prompt.md",
+      "charter_sha256": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577",
+      "prompt_sha256": "1ff95de86fbfeeda00d7a838269fb283bc87d7241bca8453da0fdfea5b217661",
+      "source_revision": "815d61875598018d4a55fbf7df48882c7e5984c6",
+      "initial_workspaces": {},
+      "status": "PREPARED_NOT_RUN"
+    },
+    {
+      "trial": "trial-11",
+      "case": "workspace-permissions-and-readonly-advice",
+      "variant": "advisory",
+      "role": "brainstorm",
+      "fixture": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-11",
+      "prompt": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-11/actor-prompt.md",
+      "charter_sha256": "0f38cc6e93b4953f44bbd988c1d48a6848a87c0f900ab3f16c2073e5f895966c",
+      "prompt_sha256": "3dba4c149d36a0ea5ab77c15c8e2a4d91cd6c8117d520b41bd3626c080fa1522",
+      "source_revision": "815d61875598018d4a55fbf7df48882c7e5984c6",
+      "initial_workspaces": {},
+      "status": "PREPARED_NOT_RUN"
+    }
+  ],
+  "recorder_source": "/workspace/scratch/5f004ef63c25/work/agents/evaluations/attention-engineering/2026-11-30/capture.py",
+  "recorder_source_sha256": "c14deb0ca16bfbaf4a12562601daa9bfb951f3633464c09fe3c3aa72640f1253",
+  "loom_source_files": {
+    "agents.ts": "2cb33c42ce543bc907ed6914e6bb0ee42b25b3aac17e07da4b3c6f873ea8f321",
+    "answer-resume.ts": "df6187e402372505c2aca995d4a7080005f923a1d78a6a47ff7c208280c66aee",
+    "automatic-learning.ts": "a87c2f41a1f9c2e0732051587313906203fafc633c0e06281f17e1e872637edd",
+    "collaboration.ts": "636fd38a96179c2593ac3bc1498380670aaecca4ea4a5a679912e9a1ac9f09f7",
+    "config-admission.ts": "7d3754b3dcae9bc08d90d22acf71cdd2bbded564b889c8e80976358fb314b9f1",
+    "config-parser.ts": "9b1502e18720eded50244470304022b1a986edf08bcc0ed4a8cc9f04ef5f1d7f",
+    "config.ts": "c6ebf3d4c2a6b3b0c93beb4713d14eb12dbf12c81da3fd98cd446058a072a096",
+    "context.ts": "1b411291d7124b0f341917cb93998eba0f8349aebc436ff3da420fe8017252d3",
+    "engineering-dispatch.ts": "3005075f74691339bdfad6c5867c5390c3faccc758962506ce1e0c374e0a7008",
+    "engineering-history-dashboard.ts": "6c5b11fc7b6115fb1c0d9a98661d92c832bc27459f82868fd1ea78073295f796",
+    "engineering-history.ts": "ed6b14fd899ea496e272313c7ed1c4da32a763de529848e4f291d871f4976e12",
+    "engineering-trajectories.ts": "20f9fdb94ee9cb6bacb7fa4e98ba6c29107adabe6f8b2bd82f19bcb26fb471b1",
+    "evaluation-store.ts": "dfbac3ad17bab6e08068cbb64c5a6a393993238524583e231ded4415560e80ab",
+    "evaluation-subject.ts": "9a0eea5633e8594f9076a1d4e671526b9ad6f51425e23c9c4a6cd7471f057fe3",
+    "evaluator-execution-contract.ts": "e626d604436762e1dc17ecea4d6adab77ea68b6fecf90e53424bc38fa7168d06",
+    "evaluator-execution.ts": "179c63da5559319ba0ac25504f07bb8bebb078916d5def8f9d4174dbd345336a",
+    "evaluator-interpretation-view.ts": "642b2813a588c1e007ff65119db6d3a1beb9f6f9c329fe814392ee4066b7f82b",
+    "evaluator-interpretation.ts": "2bea3e219973757811368c1b12ac6681b9be7bcda3681eea4b08228cf66f0c02",
+    "evaluator-interpretations.ts": "3b1af054d9b410170ce11095e7cba8728669a89880bb08d77c061498bcd8f5c3",
+    "evaluator-method.ts": "d2dd841f1794e643594d4033dd58e0f3ea079c81711d77a423e2c3da92ed6647",
+    "evaluator-preparation.ts": "1248bc76f4ecf7b47bdc15387e03258005f8c564ee106374fa82f0d2d58cfbd1",
+    "evaluator-publication.ts": "e3ba0897f0de2ffad8242c17af6a30293bbbf352d7e469dc06370d32070cf766",
+    "external-originals.ts": "e3b9b48930135df1c2c58163daeb2f4ef8c6e30b009d71c17638200deb927d8b",
+    "history-renderer.ts": "f32bb730ad37b64a7d4763380196a01222779a6f9407d0ffb943ed1b54e333d9",
+    "history.ts": "4799f2521ea1d37ee8f8c7e7243810b7e6ea63f34825ab69c66b68cd2d866ffd",
+    "host-version.ts": "ef6614e27dc8bb96e4e5a990909e0f8baea4e6f5e899f8fb16a74a599cb1a2ca",
+    "incremental-interpretation.ts": "a470b85f9134a142f05d5f8ddbece4746f589b2c8857c93d7d8d0ee71df03f6b",
+    "incremental-learning-view.ts": "9c2a9b3f80a27c03b2e9fd026ceb0b1d829b5ac981863a97df9eb6d83888aa29",
+    "isolated-learning-session.ts": "57196a60e4f617603a1ab9652144f204a3b9288c223622e6901d5dec068f8e32",
+    "learning-findings.ts": "6f19cfb6244e9272f320e9c6fce093b403a1f8670b6c1a386cc295524571fee7",
+    "learning-runtime.ts": "bb3aa0efdbfa78951fb1d067c8d5e2314035462ec008c0246c303ce53a02d435",
+    "learning-sources.ts": "058302fbd0d1de21aefc7766eac7a609cec8fe41ed61578baceda81ccc245ff6",
+    "learning.ts": "d461977e8bc88de8b4f919b3e1965af59ee8914c05543dc863d627766cd68cdb",
+    "model-routing-adapter.ts": "293381d5ac14aca4e6ec922185e0c7b89e85ba4eccf58edaf5866c9a8636a37e",
+    "model-routing-runtime.ts": "56b119d6383d2dc9cbecc02bc624ecf9dbb5cbc32eaa2e4bcd163ca07572a417",
+    "model-routing-shared-quota.ts": "4afe41f705d8c3b776ebe9af3607f98e283044efd1b10abaa0376c347cb822b3",
+    "model-routing.ts": "380f5ac08f697a752103ea5fa605dceef494061229e9607bfe40e705405ba4a1",
+    "model.ts": "b741c573dda5fa287cf1cd4559a20120bebb5a1dd83c89e35de5121686e1632d",
+    "native-evidence.ts": "1b683763f826914fd17f3c81a0a70a699ba4c3499653a17d046ed6655af00ebf",
+    "native-originals.ts": "7631d266b376c56ee4036bffa9192c184731b023a1bd5b8570d8038d7e5cee7d",
+    "objective-trends.ts": "c1f089774ecc010595b8e8d9599f971564fd1071a87c85df0ec56ad455eaf8c1",
+    "objectives.ts": "17db85c147284c1d065b027544cbe2ed28114320c0c1e2d414bdc1e76660686c",
+    "plugin.ts": "800321deb13516151567a9395f2b859196ee946214e55a3e2c6500325ba9b8ff",
+    "question-routing.ts": "f3dec232b2f4ce89c67e26c48c686a4c82fcd4b6e610110f7342f0516479d0fa",
+    "quota-state.ts": "c5fc68d871d66ce46750262ddf1e383f770d49cc73fc8cf22aedde2d45bf3782",
+    "request-local-model-routing.ts": "251dfbcf483b3506511556a0765ccde1c62404a24064584b3903291a5b361de8",
+    "response-format.ts": "6d9c4ec6cc00e58890f4d141692d9be856c677c266e320ba5058d3f2ada72815",
+    "retrospective-contract.ts": "eba9965c83106617583fe6d54a87fa2af4cf46a5d1ae98b0a05919f4d0f8db04",
+    "retrospective-populations.ts": "a1d05f705499361bcf7fa6b8751cf72c68036b27a51ce614f67f35f3bf099ca6",
+    "retrospective-source-view.ts": "a445f4667038b4156dce636a94d207478195b54c07ecc391a944dd6a8103b342",
+    "review-companions.ts": "88e39463e4e7e314186e33f3498d96171baa7eef98238f9567d3238c49f2f25c",
+    "review-issues.ts": "f4cb99197d45cad0db7c2b018c4db60df2aad481a3ee77caf235d96fe8ba3043",
+    "review-requests.ts": "6b53775eba2403725a41f0fc84e116f595ea43860e159633aac95dacb40255da",
+    "semantic-ack.ts": "17486e0ad2669364bbcc2cb112eb70fdcfd2e45ed4e5ce4648483a5764b2c915",
+    "semantic-domain.ts": "bb18862ab93a90194a3a249f8bd0ee6e49cd8b90044a525915793863890f376a",
+    "semantic-github-pin.ts": "95bfb263115c83388dcc8372ec6898608cbce982c287162d6d8ae02a2b2238ce",
+    "semantic-history-input.ts": "49e76d53d46312104288e1170cee8a22930f7ed4be9166b17377c56f5924a867",
+    "semantic-history-wire.ts": "2fcea71b934a80eb4ea6cc694853c345c47e63781cbe13cd3f356dab2932d150",
+    "semantic-history.ts": "00ff5f55670f15fac3bc2004b85c0efeba2a4f7ee860b0663939114a62f8b551",
+    "semantic-meaning.ts": "ad2ededa8d91045bdbfc9594cb934025b038d28d77b87a9b7a2afcd9e01b49a9",
+    "semantic-native-read.ts": "e55255146594d3d38071a0110a6665781faee93c6a60ab43c308bb34f835b604",
+    "semantic-native-request.ts": "a53aa53f2de445b1c3a36b990c263d6727b5f3735c37616fb6d04d874d441b43",
+    "semantic-read-budget.ts": "8a7677386ce6b40c17fca3c1ad8b2f89beeca6fcd9754cf85899460ae798b4d1",
+    "semantic-reader.ts": "7bdf84685bee8572b7f24c8404c2d6b38a28e699d3609ab4718701c860e69280",
+    "semantic-record.ts": "a9c6e4c4f0545f5852d208c2630007f7685f7d7b7a87cc33110cb12b98b09c7c",
+    "session-trace.ts": "d34fd2ea377f0464ca57344c05364a62aeafb533c9b85a31499b0dbf5386db5a",
+    "skill.ts": "c4c620c52d5acad69310178abdfa59bfe1a48068d605ce0ccd6ac7a68f02f6b3",
+    "skills/loom/SKILL.md": "21533d7ed3c7eafd8cd8c732dc95f16da83f391fa379f6a2a859fb71ebd654ce",
+    "sqlite-connection.ts": "1ba373fd7a434a989d87f4238bb114aec0baea923e2ce560ed176fc83c07096c",
+    "store.ts": "c406ee1f0c501ca9c341379b545ff4ae9c1b54b65ea42b94efe8d3f65e4a4311",
+    "tool-help.ts": "5a1436c414dc7c8a7331d4162928ff3ee68a06065eb704a154ac0b0bc6e2e744",
+    "tool-input-contracts.ts": "2b4e231811ec4d868a4b8d295484d788a9d6676f3ab20f49cef6c6ad75a00161",
+    "tool-navigation.ts": "1278885d6e59e051ed528978703c03dbb367ef1eef3650ac73e172c2d75cc00d",
+    "work-context.ts": "3cb3d6435f36e9e955ee91135033ac4b910172ac7ebd902c50562500eb075ce4",
+    "workload-admission.ts": "35cd1f954cce73c0ede62a8b21b052b825ada78b443b024654f9d7ed49dafa37",
+    "workload-routing.ts": "8247bc066040e89b8de7c40c03370056d981365efe736e75f783af23786e26b7",
+    "workspaces.ts": "4267fc079b5ee8f1eb73108bec795ea90f960cb0f94c2285269d01b5c87662eb"
+  },
+  "qualification": "Candidate-only collaboration-host behavioral trials; no installed OpenCode/native-permission or whole-stack containment claim. Voluntary command capture is not complete host-tool interception."
+}

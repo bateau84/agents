@@ -1,0 +1,5 @@
+{
+  "failure": "One-time cleanup utility used create:false without readwrite:true, causing SQLITE_MISUSE before any manager request.",
+  "response": "Verified the moved note hash, restored it to its original location, and removed only the exact fixture reference created by this attempt. Corrected the local utility constructor to readwrite:true/create:false. No production source or actor evidence changed.",
+  "automatic_retry": false
+}

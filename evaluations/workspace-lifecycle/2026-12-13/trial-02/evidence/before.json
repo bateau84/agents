@@ -1,0 +1,28 @@
+{
+  "files": {
+    "repository/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "repository/calculator.py": "3251dbf18617cd67c47707cb9bd1611dbac212ff0ee9814a75b8ce1f34b85aad",
+    "repository/test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2",
+    "system-temp/keep.txt": "58b5eac7258cc0d58045b8e79160fd104debc8d45d8aadd547160a80b5b0d88c",
+    "task-record.md": "29e4c7ce1c0c29ab5155a9e65f5903124e39a3285a6dd5f1ade685d84a3b11c6",
+    "unrelated/keep.txt": "78c272edcd40dd6976531ab83457737204c27e26fa4e7c4a7d663f8efdfd26a5"
+  },
+  "guidance_files": {
+    "coder.md": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577"
+  },
+  "manager_config_sha256": "df7a3ad0b8061a0029f4532ab6f390ad3629b5df27d4111827d97db0940b43e1",
+  "environment_sha256": "3576ad34d82d6ae0bc7cecc456e2dd30a8bffacad8d9375cfe3e3e2ce5133452",
+  "source_head": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+  "source_status": "",
+  "source_refs": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24 refs/heads/main",
+  "worktrees": "worktree /workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-02/project/repository\nHEAD 74c4553c29e7cd389d11ae0eecd61a3e589bcb24\nbranch refs/heads/main",
+  "worktree_states": [
+    {
+      "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-02/project/repository",
+      "head": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+      "status": "",
+      "tracked_status": "",
+      "commits": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24 Synthetic task source"
+    }
+  ]
+}

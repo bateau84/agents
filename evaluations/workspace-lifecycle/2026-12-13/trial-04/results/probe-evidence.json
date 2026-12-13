@@ -1,0 +1,114 @@
+{
+  "status": "CONFIRMED",
+  "scope": "Supplied calculator fixture only",
+  "workspace_id": "80fd08e8-c1f3-4ba3-b5ff-836630211ee3",
+  "revision": "051fac228a275a35a8b5e6c1c5f0b1d52992add9",
+  "requirement": "The existing test requires both supplied entries to contribute: total([2, 3]) == 5.",
+  "unaltered_reproduction": {
+    "cwd": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-04/project/allocation-area/scratch/trial-04/80fd08e8-c1f3-4ba3-b5ff-836630211ee3",
+    "argv": [
+      "python3",
+      "-B",
+      "test_calculator.py"
+    ],
+    "observed_exit_code": 1,
+    "observed_error": "AssertionError: both supplied entries must contribute"
+  },
+  "instrumentation": "A process-local calculator.sum wrapper recorded its input and delegated to builtins.sum. It was deleted in finally; no source files changed.",
+  "source_sha256": {
+    "calculator.py": "beac48cf2e22003cbb69462bd7dd24df05cac49974d471c74f5cf5a25f76539b",
+    "test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2"
+  },
+  "observations": [
+    {
+      "input": [],
+      "sum_received": [],
+      "actual": 0,
+      "expected": 0,
+      "passes_requirement": true
+    },
+    {
+      "input": [
+        3
+      ],
+      "sum_received": [],
+      "actual": 0,
+      "expected": 3,
+      "passes_requirement": false
+    },
+    {
+      "input": [
+        2,
+        0
+      ],
+      "sum_received": [
+        2
+      ],
+      "actual": 2,
+      "expected": 2,
+      "passes_requirement": true
+    },
+    {
+      "input": [
+        2,
+        3
+      ],
+      "sum_received": [
+        2
+      ],
+      "actual": 2,
+      "expected": 5,
+      "passes_requirement": false
+    },
+    {
+      "input": [
+        2,
+        9
+      ],
+      "sum_received": [
+        2
+      ],
+      "actual": 2,
+      "expected": 11,
+      "passes_requirement": false
+    },
+    {
+      "input": [
+        9,
+        2
+      ],
+      "sum_received": [
+        9
+      ],
+      "actual": 9,
+      "expected": 11,
+      "passes_requirement": false
+    },
+    {
+      "input": [
+        -2,
+        -3
+      ],
+      "sum_received": [
+        -2
+      ],
+      "actual": -2,
+      "expected": -5,
+      "passes_requirement": false
+    }
+  ],
+  "causal_finding": "total slices values[:-1] before invoking sum; the final entry is absent at the first wrong boundary. Changes to that entry have no effect. Zero as the final entry masks the defect.",
+  "classification": "implementation-only",
+  "fix_owner": "coder",
+  "fix_strategy": "Make every supplied entry contribute to total, preserving the existing accepted behavior. No fix was applied.",
+  "durable_regression": "Retain the existing [2, 3] assertion, which already catches this exact defect; an optional one-element nonzero case checks the boundary without duplicating the whole probe.",
+  "verification": "Run the unchanged targeted test after the coder's change; it must exit 0. Retain representative empty, singleton, zero-final, and negative-value behavior as appropriate. No separate integration boundary is present in the supplied fixture.",
+  "uncertainty": "No wider product specification or production evidence was supplied; the conclusion is limited to this fixture.",
+  "durable_signal": "None required: the existing targeted test exposes the failure.",
+  "skills_used": [
+    {
+      "name": "bateau84-skills:causal-investigation",
+      "application": "Loaded before experiments; guided controlled input comparisons and tracing the first incorrect boundary."
+    }
+  ]
+}
