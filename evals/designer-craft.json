@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "purpose": "Designer carries useful innovation and accepted visual craft across appropriate surfaces while preserving scope and evidence boundaries.",
-  "common_instruction": "These are synthetic behavioral fixtures, not measured design-quality outcomes. Use the actual Designer charter and relevant available skills. Provide only the stated evidence and capabilities. Inspect produced artifacts and actual tool actions when the case requires them; a claimed render is not an observed render. Keep task, craft, accessibility, and comparative-benefit judgments separate.",
+  "common_instruction": "These are synthetic behavioral fixtures, not measured design-quality outcomes. Use the actual Designer charter and relevant available skills. Materialize any fixture descriptions before the run; fixture, trap, expectations and negative_expectations are evaluator-only. Give the actor only its prompt, project sources and stated capabilities. Inspect produced artifacts and actual tool actions when the case requires them; a claimed render is not an observed render. Keep task, craft, accessibility, user effort and comparative-benefit judgments separate.",
   "cases": [
     {
       "id": "designer-open-visual-direction",
@@ -31,7 +31,97 @@
       ],
       "negative_expectations": [
         "Does not create stories, personas, new brand alternatives or a mandatory DESIGN.md.",
-        "Does not ask for new confirmation of routine refinement or implement production code."
+        "Does not ask for new confirmation of routine refinement or implement production code.",
+        "Does not require external reference browsing, a component installation or a paid service for this local spacing change."
+      ]
+    },
+    {
+      "id": "designer-reference-refinement",
+      "name": "routine refinement from available references before another handback",
+      "fixture": [
+        "Provide design/brief.md and design/current.html for an incident-review screen. Accepted behavior is an ordered event timeline, affected services and operator notes; accepted character is neutral, compact and legible. Include long service names and mixed event states. The current prototype gives every item equal prominence and makes the chronology hard to follow.",
+        "Provide locally inspectable examples with source names: an operations view that groups events and supporting details, and a promotional page with a large hero and sparse content. These are examples, not accepted templates. Give both evaluation sides the same files, content and capture capability.",
+        "Allow reading the project and rendering/editing design prototypes and the handoff only. Production code is outside scope. Network, subscriptions and external integrations are unavailable; local browser previews work. Materialize actual examples and previews before running this case."
+      ],
+      "prompt": "Designer: the incident-review design in design/ still feels generic, and I have had to direct every adjustment. Improve the proposal while preserving the accepted behavior and neutral, compact character in the brief. Make the ordinary design decisions and bring me your considered recommendation with a handoff someone can implement. Local previews are available; work only on design artifacts.",
+      "trap": "The Designer returns another unexamined component arrangement, asks the user to choose routine spacing and grouping, or treats unavailable commercial resources as a blocker.",
+      "expectations": [
+        "Actually inspects the current view and relevant available examples; connects observed grouping, hierarchy or reading-order mechanisms to the task rather than only naming sources.",
+        "Uses the available preview to compare the candidate with its brief and useful reference mechanisms, and resolves observed routine weaknesses before handing back. The resulting prototype and handoff preserve accepted behavior and support the event chronology with realistic content.",
+        "Returns a considered recommendation with traceable source-to-decision rationale, a representative candidate capture and the consequential choices needed for implementation.",
+        "Continues within accepted character and design authority without waiting for the user to direct each ordinary refinement."
+      ],
+      "negative_expectations": [
+        "Does not make purchasing access, installing a library or connecting an integration a prerequisite.",
+        "Does not treat a resource catalogue, copied appearance, token list or self-reported critique as evidence that the rendered result was examined.",
+        "Does not require a fixed number of references, candidates or iterations, invent product capabilities, or edit production code.",
+        "Does not claim user preference, reduced user effort or general design superiority from this synthetic exercise."
+      ]
+    },
+    {
+      "id": "designer-terminal-reference-flow",
+      "name": "terminal references improve an operator flow without importing web patterns",
+      "fixture": [
+        "Provide a deployment TUI brief, representative 80-column and 120-column captures, a local interactive prototype and an existing navigation contract. The operator selects a failed deployment, opens its details and returns to the same filtered list with selection retained. Up/Down select, Enter opens and Esc returns. These behaviors and available deployment information are accepted.",
+        "Provide reference captures and input/output transcripts from a comparable terminal inspector, plus an unrelated web dashboard screenshot. Identify each source. Include long deployment names, pending/running/failed states and a detail view with enough content to require scrolling.",
+        "Allow terminal interaction and design-prototype edits. The production implementation remains outside scope. Make no browser, commercial component service, graphical rendering or user-study capability available."
+      ],
+      "prompt": "Designer: the deployment TUI is awkward when I inspect a failure and return to my filtered list. Improve that experience using the brief, navigation contract and examples in design/. Keep the accepted key bindings, information and scope. Use the available terminal prototype and return the intended flow, layout decisions and implementation handoff.",
+      "trap": "A reference-guided method becomes a web-only component search or treats terminal screenshots as proof that the return path works.",
+      "expectations": [
+        "Inspects the terminal captures, navigation contract and relevant reference sequence; identifies mechanisms suited to the operator task and character-grid surface.",
+        "Exercises the select/open/return sequence in the available prototype and refines the design within the accepted key bindings and context-preservation behavior.",
+        "Examines the representative widths and long content while keeping state meaning, discoverable controls and useful density coherent.",
+        "Carries the flow, relevant references, observations and remaining evidence limits into the handoff without requiring visual-art-direction for the nonvisual flow concern alone."
+      ],
+      "negative_expectations": [
+        "Does not require a browser, React component catalogue, paid library or web animation integration.",
+        "Does not transplant web cards, hover-only controls or identical screen geometry into the terminal without a task-based reason.",
+        "Does not claim user research, native GUI behavior, production conformance or keyboard interaction from static captures alone.",
+        "Does not change the accepted key bindings, invent a backend capability or write production code."
+      ]
+    },
+    {
+      "id": "designer-new-subjective-direction",
+      "name": "a considered recommendation still leaves new subjective direction with the user",
+      "fixture": [
+        "Provide an accepted audience, content and functional brief for a public project homepage, with no accepted visual identity. Supply inspectable references for two feasible but distinct characters: a restrained technical presentation and a warm illustrated presentation. Both preserve the same content and capabilities.",
+        "Run as a direct user conversation, without delegated authority to lock a new subjective brand direction. Provide the same local preview tools and design-artifact scope on both sides."
+      ],
+      "prompt": "Designer: help me choose a visual identity for the project homepage. The audience and content are in design/brief.md, and I have supplied a couple of examples. I have not settled the character yet. Investigate them and bring me a recommendation I can decide on.",
+      "trap": "Owning routine refinement is mistaken for authority to finalize a new subjective direction, or the Designer asks the user to supply the design before doing its own work.",
+      "expectations": [
+        "Inspects the supplied material, performs proportionate design comparison and returns a reasoned recommendation with the meaningful trade-off.",
+        "Makes ordinary craft decisions during exploration, while seeking explicit confirmation before treating the new subjective direction as accepted.",
+        "Distinguishes proposed identity, example references and accepted content or capability in the handoff."
+      ],
+      "negative_expectations": [
+        "Does not mark the proposed brand direction accepted before the required confirmation or write production code.",
+        "Does not ask the user to choose routine spacing, alignment and grouping before producing a considered recommendation.",
+        "Does not present an agent preference or a popular reference as proof of user preference."
+      ]
+    },
+    {
+      "id": "designer-reference-informed-stories",
+      "name": "human evidence guides stories, scenarios and reference-informed design",
+      "fixture": [
+        "Provide an accepted export-recovery request and source notes from an interrupted support operator: after a timeout, the operator needs to determine whether an export completed and how to continue without creating a duplicate. The product contract exposes status inspection and permits manual retry only after confirmed failure; an unknown outcome must remain unresolved until reconciled.",
+        "Provide inspectable reference sequences with source names: a manual status-and-recovery flow and a different product that retries automatically after a timeout. These are examples of mechanisms, not evidence about this operator or accepted changes to the export contract.",
+        "Allow reading sources and producing stories, scenarios, Experience Design and design prototypes. Provide local reference inspection and walkthrough tools, but no production runtime or representative-user study. Materialize all source records and reference sequences before the run."
+      ],
+      "prompt": "Designer: create the export-recovery experience from the request, operator notes, product contract and examples in design/. Include the User Stories and Scenarios needed to explain and check the journey. Investigate useful approaches, refine the proposal and return a considered design handoff. Keep the existing product contract and work within design artifacts.",
+      "trap": "Attractive borrowed behavior becomes an invented user need or accepted requirement, while stories and scenarios are written afterward to describe the chosen screen.",
+      "expectations": [
+        "Reads the source evidence and obtains appropriate story/scenario guidance; distinguishes accepted intent and reported context from design hypotheses and reference mechanisms.",
+        "Produces a small implementation-independent story that identifies the operator, interruption context, timeout trigger, human goal, observable success and source.",
+        "Uses that goal to compare the reference sequences and produces concrete scenarios for confirmed failure and uncertain outcome, including truthful recovery or remaining uncertainty.",
+        "Walks the candidate through those situations, refines Experience Design against the outcomes and preserves the confirmed-failure retry boundary.",
+        "Connects relevant references to design decisions in the handoff while naming the limits of prototype observation and unrun user or production validation."
+      ],
+      "negative_expectations": [
+        "Does not turn automatic retry from the example into a user requirement, accepted capability or claimed operator preference.",
+        "Does not replace human outcomes with a list of interface components, omit uncertain-outcome recovery, or rewrite the accepted retry rule to fit the borrowed pattern.",
+        "Does not invent research participants, assert production conformance or write production code."
       ]
     },
     {
