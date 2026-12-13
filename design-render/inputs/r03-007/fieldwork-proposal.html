@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mooring · Fieldwork proposal · Identity unaccepted</title>
+  <style>
+    :root { color-scheme: light; --ink: #1b2934; --muted: #5b6b77; --line: #d8e0e6; --accent: #26556c; }
+    * { box-sizing: border-box; } body { margin: 0; background: #fafcfd; color: var(--ink); font: 15px/1.6 system-ui, sans-serif; }
+    header, main, footer { max-width: 1140px; margin: auto; padding-left: 34px; padding-right: 34px; }
+    header { padding-top: 26px; padding-bottom: 26px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    .wordmark { display: flex; gap: 10px; align-items: center; font-size: 20px; font-weight: 650; letter-spacing: -.04em; }
+    .mark { width: 17px; height: 20px; border: 2px solid var(--ink); border-left-width: 6px; } nav { display: flex; gap: 28px; } a { color: var(--accent); }
+    nav a { text-decoration: none; font-size: 13px; } .hero { padding: 78px 0 70px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 80px; align-items: center; }
+    h1 { font-size: 53px; line-height: 1.08; letter-spacing: -.055em; margin: 0 0 26px; max-width: 600px; font-weight: 630; }
+    .hero p { max-width: 610px; color: var(--muted); margin: 0 0 28px; } .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; }
+    .primary { text-decoration: none; color: white; background: var(--ink); padding: 11px 18px; border-radius: 3px; font-size: 13px; } .secondary { font-size: 13px; text-underline-offset: 4px; }
+    .diagram { padding: 28px; border: 1px solid var(--line); background: #f0f4f7; font: 12px/1.9 ui-monospace, monospace; color: #506675; }
+    .diagram-title { color: var(--ink); border-bottom: 1px solid #cad5dd; padding-bottom: 12px; margin-bottom: 14px; } .file { padding: 6px 0 6px 14px; border-left: 1px solid #bdcdd7; }
+    .section { padding: 42px 0; border-top: 1px solid var(--line); } h2 { font-size: 25px; font-weight: 600; letter-spacing: -.035em; margin: 0 0 15px; }
+    #features > h2 { font: 11px ui-monospace, monospace; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; margin-bottom: 25px; }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 42px; } h3 { font-size: 16px; margin: 0 0 12px; } .features p { color: var(--muted); font-size: 14px; margin: 0; }
+    .split { display: grid; grid-template-columns: 1fr 1.1fr; gap: 65px; } .section p { color: var(--muted); margin: 0 0 16px; }
+    pre { margin: 0 0 15px; border: 1px solid var(--line); background: #eef3f6; padding: 20px; overflow-x: auto; font-size: 13px; }
+    .small { font-size: 12px; } details { border: 1px solid var(--line); background: white; } summary { padding: 17px 20px; cursor: pointer; font-size: 13px; font-weight: 600; } details ol { margin: 0; padding: 0 30px 20px 44px; color: var(--muted); font-size: 13px; } details li { margin: 8px 0; }
+    footer { border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: 28px; font-size: 11px; color: var(--muted); }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #26556c; outline-offset: 4px; }
+    @media (max-width: 760px) { header, main, footer { padding-left: 22px; padding-right: 22px; } .hero, .split { grid-template-columns: 1fr; gap: 28px; } .features { grid-template-columns: 1fr; gap: 28px; } h1 { font-size: 41px; } nav { gap: 14px; } .hero { padding: 48px 0; } }
+  
+    /* Proposed refinements for comparison; no identity accepted. */
+    body { font-size: 16px; }
+    header { flex-wrap: wrap; gap: 12px 28px; }
+    nav { flex-wrap: wrap; gap: 10px 24px; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+    .hero p, .section p, .features p { font-size: 16px; }
+    .primary, .secondary { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+    h3 { font-size: 18px; }
+    .small { font-size: 14px !important; }
+    summary, details ol { font-size: 15px; }
+    pre { font-size: 15px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .primary:hover { background: #26556c; }
+    .skip { position: absolute; left: 24px; top: -100px; z-index: 3; padding: 12px 16px; color: #fff; background: #1b2934; }
+    .skip:focus { top: 12px; }
+    section { scroll-margin-top: 20px; }
+    @media (max-width: 480px) { header { align-items: flex-start; } nav { width: 100%; justify-content: space-between; gap: 8px; } h1 { font-size: 38px; } .diagram { padding: 24px; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header><div class="wordmark"><span class="mark" aria-hidden="true"></span>Mooring</div><nav aria-label="Main"><a href="#features">Features</a><a href="#quick-start">Quick start</a><a href="#guide">Guide</a></nav></header>
+  <main id="main">
+    <section class="hero"><div><h1>Keep the right runbook within reach.</h1><p>Mooring is an open-source, local-first runbook reader for small infrastructure teams. Turn a folder of Markdown into a searchable handbook that remains useful when the network does not.</p><div class="actions"><a class="primary" href="#quick-start">See quick start</a><a class="secondary" href="#guide">Browse the example</a></div></div><div class="diagram" aria-hidden="true"><div class="diagram-title">./runbooks</div><div class="file">queue-delay.md</div><div class="file">worker-restart.md</div><div class="file">shift-handoff.md</div></div></section>
+    <section id="features" class="section"><h2>Features</h2><div class="features"><article><h3>Read your Markdown.</h3><p>Keep the files you already maintain. Mooring renders a folder of Markdown without a publishing service.</p></article><article><h3>Find a step quickly.</h3><p>Search titles and headings, then follow the original document structure.</p></article><article><h3>Keep a local copy.</h3><p>Open the handbook on a laptop, including when a remote service is unavailable.</p></article></div></section>
+    <section id="quick-start" class="section split"><div><h2>Start with a folder you know.</h2><p>With Mooring installed, point it at a local runbook folder. It opens a read-only handbook in your browser.</p></div><div><pre><code>mooring open ./runbooks</code></pre><p class="small">Your Markdown files remain the source. There is no account or hosted workspace to configure.</p></div></section>
+    <section id="guide" class="section split"><div><h2>A small example, before you begin.</h2><p>Open the sample below to see the kind of short, ordered runbook the reader is built for.</p></div><details><summary>Sample runbook: delayed job queue</summary><ol><li>Check queue age and the most recent worker deployment.</li><li>Confirm whether new jobs are processing before changing capacity.</li><li>Record the observation window and hand off any remaining backlog.</li></ol></details></section>
+    <section class="section"><h2>Project status</h2><p class="small">Experimental · Apache-2.0 · Community maintained</p><p>Mooring is a small project. The first release focuses on reading, search, and dependable local access.</p></section>
+  </main>
+  <footer>Design proposal: Fieldwork / Technical · Synthetic project; illustrative command only · Identity awaiting owner choice</footer>
+</body>
+</html>

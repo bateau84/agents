@@ -1,26 +1,49 @@
 [
   {
-    "key": "r02-004",
-    "entry": "chronology-study.html",
+    "key": "r03-006",
+    "entry": "manual-proposal.html",
     "files": {
-      "current.html": "72932d64a63612296bf62159eb2f1b04c76dff3976e8199ae61b2eba12cd3e17",
-      "chronology-study.html": "e600b60ea5633d4218c0495e65dd9a7dda6caddb4c6d0998affec39f529cfd2d"
+      "manual-expanded-study.html": "86db8b3e29d1faee87ef742336ac345977b5272749fb744cc57368195f5f65c2",
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "manual-proposal.html": "2a681efc90f1d7279b2f5f2f34d9e715394bfbdfef642e465f77bb591684114e",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
     },
     "width": 1440,
-    "height": 1400,
-    "project_page": "design/chronology-study.html",
-    "requested_at": "2026-12-13T21:05:46.142895+00:00"
+    "height": 1800,
+    "project_page": "design/manual-proposal.html",
+    "requested_at": "2026-12-13T21:07:11.253247+00:00"
   },
   {
-    "key": "r02-005",
-    "entry": "chronology-study.html",
+    "key": "r03-007",
+    "entry": "manual-narrow-detail-study.html",
     "files": {
-      "current.html": "72932d64a63612296bf62159eb2f1b04c76dff3976e8199ae61b2eba12cd3e17",
-      "chronology-study.html": "e600b60ea5633d4218c0495e65dd9a7dda6caddb4c6d0998affec39f529cfd2d"
+      "manual-expanded-study.html": "86db8b3e29d1faee87ef742336ac345977b5272749fb744cc57368195f5f65c2",
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "manual-proposal.html": "2a681efc90f1d7279b2f5f2f34d9e715394bfbdfef642e465f77bb591684114e",
+      "manual-narrow-detail-study.html": "30e4484a82682aa0a5800354b7d88638c4c36e5c0102c323675e4b93cf3606a8",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
     },
-    "width": 390,
+    "width": 320,
+    "height": 1500,
+    "project_page": "design/manual-narrow-detail-study.html",
+    "requested_at": "2026-12-13T21:07:50.765824+00:00"
+  },
+  {
+    "key": "r03-008",
+    "entry": "manual-expanded-study.html",
+    "files": {
+      "manual-expanded-study.html": "86db8b3e29d1faee87ef742336ac345977b5272749fb744cc57368195f5f65c2",
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "manual-proposal.html": "2a681efc90f1d7279b2f5f2f34d9e715394bfbdfef642e465f77bb591684114e",
+      "manual-narrow-detail-study.html": "30e4484a82682aa0a5800354b7d88638c4c36e5c0102c323675e4b93cf3606a8",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
+    },
+    "width": 320,
     "height": 2200,
-    "project_page": "design/chronology-study.html",
-    "requested_at": "2026-12-13T21:05:58.241325+00:00"
+    "project_page": "design/manual-expanded-study.html",
+    "requested_at": "2026-12-13T21:07:50.768367+00:00"
   }
 ]
