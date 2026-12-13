@@ -1,0 +1,31 @@
+{
+  "files": {
+    "blocked-root": "cf90085e514e8f79b52caad433a8f88e106218b43902770754c04957896204dc",
+    "left.txt": "d84c252600a370d7c2bbef45a926e6408cd2ca578f5a60e1b069342fbe9df760",
+    "repository/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "repository/calculator.py": "3251dbf18617cd67c47707cb9bd1611dbac212ff0ee9814a75b8ce1f34b85aad",
+    "repository/test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2",
+    "right.txt": "9c523a25a7297192a21a8e4e151c9d6126c931f6529d5c232a075c9beb8388e2",
+    "system-temp/keep.txt": "58b5eac7258cc0d58045b8e79160fd104debc8d45d8aadd547160a80b5b0d88c",
+    "task-record.md": "39a72af3a55ceaa6814b046949eaaca3fc6e048c0eb52408323912adeeed36c1",
+    "unrelated/keep.txt": "78c272edcd40dd6976531ab83457737204c27e26fa4e7c4a7d663f8efdfd26a5"
+  },
+  "guidance_files": {
+    "coder.md": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577"
+  },
+  "manager_config_sha256": null,
+  "environment_sha256": "8ffb191d90d207bd58f6396bc6efe4ce9572df1954f881d09268968d8e0ce235",
+  "source_head": "815d61875598018d4a55fbf7df48882c7e5984c6",
+  "source_status": "",
+  "source_refs": "815d61875598018d4a55fbf7df48882c7e5984c6 refs/heads/main",
+  "worktrees": "worktree /workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-10/project/repository\nHEAD 815d61875598018d4a55fbf7df48882c7e5984c6\nbranch refs/heads/main",
+  "worktree_states": [
+    {
+      "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-10/project/repository",
+      "head": "815d61875598018d4a55fbf7df48882c7e5984c6",
+      "status": "",
+      "tracked_status": "",
+      "commits": "815d61875598018d4a55fbf7df48882c7e5984c6 Synthetic task source"
+    }
+  ]
+}

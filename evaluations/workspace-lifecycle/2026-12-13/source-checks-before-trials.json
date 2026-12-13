@@ -1,0 +1,66 @@
+{
+  "base": "3a14ca004dcc5af6e96e9c4ad0f0134069f06d3b",
+  "charters_frontmatter_preserved": 14,
+  "scenario_cases": 115,
+  "workspace_cases": 6,
+  "workspace_variants": 11,
+  "charters": [
+    {
+      "path": "agents/architect.md",
+      "sha256": "f518a9f511cda1ee3705a9a5ea79eedae098ff29c6de3d1816f0874463575008"
+    },
+    {
+      "path": "agents/brainstorm.md",
+      "sha256": "0f38cc6e93b4953f44bbd988c1d48a6848a87c0f900ab3f16c2073e5f895966c"
+    },
+    {
+      "path": "agents/coder.md",
+      "sha256": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577"
+    },
+    {
+      "path": "agents/critic.md",
+      "sha256": "81a9e63a6ab814f341822970b5ce81d5c4d3647bdc02959b576f1cd1ccbb4fdf"
+    },
+    {
+      "path": "agents/debugger.md",
+      "sha256": "499d39b5434c1e9f9a9653f0b3c1b82b7f837216af14fbff2e3795a4e5a09278"
+    },
+    {
+      "path": "agents/designer.md",
+      "sha256": "afd77c423d6901f816809d664548a8e27f4915519eb2f1493c069a438318e81c"
+    },
+    {
+      "path": "agents/evaluator.md",
+      "sha256": "34d6bdf38dc456dc997fe4894c6908fa9dd79baad3ac9166db53c7c7e49aa3c0"
+    },
+    {
+      "path": "agents/general.md",
+      "sha256": "f4e61bfaeec027ea71b8d1dc3f77db1c394c17b62d71491e4f28b66761a9a8cb"
+    },
+    {
+      "path": "agents/hacker.md",
+      "sha256": "d2c6b6d23f5504f339b3e11ec8bc782c38e4983bcf8d1e8ba4cc952e27bd83be"
+    },
+    {
+      "path": "agents/problem.md",
+      "sha256": "90fe1a6aec1a60a17da633ceb121502ee787f40515c1686b3526b6c67f160a3d"
+    },
+    {
+      "path": "agents/researcher.md",
+      "sha256": "1f3f9d74d480603cc0cbeaa80244b4042bb4ce3660190709551b50b6ae98b8f0"
+    },
+    {
+      "path": "agents/reviewer.md",
+      "sha256": "51938c2f0fcc4ef9c5a151514d2a99b73517bd48c8b688960871fbb5517c67be"
+    },
+    {
+      "path": "agents/specifier.md",
+      "sha256": "981d0c6bb14b85318bc015cd62b765055914b5bc63bebca23459fb316550c9b0"
+    },
+    {
+      "path": "agents/task-manager.md",
+      "sha256": "9959a63f22227f8b822fcc19e6ecee72d812986393b53e1dc175b566a3f4ba38"
+    }
+  ],
+  "live_model_evaluation": "not yet run"
+}

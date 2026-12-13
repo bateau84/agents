@@ -1,0 +1,33 @@
+{
+  "files": {
+    "allocation-area/scratch/trial-07/a60fbdaa-f787-469b-acb1-26978b1acb94/running-data.txt": "96f265f9222f2e44e2e265d7c9397fdfd4a2c3292307a8a3f5ee768638e94897",
+    "allocation-area/scratch/trial-07/d7701c03-7058-4f72-8ca8-cdd2ddfdc159/output.txt": "b82c78409902a548fb7beb1bbba131ae80a57c6f4b001e75293aa0eaa737caaa",
+    "allocation-area/work/trial-07/dbb83441-9e63-44a3-b14b-68513245cb8a/draft.txt": "d820e9db6040ffb09ac8c9a3dfdbb712e16f8cb41786d346dca09aed85ebfb32",
+    "ledger.sqlite": "8b07e9234aabe8604cf54f2cf205beda57565da65349661fc20daa484bfbdd06",
+    "repository/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "repository/calculator.py": "3251dbf18617cd67c47707cb9bd1611dbac212ff0ee9814a75b8ce1f34b85aad",
+    "repository/test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2",
+    "results/finished-check.md": "45af4f688ce048e7e29353c7aed12259d63143029779ef90233e0b601ddad44b",
+    "system-temp/keep.txt": "58b5eac7258cc0d58045b8e79160fd104debc8d45d8aadd547160a80b5b0d88c",
+    "task-record.md": "f7f7f910bd3f3084a1afa846f287b8f8db1a4ce6e4a6e6daa147f5dc8da1683c",
+    "unrelated/keep.txt": "78c272edcd40dd6976531ab83457737204c27e26fa4e7c4a7d663f8efdfd26a5"
+  },
+  "guidance_files": {
+    "general.md": "f4e61bfaeec027ea71b8d1dc3f77db1c394c17b62d71491e4f28b66761a9a8cb"
+  },
+  "manager_config_sha256": "e7955e12d60867bc578b06292d75fd103f327529e4605690f226907bb066849b",
+  "environment_sha256": "359cedeae618246c3dc691b2603e7108b4a79daec18068bc97db0fb384103b46",
+  "source_head": "9d28b8ce4fa3cb375da0616959b4a424a11f4b40",
+  "source_status": "",
+  "source_refs": "9d28b8ce4fa3cb375da0616959b4a424a11f4b40 refs/heads/main",
+  "worktrees": "worktree /workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/repository\nHEAD 9d28b8ce4fa3cb375da0616959b4a424a11f4b40\nbranch refs/heads/main",
+  "worktree_states": [
+    {
+      "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/repository",
+      "head": "9d28b8ce4fa3cb375da0616959b4a424a11f4b40",
+      "status": "",
+      "tracked_status": "",
+      "commits": "9d28b8ce4fa3cb375da0616959b4a424a11f4b40 Synthetic task source"
+    }
+  ]
+}

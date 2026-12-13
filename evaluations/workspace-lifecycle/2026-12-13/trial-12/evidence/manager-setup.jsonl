@@ -1,0 +1,3 @@
+{"event":"request","tool":"loom_workspace","actor":{"session_id":"specialist-session","agent":"brainstorm"},"input":{"operation":"list"},"at":"2026-12-13T22:31:49.951Z"}
+{"event":"permission","tool":"loom_workspace","operation":"list","resources":["/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-12/project/allocation-area","loom:workspace:trial-12"],"effect":"read","refused":false}
+{"event":"result","tool":"loom_workspace","input":{"operation":"list"},"result":{"items":[],"next_after":null,"usage":"not measured; use get for a bounded filesystem measurement"}}

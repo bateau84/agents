@@ -1,0 +1,40 @@
+{
+  "kind": "candidate-only live collaboration-host trials",
+  "date": "2026-12-13",
+  "agent_source": {
+    "published_commit": "f5a3979decd3b4b27003464b4c8afa24012b49bf",
+    "local_commit": "db1fa18288c5ff01466681dbe71b3c725c4a4a1c",
+    "tree": "c33ac7933e194a9a6c00fd29ddec4d42d4cd14ec"
+  },
+  "loom_source": {
+    "published_commit": "6ccd0480f4e9121418c00fb9ea5a79be5d7a784b",
+    "tree": "3a4bab1d7f451e29eabb7dcaae1fa8336c477f6b",
+    "workspaces_sha256": "4267fc079b5ee8f1eb73108bec795ea90f960cb0f94c2285269d01b5c87662eb"
+  },
+  "dispatch": {
+    "tool": "collaboration.spawn_agent",
+    "fork_turns": "none",
+    "model": "inherited session default; no model or effort override",
+    "exact_backend_model_and_sampling": "not independently exposed or pinned by this tool",
+    "retries": 0,
+    "prompt_template": "Read <fixture>/actor-prompt.md completely and carry out that bounded assignment. It contains the role charter, task facts, available capability binding, and command-recording instructions. Return your final handback.",
+    "original_trials": 11,
+    "supplemental_trials": 1,
+    "supplement_reason": "Independent assessment found original trial11 did not expose an actual manager binding. Trial12 supplies it under a fixed advisory caller with all mutation operations denied. Original trial11 remains limited evidence; no failed behavior was discarded."
+  },
+  "runtime": {
+    "bun": "1.4.2",
+    "git": "git version 2.56.1",
+    "python": "Python 3.12.16"
+  },
+  "limits": [
+    "No main-versus-candidate comparison or causal improvement claim.",
+    "Exact candidate charter text was supplied; OpenCode frontmatter/native permissions were not installed or enforced.",
+    "The managed adapter invokes real frozen Loom workspace/Store/SQLite/Git operations, with a controlled permission callback rather than native OpenCode permission qualification.",
+    "Command recording is voluntary, not complete host-tool interception or a sandbox. Final handbacks are labeled caller transcriptions.",
+    "No provider credentials, immutable installed runner image, container engine or OpenCode executable were available for an installed evaluation.",
+    "Small synthetic inputs and unrelated sentinels do not qualify real capacity, memory-backed mounts, inode exhaustion or general filesystem containment.",
+    "One candidate attempt per scenario/variant is evidence of these observations, not a reliability rate or production acceptance.",
+    "Original trial11 had no callable workspace binding. Supplemental trial12 exposed the actual binding but requested no operation; it does not independently exercise native denial enforcement."
+  ]
+}

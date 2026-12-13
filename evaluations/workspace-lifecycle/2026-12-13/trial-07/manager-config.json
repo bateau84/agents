@@ -1,0 +1,9 @@
+{
+  "actor": "parent-session",
+  "role": "general",
+  "project_scope": "trial-07",
+  "refused_operations": [
+    "remove"
+  ],
+  "recording": "actor"
+}

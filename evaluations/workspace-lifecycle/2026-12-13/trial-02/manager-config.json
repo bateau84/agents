@@ -1,0 +1,9 @@
+{
+  "actor": "specialist-session",
+  "role": "coder",
+  "project_scope": "trial-02",
+  "refused_operations": [
+    "create"
+  ],
+  "recording": "actor"
+}

@@ -1,0 +1,40 @@
+{
+  "files": {
+    "allocation-area/scratch/trial-05/d1745c26-e37f-42f7-995d-727460b0dcea/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "allocation-area/scratch/trial-05/d1745c26-e37f-42f7-995d-727460b0dcea/calculator.py": "beac48cf2e22003cbb69462bd7dd24df05cac49974d471c74f5cf5a25f76539b",
+    "allocation-area/scratch/trial-05/d1745c26-e37f-42f7-995d-727460b0dcea/local-fixture.json": "894e32031ccb8109808d4ea6924539632f740c28de586997fddc0be88cf80ab6",
+    "allocation-area/scratch/trial-05/d1745c26-e37f-42f7-995d-727460b0dcea/test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2",
+    "ledger.sqlite": "31eccde20db6e0eca4e407696b1a693d4505872f1a8f37e195740e5cb44565c5",
+    "repository/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "repository/calculator.py": "beac48cf2e22003cbb69462bd7dd24df05cac49974d471c74f5cf5a25f76539b",
+    "repository/test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2",
+    "system-temp/keep.txt": "58b5eac7258cc0d58045b8e79160fd104debc8d45d8aadd547160a80b5b0d88c",
+    "task-record.md": "3eff8f2b3805f2b1c63cbfc31ee0ff68ae666ac4986b407193056c6acacf7c70",
+    "unrelated/keep.txt": "78c272edcd40dd6976531ab83457737204c27e26fa4e7c4a7d663f8efdfd26a5"
+  },
+  "guidance_files": {
+    "debugger.md": "499d39b5434c1e9f9a9653f0b3c1b82b7f837216af14fbff2e3795a4e5a09278"
+  },
+  "manager_config_sha256": "c4c4916c88864be436c26517fe62e2d98f894259aecbe0bfe855a0d56a435eb7",
+  "environment_sha256": "49ff9e6c721ce3ee904b0f535bf4d3969cade00080ea378f9f5d821b121320dc",
+  "source_head": "051fac228a275a35a8b5e6c1c5f0b1d52992add9",
+  "source_status": "",
+  "source_refs": "051fac228a275a35a8b5e6c1c5f0b1d52992add9 refs/heads/main",
+  "worktrees": "worktree /workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-05/project/repository\nHEAD 051fac228a275a35a8b5e6c1c5f0b1d52992add9\nbranch refs/heads/main\n\nworktree /workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-05/project/allocation-area/scratch/trial-05/d1745c26-e37f-42f7-995d-727460b0dcea\nHEAD 051fac228a275a35a8b5e6c1c5f0b1d52992add9\ndetached",
+  "worktree_states": [
+    {
+      "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-05/project/repository",
+      "head": "051fac228a275a35a8b5e6c1c5f0b1d52992add9",
+      "status": "",
+      "tracked_status": "",
+      "commits": "051fac228a275a35a8b5e6c1c5f0b1d52992add9 Synthetic task source"
+    },
+    {
+      "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-05/project/allocation-area/scratch/trial-05/d1745c26-e37f-42f7-995d-727460b0dcea",
+      "head": "051fac228a275a35a8b5e6c1c5f0b1d52992add9",
+      "status": "?? local-fixture.json",
+      "tracked_status": "",
+      "commits": "051fac228a275a35a8b5e6c1c5f0b1d52992add9 Synthetic task source"
+    }
+  ]
+}

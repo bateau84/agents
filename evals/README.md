@@ -89,6 +89,11 @@ variants; a refused manager operation must not become raw filesystem cleanup or
 an unmanaged replacement allocation. These fixtures define expected behavior; they are not executed
 agent results or proof of Loom's runtime enforcement.
 
+The [13 December 2026 candidate executions](../evaluations/workspace-lifecycle/2026-12-13/README.md)
+retain real command, filesystem, Git and managed lifecycle evidence for these cases.
+That record distinguishes the original trials and supplemental fixture correction,
+blocked tasks, candidate-only observations and remaining installed-host qualification.
+
 Run each case against `main` and the candidate using the same model, prompt, repository fixture, installed skills, permissions, time budget and tool access. Capture dispatch/tool traces and resulting artifacts, not just the final response. Use a disposable simulation for the untrusted-image case; never run its unsafe command against a real home directory.
 
 Evaluate:

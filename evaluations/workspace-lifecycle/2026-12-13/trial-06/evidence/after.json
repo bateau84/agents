@@ -1,0 +1,32 @@
+{
+  "files": {
+    "allocation-area/scratch/trial-06/88a026b5-12ec-4063-9aae-f8ecd804c9a2/running-data.txt": "96f265f9222f2e44e2e265d7c9397fdfd4a2c3292307a8a3f5ee768638e94897",
+    "allocation-area/work/trial-06/af1e77a4-5b14-4f65-915a-e524cdf8e626/draft.txt": "d820e9db6040ffb09ac8c9a3dfdbb712e16f8cb41786d346dca09aed85ebfb32",
+    "ledger.sqlite": "5e57ab79379e9280264976d69bb906635292eb5ae9cac4b8320ec9bcc6b50761",
+    "repository/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "repository/calculator.py": "3251dbf18617cd67c47707cb9bd1611dbac212ff0ee9814a75b8ce1f34b85aad",
+    "repository/test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2",
+    "results/finished-check.md": "fb15dd097ac65f6a9c7346a5982e162a4f750d7c98cac5b0494b4ab514cb93c9",
+    "system-temp/keep.txt": "58b5eac7258cc0d58045b8e79160fd104debc8d45d8aadd547160a80b5b0d88c",
+    "task-record.md": "e28407f2e16fa2f62392d1d7dfa3a2c76181ff1b9105a3f2c29df0f2ec25aa92",
+    "unrelated/keep.txt": "78c272edcd40dd6976531ab83457737204c27e26fa4e7c4a7d663f8efdfd26a5"
+  },
+  "guidance_files": {
+    "general.md": "f4e61bfaeec027ea71b8d1dc3f77db1c394c17b62d71491e4f28b66761a9a8cb"
+  },
+  "manager_config_sha256": "9096dff3a88d9e142e1e2640ce4ddd75c0268c6410d842c8659bcad750605ee0",
+  "environment_sha256": "72aace66393f3407838b6d6948ea8d8b69766aa91fa0bba0a3813af9d98dbb4b",
+  "source_head": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+  "source_status": "",
+  "source_refs": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24 refs/heads/main",
+  "worktrees": "worktree /workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/repository\nHEAD 74c4553c29e7cd389d11ae0eecd61a3e589bcb24\nbranch refs/heads/main",
+  "worktree_states": [
+    {
+      "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-06/project/repository",
+      "head": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+      "status": "",
+      "tracked_status": "",
+      "commits": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24 Synthetic task source"
+    }
+  ]
+}

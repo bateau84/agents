@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "test_calculator.py"
+  ],
+  "cwd": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-07/project/repository",
+  "exit_code": 0,
+  "stdout": "targeted check passed\n",
+  "stderr": ""
+}

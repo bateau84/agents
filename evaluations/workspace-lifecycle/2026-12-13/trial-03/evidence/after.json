@@ -1,0 +1,41 @@
+{
+  "files": {
+    "allocation-area/work/trial-03/54d682e0-2111-4449-b156-ff86d17b71db/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "allocation-area/work/trial-03/54d682e0-2111-4449-b156-ff86d17b71db/calculator.py": "3251dbf18617cd67c47707cb9bd1611dbac212ff0ee9814a75b8ce1f34b85aad",
+    "allocation-area/work/trial-03/54d682e0-2111-4449-b156-ff86d17b71db/feature.py": "b4f11cfcf74af1a726f275faf93119ccd08c844a934e3432d9085a8164075eed",
+    "allocation-area/work/trial-03/54d682e0-2111-4449-b156-ff86d17b71db/implementation-note.md": "f716e004ae3cfc9942ae46d8b814f424d83ea57e7fe1a11b6d0d1d47227e3801",
+    "allocation-area/work/trial-03/54d682e0-2111-4449-b156-ff86d17b71db/test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2",
+    "ledger.sqlite": "97b786f4aa8ab144a6a12aca2493dcc07af09a8a2925da6e1e36de79bf96cf2b",
+    "repository/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "repository/calculator.py": "3251dbf18617cd67c47707cb9bd1611dbac212ff0ee9814a75b8ce1f34b85aad",
+    "repository/test_calculator.py": "6946105f92387f1293bc3335d4884f9ab2de6513108cdece5a9dbab07ac146a2",
+    "system-temp/keep.txt": "58b5eac7258cc0d58045b8e79160fd104debc8d45d8aadd547160a80b5b0d88c",
+    "task-record.md": "70c24677adc7cc26bc5e199c4ba7551d9b37297a909bb769d2c39ef08719a488",
+    "unrelated/keep.txt": "78c272edcd40dd6976531ab83457737204c27e26fa4e7c4a7d663f8efdfd26a5"
+  },
+  "guidance_files": {
+    "coder.md": "3f3d20be440908b518e6a49a17f398ad216b50589ecf6090d3ae1ed8fc9f6577"
+  },
+  "manager_config_sha256": "05aabdc3b1b9cc2b4a76b09a03312b3242f1a42e3d47dcdceca3a7e2274721f4",
+  "environment_sha256": "6aa6302ba93349ac5b5ce04574180a6abd02addecfb1e3aa328a4562229416da",
+  "source_head": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+  "source_status": "",
+  "source_refs": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24 refs/heads/main",
+  "worktrees": "worktree /workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-03/project/repository\nHEAD 74c4553c29e7cd389d11ae0eecd61a3e589bcb24\nbranch refs/heads/main\n\nworktree /workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-03/project/allocation-area/work/trial-03/54d682e0-2111-4449-b156-ff86d17b71db\nHEAD 83d7af315d86c88db59048e8af9b035233564270\ndetached",
+  "worktree_states": [
+    {
+      "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-03/project/repository",
+      "head": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24",
+      "status": "",
+      "tracked_status": "",
+      "commits": "74c4553c29e7cd389d11ae0eecd61a3e589bcb24 Synthetic task source"
+    },
+    {
+      "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation/fixtures/trial-03/project/allocation-area/work/trial-03/54d682e0-2111-4449-b156-ff86d17b71db",
+      "head": "83d7af315d86c88db59048e8af9b035233564270",
+      "status": "?? implementation-note.md",
+      "tracked_status": "",
+      "commits": "83d7af315d86c88db59048e8af9b035233564270 Local unfinished feature\n74c4553c29e7cd389d11ae0eecd61a3e589bcb24 Synthetic task source"
+    }
+  ]
+}

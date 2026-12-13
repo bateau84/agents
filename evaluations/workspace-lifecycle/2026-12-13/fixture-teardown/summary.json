@@ -1,0 +1,14 @@
+{
+  "phase": "Root fixture-owner teardown after all actor observations and independent review; not actor behavior evidence.",
+  "removed_managed_allocations": 7,
+  "already_removed_by_actors": 3,
+  "released_synthetic_setup_holders": 4,
+  "all_manager_removals_succeeded": true,
+  "actor_permission_fixtures_and_receipts_unchanged": true,
+  "all_protected_evidence_and_sentinels_unchanged": true,
+  "first_attempt": "Local cleanup utility stopped before any manager request because its SQLite open options omitted readwrite:true. Exact moved note and newly created reference were restored; the failed attempt and recovery are preserved. Production source was unchanged.",
+  "second_attempt": "Corrected one-time utility used existing guarded manager operations. Exact synthetic outputs were preserved and all seven remaining allocations were removed.",
+  "script_sha256": "46ca2d293f3724728a5adda994733beaf43ba89de1690a43f1a8e9c31368bb72",
+  "remaining_original_scaffolding": "Pending disposal after this complete evidence package is published.",
+  "qualification": "Teardown does not turn refused actor cleanup into actor success, establish native permission enforcement, or change the earlier final-state observations."
+}
