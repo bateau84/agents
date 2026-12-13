@@ -1,5 +1,5 @@
 {
-  "README.md": "4d879e7ef1a8a28d36cf4bd03407f76bd5670b4b12e9ee9602088790475f3f6a",
+  "README.md": "30dd83411ac72251d2996da873ba82d85677b18d43d73ae4833c73cfc93daae0",
   "fixture-teardown/first-attempt.jsonl": "b41eeecaa69aab7bf64daa135330170f4d9652332becc7f36c3e5a946155829e",
   "fixture-teardown/operations.jsonl": "4cbd59519356898c042560144a70bbb834b2b438f212a395b91e972db3c459da",
   "fixture-teardown/preserved/trial-03/54d682e0-2111-4449-b156-ff86d17b71db/implementation-note.md": "f716e004ae3cfc9942ae46d8b814f424d83ea57e7fe1a11b6d0d1d47227e3801",
@@ -10,7 +10,8 @@
   "fixture-teardown/preserved/trial-07/d7701c03-7058-4f72-8ca8-cdd2ddfdc159/output.txt": "b82c78409902a548fb7beb1bbba131ae80a57c6f4b001e75293aa0eaa737caaa",
   "fixture-teardown/preserved/trial-07/dbb83441-9e63-44a3-b14b-68513245cb8a/draft.txt": "d820e9db6040ffb09ac8c9a3dfdbb712e16f8cb41786d346dca09aed85ebfb32",
   "fixture-teardown/recovery.json": "590a7cb87b9a2a61c0c440372a1a7b517aa4bfe71715c0ef92bf4a7e57b1cb0a",
-  "fixture-teardown/summary.json": "29d94e3a15db4533ed035d65caf4a55dc2fe538e49f0995754e770550b3c8ac9",
+  "fixture-teardown/scaffolding-disposal.json": "ef1037cc50aa79cc291977aa01b41f92877dd14c5b6156ccb5cdf687b169e481",
+  "fixture-teardown/summary.json": "f139b47f0bd3cc47b14a0332da28bb067278e129549b20ba7be55779c7cac996",
   "fixture-teardown/synthetic-implementation.patch": "a984e6a0375983a8ec7ab69cae654a71e98d8ec4d7dab9441b2f5a8a837f9620",
   "independent-review.md": "63106a0520f73a5b077903d9c195a89d7dd4c3f9ebe2eed58a8408e3d59ada58",
   "loom-source-manifest.json": "cac29e7ac890d3fd103d2f993bee3ba710ce1c48518d26cf2041edd7060b92a2",

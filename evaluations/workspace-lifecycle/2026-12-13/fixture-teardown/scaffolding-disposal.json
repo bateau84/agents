@@ -1,0 +1,14 @@
+{
+  "phase": "Post-publication disposal of the one owned synthetic fixture-preparation area",
+  "at": "2026-12-13T22:41:56.093055+00:00",
+  "operator": "/root",
+  "published_evidence_head": "f7dccc6e7840fba8e1554321c1d9c3a09117bcc5",
+  "path": "/workspace/scratch/5f004ef63c25/work/agents/.git/workspace-evaluation",
+  "outcome": "removed",
+  "prerequisites": [
+    "All actor turns and independent inspection completed.",
+    "All seven remaining managed allocations removed through Loom with separately retained receipts.",
+    "Full evidence and exact synthetic outputs published and local checksums verified."
+  ],
+  "scope": "Only the exact .git/workspace-evaluation preparation directory. Git-backed evidence, source checkouts and tooling remain outside this disposal."
+}
