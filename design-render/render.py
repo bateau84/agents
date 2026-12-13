@@ -33,12 +33,21 @@ for request in requests:
     if not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,70}", key) or key in seen:
         raise SystemExit("Invalid or duplicate render key")
     seen.add(key)
-    source = inputs / (key + ".html")
-    if source.is_symlink() or not source.is_file():
-        raise SystemExit("Missing regular HTML input")
-    digest = hashlib.sha256(source.read_bytes()).hexdigest()
-    if digest != request["sha256"]:
-        raise SystemExit("Input identity mismatch")
+    entry = request["entry"]
+    files = request["files"]
+    if entry not in files or not entry.endswith(".html"):
+        raise SystemExit("Missing declared HTML entry")
+    for relative, expected in files.items():
+        part = Path(relative)
+        if part.is_absolute() or ".." in part.parts:
+            raise SystemExit("Invalid input path")
+        path = inputs / key / part
+        if path.is_symlink() or not path.is_file():
+            raise SystemExit("Missing regular input")
+        path.resolve().relative_to((inputs / key).resolve())
+        if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+            raise SystemExit("Input identity mismatch")
+    source = inputs / key / entry
     width, height = request["width"], request["height"]
     if not isinstance(width, int) or not isinstance(height, int):
         raise SystemExit("Viewport must contain integers")
@@ -56,7 +65,12 @@ for request in requests:
             "--user-data-dir=" + profile, f"--window-size={width},{height}",
             "--screenshot=" + str(screenshot), "--dump-dom", source.as_uri(),
         ]
-        result = subprocess.run(argv, capture_output=True, text=True, timeout=45)
+        try:
+            result = subprocess.run(argv, capture_output=True, text=True, timeout=45)
+        except subprocess.TimeoutExpired as error:
+            def text(value):
+                return value.decode(errors="replace") if isinstance(value, bytes) else value or ""
+            result = subprocess.CompletedProcess(argv, 124, text(error.stdout), text(error.stderr) + "\nRenderer timed out after 45 seconds\n")
     (output / (key + ".dom.html")).write_text(result.stdout)
     (output / (key + ".stderr.txt")).write_text(result.stderr)
     item = {

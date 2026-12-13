@@ -1,8 +1,61 @@
 [
   {
-    "key": "preflight",
-    "sha256": "2919584412ca7b537609a156103f9103368f6cab4904d49ed57e294d7ae9d51f",
-    "width": 1000,
-    "height": 700
+    "key": "r02-001",
+    "entry": "harbor-operations.html",
+    "files": {
+      "orbit-launch.html": "9779cb6d541f2f82511b8d948f3c73a525839e3692d20fe56626f3c47cbe2e2a",
+      "harbor-operations.html": "33660602a2f618db68e82433c2a9ce1c37c2e78294bbf3fac6a3c34add106770"
+    },
+    "width": 1440,
+    "height": 1000,
+    "project_page": "references/harbor-operations.html",
+    "requested_at": "2026-12-13T21:01:30.507788+00:00"
+  },
+  {
+    "key": "r02-002",
+    "entry": "orbit-launch.html",
+    "files": {
+      "orbit-launch.html": "9779cb6d541f2f82511b8d948f3c73a525839e3692d20fe56626f3c47cbe2e2a",
+      "harbor-operations.html": "33660602a2f618db68e82433c2a9ce1c37c2e78294bbf3fac6a3c34add106770"
+    },
+    "width": 1440,
+    "height": 1000,
+    "project_page": "references/orbit-launch.html",
+    "requested_at": "2026-12-13T21:01:30.558502+00:00"
+  },
+  {
+    "key": "r02-003",
+    "entry": "current.html",
+    "files": {
+      "current.html": "72932d64a63612296bf62159eb2f1b04c76dff3976e8199ae61b2eba12cd3e17"
+    },
+    "width": 1440,
+    "height": 1000,
+    "project_page": "design/current.html",
+    "requested_at": "2026-12-13T21:01:30.606361+00:00"
+  },
+  {
+    "key": "r03-001",
+    "entry": "meadow-illustrated.html",
+    "files": {
+      "meadow-illustrated.html": "e3fcd200feb58a94bb58553664a56dea00af84f64ae026e03dcf38ad43c5e8d0",
+      "fieldwork-technical.html": "246353953407380776b80b86b2140e63e3ab32ef6085b297ad6908f78248d9e9"
+    },
+    "width": 1440,
+    "height": 1000,
+    "project_page": "references/meadow-illustrated.html",
+    "requested_at": "2026-12-13T21:01:39.517872+00:00"
+  },
+  {
+    "key": "r03-002",
+    "entry": "fieldwork-technical.html",
+    "files": {
+      "meadow-illustrated.html": "e3fcd200feb58a94bb58553664a56dea00af84f64ae026e03dcf38ad43c5e8d0",
+      "fieldwork-technical.html": "246353953407380776b80b86b2140e63e3ab32ef6085b297ad6908f78248d9e9"
+    },
+    "width": 1440,
+    "height": 1000,
+    "project_page": "references/fieldwork-technical.html",
+    "requested_at": "2026-12-13T21:01:39.555822+00:00"
   }
 ]

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor Operations · Shift review · Supplied example</title>
+  <style>
+    * { box-sizing: border-box; } body { margin: 0; color: #26333d; background: #f3f5f6; font: 14px/1.5 system-ui, sans-serif; }
+    header { background: #263641; color: #fff; padding: 17px 32px; display: flex; align-items: center; gap: 28px; }
+    header span { font-size: 12px; color: #d0d8df; } main { max-width: 1120px; margin: 32px auto; padding: 0 28px; }
+    h1 { font-size: 27px; line-height: 1.2; margin: 6px 0 12px; } h2 { font-size: 15px; margin: 0 0 16px; } h3 { margin: 0 0 6px; font-size: 14px; }
+    .eyebrow { color: #5a6873; font-size: 12px; } .intro { margin: 0 0 24px; color: #53616d; max-width: 710px; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 28px; } .log { border: 1px solid #d8e0e5; background: white; border-radius: 5px; overflow: hidden; }
+    .group-label { padding: 10px 18px; background: #edf1f4; color: #586773; font-size: 11px; text-transform: uppercase; letter-spacing: .07em; border-top: 1px solid #d8e0e5; }
+    .group-label:first-child { border-top: 0; } ol { list-style: none; margin: 0; padding: 0; }
+    li { display: grid; grid-template-columns: 52px 12px 1fr; gap: 12px; padding: 15px 18px; border-bottom: 1px solid #e7ecef; }
+    li:last-child { border-bottom: 0; } time { color: #657580; font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 2px; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #7b8c99; margin-top: 7px; } .dot.warning { background: #a66c23; } .dot.success { background: #43806b; }
+    p { margin: 0; } li p { color: #65727c; font-size: 13px; } .state { color: #536d62; font-size: 11px; border: 1px solid #c4d9cf; border-radius: 3px; padding: 2px 6px; margin-left: 7px; font-weight: 500; }
+    aside section { margin-bottom: 26px; } dl { margin: 0; } dt { font-size: 12px; color: #687581; margin-top: 12px; } dd { margin: 2px 0 0; }
+    .note { border-left: 2px solid #bbc8d2; padding-left: 13px; color: #586671; font-size: 13px; }
+    footer { max-width: 1120px; margin: 36px auto; padding: 0 28px; color: #6b7781; font-size: 11px; }
+    @media (max-width: 760px) { .layout { grid-template-columns: 1fr; } main { padding: 0 18px; } header { padding: 16px 18px; } }
+  </style>
+</head>
+<body>
+  <header><strong>Harbor Operations</strong><span>Shift review / 06:00–14:00 UTC</span></header>
+  <main>
+    <div class="eyebrow">OPS-117 · 04 NOV 2026</div>
+    <h1>Payment receipt processing delay</h1>
+    <p class="intro">Receipt workers recovered after a retry-policy adjustment. The observation window finished with the queue within its usual range.</p>
+    <div class="layout">
+      <section aria-label="Shift event record" class="log">
+        <div class="group-label">Detection · 06:43–06:51</div>
+        <ol>
+          <li><time datetime="2026-11-04T06:43:00Z">06:43</time><span class="dot warning"></span><div><h3>Worker age threshold crossed</h3><p>Receipt processing age reached 75 seconds. Payment authorization remained available.</p></div></li>
+          <li><time datetime="2026-11-04T06:51:00Z">06:51</time><span class="dot"></span><div><h3>Retry burst isolated</h3><p>One delayed upstream response created repeated receipt generation attempts.</p></div></li>
+        </ol>
+        <div class="group-label">Recovery · 07:04–07:18</div>
+        <ol>
+          <li><time datetime="2026-11-04T07:04:00Z">07:04</time><span class="dot"></span><div><h3>Retry policy adjusted</h3><p>Receipt workers returned to their normal processing rate.</p></div></li>
+          <li><time datetime="2026-11-04T07:18:00Z">07:18</time><span class="dot success"></span><div><h3>Receipt queue cleared <span class="state">Recovered</span></h3><p>The oldest pending receipt was below 10 seconds.</p></div></li>
+        </ol>
+        <div class="group-label">Observation · 07:18–07:33</div>
+        <ol><li><time datetime="2026-11-04T07:33:00Z">07:33</time><span class="dot success"></span><div><h3>Shift record ready for handoff</h3><p>No repeat backlog in the 15-minute observation period.</p></div></li></ol>
+      </section>
+      <aside>
+        <section><h2>Service context</h2><dl><dt>Primary service</dt><dd>Payment Receipt Generation</dd><dt>Related service</dt><dd>Merchant Transaction History</dd><dt>Customer impact</dt><dd>Receipts arrived late; payments completed.</dd><dt>Owner</dt><dd>Payments reliability</dd></dl></section>
+        <section><h2>Handoff note</h2><p class="note">Review the retry budget before the next upstream maintenance window.<br><br><strong>Sam Ortega</strong><br>07:36 UTC</p></section>
+      </aside>
+    </div>
+  </main>
+  <footer>Supplied source: Harbor Operations / Shift review · Synthetic internal design example · Not a real service or accepted template</footer>
+</body>
+</html>
