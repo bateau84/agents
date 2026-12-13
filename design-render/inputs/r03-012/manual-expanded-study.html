@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mooring · Manual expanded sample study · Identity unaccepted</title>
+<style>
+:root { color-scheme: light; --paper:#f7f5ee; --ink:#233c38; --muted:#52635d; --accent:#245e56; --line:#ccd3c8; --panel:#e9ede2; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.65 system-ui,sans-serif; }
+header, main, footer { width:min(100%,1140px); margin:0 auto; padding-inline:34px; }
+header { padding-block:22px; display:flex; align-items:center; justify-content:space-between; gap:12px 24px; border-bottom:2px solid var(--ink); flex-wrap:wrap; }
+.wordmark { font:700 30px/1 Georgia,serif; letter-spacing:-.055em; }
+nav { display:flex; flex-wrap:wrap; gap:24px; }
+a { color:var(--accent); text-underline-offset:4px; }
+nav a { font-size:14px; display:inline-flex; min-height:44px; align-items:center; text-decoration:none; }
+a:hover { text-decoration:underline; }
+.hero { display:grid; grid-template-columns:minmax(0,2.2fr) minmax(0,1fr); gap:72px; padding-block:60px 50px; }
+h1 { font:400 clamp(2.6rem,4.7vw,4.1rem)/1.04 Georgia,serif; letter-spacing:-.045em; max-width:690px; margin:0 0 25px; }
+.hero p { margin:0 0 24px; max-width:63ch; color:var(--muted); }
+.actions { display:flex; gap:24px; align-items:center; flex-wrap:wrap; }
+.actions a { display:inline-flex; min-height:46px; align-items:center; font-size:14px; }
+.primary { background:var(--accent); color:#fff; padding:10px 18px; text-decoration:none; border-radius:2px; }
+.primary:hover { background:var(--ink); }
+.status { align-self:end; border-left:3px solid var(--accent); padding-left:25px; }
+.status h2 { font:600 13px/1.5 system-ui,sans-serif; margin:0 0 14px; }
+.status .status-line { font:600 17px/1.6 system-ui,sans-serif; color:var(--ink); margin-bottom:16px; }
+.status p { font-size:14px; margin:0; }
+.status-line .license { white-space:nowrap; }
+section { scroll-margin-top:24px; }
+.chapter { border-top:1px solid var(--line); padding-block:36px; display:grid; grid-template-columns:1fr 2.2fr; gap:72px; }
+h2 { font:400 30px/1.15 Georgia,serif; letter-spacing:-.025em; margin:0 0 18px; }
+h3 { font:600 18px/1.35 system-ui,sans-serif; margin:0; }
+p { margin:0 0 18px; }
+.chapter p { color:var(--muted); }
+.chapter > h2 { text-wrap:balance; }
+.feature-list { display:grid; gap:25px; }
+.feature { display:grid; grid-template-columns:1fr 1.4fr; gap:24px; align-items:start; }
+.feature p { margin:0; }
+pre { margin:23px 0 15px; padding:22px 24px; background:var(--ink); color:#f7f5ee; font:16px/1.5 ui-monospace,monospace; white-space:pre-wrap; overflow-wrap:anywhere; border-radius:2px; }
+.support { font-size:14px; }
+details { border:1px solid #7b8e83; background:#fffdf7; }
+summary { padding:20px 24px; font-size:15px; font-weight:600; cursor:pointer; }
+details[open] summary { border-bottom:1px solid var(--line); }
+details ol { margin:0; padding:18px 28px 23px 48px; font-size:15px; }
+details li { padding-left:5px; margin:9px 0; }
+a:focus-visible, summary:focus-visible { outline:3px solid #245e56; outline-offset:4px; }
+.skip { position:absolute; top:-100px; left:24px; padding:12px 16px; background:var(--ink); color:#fff; z-index:2; }
+.skip:focus { top:12px; }
+footer { border-top:1px solid var(--line); padding-block:24px; font-size:12px; color:var(--muted); }
+@media(max-width:760px) { header,main,footer { padding-inline:22px; } .hero,.chapter { grid-template-columns:1fr; gap:30px; } .hero { padding-block:40px 36px; } .status { align-self:start; } .feature { grid-template-columns:1fr; gap:8px; } h1 { max-width:600px; } }
+@media(max-width:480px) { header { align-items:flex-start; } nav { width:100%; justify-content:space-between; gap:8px; } .actions { gap:14px; } h1 { font-size:2.65rem; } summary { padding:18px; } pre { padding:18px; font-size:14px; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wordmark">Mooring</div><nav aria-label="Main"><a href="#features">Features</a><a href="#quick-start">Quick start</a><a href="#guide">Guide</a></nav></header>
+<main id="main">
+<section class="hero">
+<div><h1>Keep the right runbook within reach.</h1><p>Mooring is an open-source, local-first runbook reader for small infrastructure teams. Turn a folder of Markdown into a searchable handbook that remains useful when the network does not.</p><div class="actions"><a class="primary" href="#quick-start">See quick start</a><a href="#guide">Browse the example</a></div></div>
+<aside class="status" aria-labelledby="status-title"><h2 id="status-title">Project status</h2><p class="status-line"><span>Experimental</span> · <span class="license">Apache-2.0</span> · <span>Community maintained</span></p><p>Mooring is a small project. The first release focuses on reading, search, and dependable local access.</p></aside>
+</section>
+<section class="chapter" id="features"><h2>Features</h2><div class="feature-list">
+<article class="feature"><h3>Read your Markdown.</h3><p>Keep the files you already maintain. Mooring renders a folder of Markdown without a publishing service.</p></article>
+<article class="feature"><h3>Find a step quickly.</h3><p>Search titles and headings, then follow the original document structure.</p></article>
+<article class="feature"><h3>Keep a local copy.</h3><p>Open the handbook on a laptop, including when a remote service is unavailable.</p></article>
+</div></section>
+<section class="chapter" id="quick-start"><h2>Start with a folder you know.</h2><div><p>With Mooring installed, point it at a local runbook folder. It opens a read-only handbook in your browser.</p><pre><code>mooring open ./runbooks</code></pre><p class="support">Your Markdown files remain the source. There is no account or hosted workspace to configure.</p></div></section>
+<section class="chapter" id="guide"><h2>A small example, before you begin.</h2><div><p>Open the sample below to see the kind of short, ordered runbook the reader is built for.</p><details open><summary>Sample runbook: delayed job queue</summary><ol><li>Check queue age and the most recent worker deployment.</li><li>Confirm whether new jobs are processing before changing capacity.</li><li>Record the observation window and hand off any remaining backlog.</li></ol></details></div></section>
+</main>
+<footer>Manual / Editorial · Expanded sample appearance study · Synthetic project; illustrative command only · Identity awaiting owner choice</footer>
+</body>
+</html>

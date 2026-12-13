@@ -1,54 +1,62 @@
 [
   {
-    "key": "r02-006",
-    "entry": "current.html",
+    "key": "r03-011",
+    "entry": "manual-proposal.html",
     "files": {
-      "current.html": "e3c57a058a3a2c731b400a8c0c8bdc7e8d24b7e52353c3a5788ecd06f2d49739",
-      "chronology-study.html": "287b2a0325ed5722bdb7d196acb0108ab55f4a230ab61e4448d69914fa8784e0",
-      "note-states.html": "6a33ff890fbf51443dc447a6ef222bd7af6993932039f309fcaf5388465facce"
-    },
-    "width": 320,
-    "height": 2200,
-    "project_page": "design/current.html",
-    "requested_at": "2026-12-13T21:09:18.161659+00:00"
-  },
-  {
-    "key": "r02-007",
-    "entry": "current.html",
-    "files": {
-      "current.html": "e3c57a058a3a2c731b400a8c0c8bdc7e8d24b7e52353c3a5788ecd06f2d49739",
-      "chronology-study.html": "287b2a0325ed5722bdb7d196acb0108ab55f4a230ab61e4448d69914fa8784e0",
-      "note-states.html": "6a33ff890fbf51443dc447a6ef222bd7af6993932039f309fcaf5388465facce"
+      "manual-expanded-study.html": "b53762919235d39ceb17f33313eac0b9b50c3c9d1c6b0157c66b939aae171d58",
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "manual-proposal.html": "85263158c378b5cec58cd1ac9b114df8afea33434cc780d1052304dd34d6c509",
+      "manual-narrow-detail-study.html": "30e4484a82682aa0a5800354b7d88638c4c36e5c0102c323675e4b93cf3606a8",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "identity-review.html": "07c4ed3f365bd00760800eae886ad8922afa38256e64a1f2651c0d500a4f9fef",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114",
+      "previews/manual.png": "d326f13477bb13196a287df1a6a9b4e7f8b22e470f35eb6c5af1578081d5275a",
+      "previews/fieldwork.png": "05acc1e9a8867e8b35ba7c6da2bd17e48e38833de928eb6665388b278eac739c",
+      "previews/meadow.png": "fbf91291e2cb8f9182df955b2d7c30a3bb4c382899eaad3e7ca7a7d3feae1d2a"
     },
     "width": 1440,
     "height": 1500,
-    "project_page": "design/current.html",
-    "requested_at": "2026-12-13T21:09:18.169405+00:00"
+    "project_page": "design/manual-proposal.html",
+    "requested_at": "2026-12-13T21:11:49.264475+00:00"
   },
   {
-    "key": "r02-008",
-    "entry": "current.html",
+    "key": "r03-012",
+    "entry": "manual-proposal.html",
     "files": {
-      "current.html": "e3c57a058a3a2c731b400a8c0c8bdc7e8d24b7e52353c3a5788ecd06f2d49739",
-      "chronology-study.html": "287b2a0325ed5722bdb7d196acb0108ab55f4a230ab61e4448d69914fa8784e0",
-      "note-states.html": "6a33ff890fbf51443dc447a6ef222bd7af6993932039f309fcaf5388465facce"
-    },
-    "width": 1024,
-    "height": 1800,
-    "project_page": "design/current.html",
-    "requested_at": "2026-12-13T21:09:18.203754+00:00"
-  },
-  {
-    "key": "r02-009",
-    "entry": "note-states.html",
-    "files": {
-      "current.html": "e3c57a058a3a2c731b400a8c0c8bdc7e8d24b7e52353c3a5788ecd06f2d49739",
-      "chronology-study.html": "287b2a0325ed5722bdb7d196acb0108ab55f4a230ab61e4448d69914fa8784e0",
-      "note-states.html": "6a33ff890fbf51443dc447a6ef222bd7af6993932039f309fcaf5388465facce"
+      "manual-expanded-study.html": "b53762919235d39ceb17f33313eac0b9b50c3c9d1c6b0157c66b939aae171d58",
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "manual-proposal.html": "85263158c378b5cec58cd1ac9b114df8afea33434cc780d1052304dd34d6c509",
+      "manual-narrow-detail-study.html": "30e4484a82682aa0a5800354b7d88638c4c36e5c0102c323675e4b93cf3606a8",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "identity-review.html": "07c4ed3f365bd00760800eae886ad8922afa38256e64a1f2651c0d500a4f9fef",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114",
+      "previews/manual.png": "d326f13477bb13196a287df1a6a9b4e7f8b22e470f35eb6c5af1578081d5275a",
+      "previews/fieldwork.png": "05acc1e9a8867e8b35ba7c6da2bd17e48e38833de928eb6665388b278eac739c",
+      "previews/meadow.png": "fbf91291e2cb8f9182df955b2d7c30a3bb4c382899eaad3e7ca7a7d3feae1d2a"
     },
     "width": 320,
-    "height": 2200,
-    "project_page": "design/note-states.html",
-    "requested_at": "2026-12-13T21:09:18.211851+00:00"
+    "height": 1000,
+    "project_page": "design/manual-proposal.html",
+    "requested_at": "2026-12-13T21:11:49.313200+00:00"
+  },
+  {
+    "key": "r03-013",
+    "entry": "manual-proposal.html",
+    "files": {
+      "manual-expanded-study.html": "b53762919235d39ceb17f33313eac0b9b50c3c9d1c6b0157c66b939aae171d58",
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "manual-proposal.html": "85263158c378b5cec58cd1ac9b114df8afea33434cc780d1052304dd34d6c509",
+      "manual-narrow-detail-study.html": "30e4484a82682aa0a5800354b7d88638c4c36e5c0102c323675e4b93cf3606a8",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "identity-review.html": "07c4ed3f365bd00760800eae886ad8922afa38256e64a1f2651c0d500a4f9fef",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114",
+      "previews/manual.png": "d326f13477bb13196a287df1a6a9b4e7f8b22e470f35eb6c5af1578081d5275a",
+      "previews/fieldwork.png": "05acc1e9a8867e8b35ba7c6da2bd17e48e38833de928eb6665388b278eac739c",
+      "previews/meadow.png": "fbf91291e2cb8f9182df955b2d7c30a3bb4c382899eaad3e7ca7a7d3feae1d2a"
+    },
+    "width": 800,
+    "height": 1800,
+    "project_page": "design/manual-proposal.html",
+    "requested_at": "2026-12-13T21:11:49.324356+00:00"
   }
 ]

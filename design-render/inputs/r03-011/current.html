@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mooring · Homepage content scaffold</title>
+  <style>
+    body { max-width: 880px; padding: 24px; margin: auto; font: 16px/1.6 system-ui, sans-serif; color: #242424; background: white; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; border-bottom: 1px solid #ddd; padding-bottom: 20px; }
+    nav { display: flex; gap: 20px; } a { color: #3d536a; } h1 { font-size: 36px; line-height: 1.2; } h2 { font-size: 24px; } h3 { font-size: 18px; }
+    section { margin: 48px 0; } .actions { display: flex; gap: 24px; } pre { border: 1px solid #ccc; padding: 20px; overflow: auto; }
+    details { border: 1px solid #ccc; padding: 16px; } summary { cursor: pointer; } footer { border-top: 1px solid #ddd; margin-top: 48px; padding: 20px 0; font-size: 12px; color: #666; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid #3d536a; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <header><strong>Mooring</strong><nav aria-label="Main"><a href="#features">Features</a><a href="#quick-start">Quick start</a><a href="#guide">Guide</a></nav></header>
+  <main>
+    <section><h1>Keep the right runbook within reach.</h1><p>Mooring is an open-source, local-first runbook reader for small infrastructure teams. Turn a folder of Markdown into a searchable handbook that remains useful when the network does not.</p><div class="actions"><a href="#quick-start">See quick start</a><a href="#guide">Browse the example</a></div></section>
+    <section id="features"><h2>Features</h2><article><h3>Read your Markdown.</h3><p>Keep the files you already maintain. Mooring renders a folder of Markdown without a publishing service.</p></article><article><h3>Find a step quickly.</h3><p>Search titles and headings, then follow the original document structure.</p></article><article><h3>Keep a local copy.</h3><p>Open the handbook on a laptop, including when a remote service is unavailable.</p></article></section>
+    <section id="quick-start"><h2>Start with a folder you know.</h2><p>With Mooring installed, point it at a local runbook folder. It opens a read-only handbook in your browser.</p><pre><code>mooring open ./runbooks</code></pre><p>Your Markdown files remain the source. There is no account or hosted workspace to configure.</p></section>
+    <section id="guide"><h2>A small example, before you begin.</h2><p>Open the sample below to see the kind of short, ordered runbook the reader is built for.</p><details><summary>Sample runbook: delayed job queue</summary><ol><li>Check queue age and the most recent worker deployment.</li><li>Confirm whether new jobs are processing before changing capacity.</li><li>Record the observation window and hand off any remaining backlog.</li></ol></details></section>
+    <section><h2>Project status</h2><p>Experimental · Apache-2.0 · Community maintained</p><p>Mooring is a small project. The first release focuses on reading, search, and dependable local access.</p></section>
+  </main>
+  <footer>Synthetic internal project · Content scaffold; visual identity is open · Illustrative command only</footer>
+</body>
+</html>
