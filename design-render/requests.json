@@ -1,61 +1,42 @@
 [
   {
-    "key": "r02-001",
-    "entry": "harbor-operations.html",
+    "key": "r03-003",
+    "entry": "meadow-proposal.html",
     "files": {
-      "orbit-launch.html": "9779cb6d541f2f82511b8d948f3c73a525839e3692d20fe56626f3c47cbe2e2a",
-      "harbor-operations.html": "33660602a2f618db68e82433c2a9ce1c37c2e78294bbf3fac6a3c34add106770"
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
     },
     "width": 1440,
     "height": 1000,
-    "project_page": "references/harbor-operations.html",
-    "requested_at": "2026-12-13T21:01:30.507788+00:00"
+    "project_page": "design/meadow-proposal.html",
+    "requested_at": "2026-12-13T21:03:23.080047+00:00"
   },
   {
-    "key": "r02-002",
-    "entry": "orbit-launch.html",
+    "key": "r03-004",
+    "entry": "fieldwork-proposal.html",
     "files": {
-      "orbit-launch.html": "9779cb6d541f2f82511b8d948f3c73a525839e3692d20fe56626f3c47cbe2e2a",
-      "harbor-operations.html": "33660602a2f618db68e82433c2a9ce1c37c2e78294bbf3fac6a3c34add106770"
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
     },
     "width": 1440,
     "height": 1000,
-    "project_page": "references/orbit-launch.html",
-    "requested_at": "2026-12-13T21:01:30.558502+00:00"
+    "project_page": "design/fieldwork-proposal.html",
+    "requested_at": "2026-12-13T21:03:23.114919+00:00"
   },
   {
-    "key": "r02-003",
-    "entry": "current.html",
+    "key": "r03-005",
+    "entry": "manual-proposal.html",
     "files": {
-      "current.html": "72932d64a63612296bf62159eb2f1b04c76dff3976e8199ae61b2eba12cd3e17"
+      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
+      "manual-proposal.html": "f14df1c8bb0f2a81c882955c44e3ff3713e7fc2b5271d4e0944f9dba464bb862",
+      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
+      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
     },
     "width": 1440,
     "height": 1000,
-    "project_page": "design/current.html",
-    "requested_at": "2026-12-13T21:01:30.606361+00:00"
-  },
-  {
-    "key": "r03-001",
-    "entry": "meadow-illustrated.html",
-    "files": {
-      "meadow-illustrated.html": "e3fcd200feb58a94bb58553664a56dea00af84f64ae026e03dcf38ad43c5e8d0",
-      "fieldwork-technical.html": "246353953407380776b80b86b2140e63e3ab32ef6085b297ad6908f78248d9e9"
-    },
-    "width": 1440,
-    "height": 1000,
-    "project_page": "references/meadow-illustrated.html",
-    "requested_at": "2026-12-13T21:01:39.517872+00:00"
-  },
-  {
-    "key": "r03-002",
-    "entry": "fieldwork-technical.html",
-    "files": {
-      "meadow-illustrated.html": "e3fcd200feb58a94bb58553664a56dea00af84f64ae026e03dcf38ad43c5e8d0",
-      "fieldwork-technical.html": "246353953407380776b80b86b2140e63e3ab32ef6085b297ad6908f78248d9e9"
-    },
-    "width": 1440,
-    "height": 1000,
-    "project_page": "references/fieldwork-technical.html",
-    "requested_at": "2026-12-13T21:01:39.555822+00:00"
+    "project_page": "design/manual-proposal.html",
+    "requested_at": "2026-12-13T21:04:08.157408+00:00"
   }
 ]
