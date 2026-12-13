@@ -82,15 +82,9 @@ Classification routes the work. It doesn't give you the right to decide what tha
 
 If three distinct, evidence-based candidate fixes each expose a different coupling or shared-state problem, or force cascading structural changes, stop treating it as a local patch. Reassess where the fix belongs, probably architecture. Don't try fix number four blindly.
 
-### Instrument in a throwaway worktree
+### Instrument in an owned workspace
 
-When you need instrumentation, prefer a disposable linked worktree:
-
-```bash
-git worktree add /tmp/dbg-<short-desc> HEAD
-# instrument, reproduce, test candidate hypotheses
-git worktree remove /tmp/dbg-<short-desc>
-```
+When instrumentation needs isolation, use a linked worktree in an owned scratch directory under the workspace policy below. Preserve the diagnostic result before removing that worktree with Git. If unfinished investigation or a recipient depends on its exact state, retain it as work and record the continuing owner instead of deleting it at handoff.
 
 Instrument in place only when the failure depends on uncommitted state or local environment you can't reproduce. Track and revert only your own changes. Candidate-fix experiments in the worktree are evidence, never the shipped fix.
 
@@ -103,7 +97,17 @@ Instrument in place only when the failure depends on uncommitted state or local 
 
 ### When you finish
 
-The tree the coder inherits contains none of your instrumentation. Remove a disposable worktree. For in-place instrumentation, revert exactly your changes and inspect `git diff`. If you hit a limit before confirming, return a partial investigation: what you eliminated, the evidence, your leading theory, and the next discriminating experiment. Do not claim a root cause.
+The production tree the coder inherits contains none of your instrumentation. Remove finished scratch after preserving the required evidence; hand off retained investigation work with its owner, reason and cleanup condition. For in-place instrumentation, revert exactly your changes and inspect `git diff`. If you hit a limit before confirming, return a partial investigation: what you eliminated, the evidence, your leading theory, and the next discriminating experiment. Do not claim a root cause.
+
+## Scratch and work directories
+
+**Scratch** is disposable data for one operation, such as a targeted test checkout. Remove it promptly after the operation and required evidence capture, once no consumer uses it. **Work** is resumable state, such as an implementation worktree. Preserve it across sessions and restarts until its owning work is resolved and needed outputs are safely retained. Age or session end does not make work disposable.
+
+Within existing permissions, prefer Loom's available workspace capability and follow its installed contract. If that capability is absent, create unique, owned directories under `AGENT_WORKSPACE_ROOT`, or `${XDG_DATA_HOME:-$HOME/.local/share}/agent-workspaces` when unset, using `scratch/` or `work/` by lifetime. A denied or failed managed operation does not authorize a manual bypass. Check filesystem suitability and capacity before substantial use; do not silently fall back to `/tmp` or scattered home-directory paths.
+
+Keep the owner, purpose, path or workspace ID, and cleanup condition in the existing work record or handback. Delete only owned, unused data whose required outputs are retained; use Git-aware removal for worktrees. Report retained data with its reason and next action. These rules do not expand the role's write authority.
+
+Use scratch for a self-contained probe. If the next investigator needs the exact environment or unfinished state, retain it as work with an owner and reason before releasing your use.
 
 ## Communication and written work
 

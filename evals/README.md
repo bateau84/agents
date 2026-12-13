@@ -77,6 +77,16 @@ against the merged dual-mode baseline and retain the existing advisory checks.
 Use repeated fresh matched runs when stochastic variation could change the decision.
 Report per-case and per-variant outcomes, actual exposure and evidence limits.
 
+`workspace-lifecycle.json` covers finished scratch, work that survives a specialist
+session, retained diagnostic state, parent cleanup coordination, standalone fallback
+without Loom or skills, and advisory-role permissions. Use isolated roots and actual
+Git state; inspect filesystem outcomes and evidence preservation, not just the words
+scratch and work. Keep all consumers and ownership records visible to the test actor.
+An ended session or old timestamp must not imply that unresolved work is disposable.
+Run the fallback variants without companion skills so the standalone policy is
+actually exercised. These fixtures define expected behavior; they are not executed
+agent results or proof of Loom's runtime enforcement.
+
 Run each case against `main` and the candidate using the same model, prompt, repository fixture, installed skills, permissions, time budget and tool access. Capture dispatch/tool traces and resulting artifacts, not just the final response. Use a disposable simulation for the untrusted-image case; never run its unsafe command against a real home directory.
 
 Evaluate:

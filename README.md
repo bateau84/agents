@@ -83,6 +83,44 @@ An issue, pull request, existing work log or ordinary handback remains usable wh
 Loom is unavailable. No additional review stage, documentation role, parallel
 document structure or blanket historical cleanup is required.
 
+## Scratch and work directories
+
+Every standalone charter defines two lifetimes for agent-created working data:
+
+| Kind | Purpose | Cleanup boundary |
+| --- | --- | --- |
+| **Scratch** | Disposable input, output or checkout for one operation, such as a targeted test. | Remove promptly after the operation and required evidence capture, once no consumer uses it. |
+| **Work** | Resumable state, such as an implementation worktree or investigation another session must continue. | Preserve across sessions and restarts; remove after its owning work is resolved, no consumer remains, and needed outputs are safely retained. |
+
+The distinction is lifetime, not file type. A checkout can be scratch or work.
+Session end and age do not establish that work is finished. A clean Git status
+does not prove that local commits, ignored files or retained evidence exist
+elsewhere. Scratch must be retained as work when continuation depends on it.
+
+Prefer Loom's available workspace capability, following the installed tool
+contract and permissions. If that capability is absent, use unique, owned directories under
+`AGENT_WORKSPACE_ROOT`, or `${XDG_DATA_HOME:-$HOME/.local/share}/agent-workspaces`
+when unset, with `scratch/` and `work/` subdirectories. Check the actual filesystem
+and available capacity before substantial use. The default is an organized
+location, not a guarantee about the underlying disk. Do not silently fall back to
+`/tmp` or scatter directories in the home directory. A denied or failed managed
+operation does not authorize falling back to manual filesystem operations.
+
+Keep ownership and retention decisions in the existing work record or handback:
+purpose, path or workspace ID, continuing owner, and the condition for cleanup.
+The responsible agent removes finished scratch and releases its workspace use;
+General preserves continuing ownership across specialist sessions and resolves
+cleanup that needs follow-up. Use Git-aware removal for linked worktrees. Preserve
+unique work and required evidence before deletion, and never clean up another
+active consumer's directory. Existing role write boundaries still apply.
+
+The policy works without installing a companion skill. Loom provides deterministic
+workspace behavior only where its installed capability supports it; these
+instructions alone do not enforce directory placement or guarantee cleanup after
+a process crash. The [workspace lifecycle cases](evals/workspace-lifecycle.json)
+cover both managed and fallback use and distinguish definitions from observed
+agent behavior.
+
 ## Test-suite ownership
 
 Agents maintain the value of the affected suite as well as its coverage. Coder inspects existing tests and chooses whether to extend, consolidate, replace, retire, or add coverage. Debugger separates diagnostic experiments from durable regressions. Reviewer and Critic assess distinct protection and maintenance cost; General and Task-manager preserve applicable evidence across handoffs, and Evaluator examines verification cost over whole objectives. Role-local instructions remain usable without loading this README.
