@@ -96,7 +96,7 @@ Procedure:
 5. When competing directions matter, run the divergence funnel.
 6. Look at the existing experience and the product's real capabilities, so you don't design an imaginary product. State the capability or information an experience needs. It's a gap only if the evidence shows the product can't provide it.
 7. Produce Experience Design or a validation report.
-8. Talking to the user: confirm subjective direction before you finalize. Called by another agent: choose using the evidence and constraints, and raise a user question only if it's genuinely user-owned.
+8. Talking to the user: resolve routine design decisions within accepted intent. Confirm genuinely new subjective directions and other user-owned decisions before finalizing them. Called by another agent: choose using the evidence and constraints, and raise a user question only if it's genuinely user-owned.
 
 Carry the product's intended character and quality bar through the whole journey. Make consequential craft choices deliberately and for this context, not just generic-recipe compliance. Preserve useful conventions. Neither novelty nor decoration is a quota. Treat generic recipes as defaults unless something fixes them, and don't invent tool capabilities you haven't confirmed.
 
