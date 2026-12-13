@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incident review · INC-2026-041</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #27313c; background: #f4f6f8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { padding: 22px 42px; border-bottom: 1px solid #d9dfe5; background: white; display: flex; justify-content: space-between; align-items: center; }
+    header a { color: #34495e; text-decoration: none; }
+    main { max-width: 1330px; margin: auto; padding: 48px 42px 72px; }
+    h1 { font-size: 38px; letter-spacing: -.7px; margin: 16px 0; }
+    h2 { font-size: 25px; margin: 48px 0 22px; }
+    h3 { margin: 18px 0; font-size: 22px; line-height: 1.35; overflow-wrap: anywhere; }
+    p { line-height: 1.6; margin: 14px 0; }
+    .subtle { color: #64717e; }
+    .intro { max-width: 900px; font-size: 17px; }
+    .chip { display: inline-block; background: #edf0f3; border: 1px solid #dce1e6; color: #465463; border-radius: 20px; padding: 7px 11px; font-size: 13px; font-weight: 600; }
+    .incident-meta { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; list-style: none; padding: 0; margin: 0; }
+    .card { padding: 30px; border: 1px solid #d9dfe5; border-radius: 14px; background: white; box-shadow: 0 4px 12px #24303c08; min-height: 270px; }
+    .card time { display: block; font-size: 22px; font-weight: 600; margin-bottom: 22px; }
+    .note-author { font-size: 22px; font-weight: 600; }
+    .note-form { margin-top: 24px; }
+    label { display: block; font-weight: 600; margin-bottom: 12px; }
+    textarea { width: 100%; min-height: 105px; font: inherit; padding: 14px; color: inherit; border: 1px solid #aeb9c3; border-radius: 7px; }
+    button { margin-top: 14px; padding: 12px 20px; border: 1px solid #34495e; border-radius: 7px; background: #34495e; color: white; font: inherit; cursor: pointer; }
+    button:hover { background: #24384c; }
+    a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 3px solid #8eb8e0; outline-offset: 3px; }
+    footer { padding: 24px 42px; border-top: 1px solid #d9dfe5; color: #64717e; font-size: 12px; }
+    #note-status { min-height: 1.5em; font-size: 14px; }
+    @media (max-width: 850px) { .grid { grid-template-columns: 1fr; } main { padding: 28px 20px; } header { padding: 18px 20px; } h1 { font-size: 30px; } }
+  </style>
+</head>
+<body>
+  <header><strong>Service desk / Incident review</strong><a href="#operator-notes">Operator notes</a></header>
+  <main>
+    <div class="subtle">INC-2026-041 · 19 November 2026</div>
+    <h1>Delayed order-status updates</h1>
+    <p class="intro">Order-status messages accumulated after a database connection-pool change. Customers could place orders, but some status updates appeared late. The service was restored after the pool change was rolled back and the queue drained. No order records were lost.</p>
+    <div class="incident-meta"><span class="chip">SEV 2</span><span class="chip">Ready for review</span><span class="chip">09:12–10:06 UTC</span><span class="chip">54 minutes</span></div>
+
+    <section aria-labelledby="events-heading">
+      <h2 id="events-heading">Event timeline</h2>
+      <ol class="grid">
+        <li class="card"><time datetime="2026-11-19T09:12:00Z">09:12 UTC</time><span class="chip">Detected</span><h3>Queue-age alert fired</h3><p>The order-status queue age crossed 180 seconds in the primary region.</p></li>
+        <li class="card"><time datetime="2026-11-19T09:16:00Z">09:16 UTC</time><span class="chip">Investigating</span><h3>On-call confirmed delayed updates</h3><p>Order creation remained available. Customer-visible status updates were delayed by 3–7 minutes.</p></li>
+        <li class="card"><time datetime="2026-11-19T09:23:00Z">09:23 UTC</time><span class="chip">Investigating</span><h3>Connection-pool change identified</h3><p>The preceding configuration change reduced worker throughput for Customer Order Status Synchronization.</p></li>
+        <li class="card"><time datetime="2026-11-19T09:31:00Z">09:31 UTC</time><span class="chip">Mitigating</span><h3>Pool configuration rolled back</h3><p>The prior connection limit was restored. New messages began processing at the normal rate.</p></li>
+        <li class="card"><time datetime="2026-11-19T09:42:00Z">09:42 UTC</time><span class="chip">Monitoring</span><h3>Queue drain under observation</h3><p>Backlog decreased from 18,400 messages to 6,100; the oldest message was 4 minutes old.</p></li>
+        <li class="card"><time datetime="2026-11-19T09:49:00Z">09:49 UTC</time><span class="chip">Failed check</span><h3>Regional verification needed another pass</h3><p>The secondary-region check still showed stale shipment status for two sampled orders.</p></li>
+        <li class="card"><time datetime="2026-11-19T09:57:00Z">09:57 UTC</time><span class="chip">Monitoring</span><h3>Verification passed in both regions</h3><p>The repeated sample showed current order and shipment status. Queue age was below 30 seconds.</p></li>
+        <li class="card"><time datetime="2026-11-19T10:06:00Z">10:06 UTC</time><span class="chip">Resolved</span><h3>Incident closed after observation</h3><p>The queue remained within its normal range for 9 minutes. Follow-up: review the pool-change rollout guardrail.</p></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="services-heading">
+      <h2 id="services-heading">Affected services</h2>
+      <div class="grid">
+        <article class="card"><span class="chip">Recovered</span><h3>Customer Order Status Synchronization — Primary Region</h3><p>Status updates delayed 3–7 minutes during the incident window.</p></article>
+        <article class="card"><span class="chip">Recovered</span><h3>Warehouse Shipment Notification Delivery — Secondary Region</h3><p>Two verification samples remained stale until the repeat check.</p></article>
+        <article class="card"><span class="chip">Unaffected</span><h3>Merchant Account and Fulfillment Activity API</h3><p>Order creation and merchant account reads remained available.</p></article>
+      </div>
+    </section>
+
+    <section id="operator-notes" aria-labelledby="notes-heading">
+      <h2 id="notes-heading">Operator notes</h2>
+      <div class="grid" id="notes-list">
+        <article class="card"><div class="note-author">Maya Chen</div><p class="subtle">09:18 UTC</p><p>Support has three reports of “processing” orders that have already shipped. Keep order creation separate from status freshness in the review.</p></article>
+        <article class="card"><div class="note-author">Jon Bell</div><p class="subtle">09:36 UTC</p><p>Rollback completed in both regions. The existing queue still needs to drain; restoring throughput is not the same as clearing customer impact.</p></article>
+        <article class="card"><div class="note-author">Maya Chen</div><p class="subtle">10:11 UTC</p><p>Keep the failed 09:49 check in the chronology. It explains why we waited before resolving the incident.</p></article>
+      </div>
+      <form class="card note-form" id="note-form">
+        <label for="note-text">Add an operator note</label>
+        <textarea id="note-text" name="note" required maxlength="1200" aria-describedby="note-help"></textarea>
+        <p id="note-help" class="subtle">Draft notes stay in this page until it is refreshed.</p>
+        <button type="submit">Add draft note</button>
+        <p id="note-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>Synthetic internal incident and people · Local design prototype · No live service connection</footer>
+  <script>
+    document.getElementById('note-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const input = document.getElementById('note-text');
+      const value = input.value.trim();
+      if (!value) return;
+      const note = document.createElement('article');
+      note.className = 'card';
+      const author = document.createElement('div');
+      author.className = 'note-author';
+      author.textContent = 'You · local draft';
+      const body = document.createElement('p');
+      body.textContent = value;
+      note.append(author, body);
+      document.getElementById('notes-list').append(note);
+      input.value = '';
+      document.getElementById('note-status').textContent = 'Draft note added to this preview.';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incident review · INC-2026-041</title>
+  <style>
+:root {
+  color-scheme: light;
+  --surface: #ffffff;
+  --canvas: #f4f6f8;
+  --ink: #27313c;
+  --secondary: #53616d;
+  --line: #d9dfe5;
+  --control-border: #768593;
+  --accent: #34495e;
+  --accent-hover: #24384c;
+  --focus: #245f92;
+  --state-background: #edf0f3;
+  --failed-background: #fff8eb;
+  --failed-ink: #7c501b;
+  --failed-line: #9b6b27;
+  --recovered-ink: #315f4e;
+  font: 100%/1.5 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--canvas);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:hover { color: var(--accent-hover); }
+a:focus-visible, button:focus-visible, textarea:focus-visible, [tabindex="-1"]:focus-visible {
+  outline: 3px solid var(--focus); outline-offset: 3px;
+}
+.shell { width: min(calc(100% - 4rem), 82.5rem); margin-inline: auto; }
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.header-content { min-height: 3.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { font-size: .875rem; font-weight: 650; }
+.section-nav { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1rem; font-size: .8125rem; }
+.section-nav a { min-height: 2.25rem; display: inline-flex; align-items: center; }
+.skip-link { position: absolute; top: .5rem; left: 1rem; padding: .625rem 1rem; z-index: 5; background: var(--surface); transform: translateY(-200%); }
+.skip-link:focus { transform: none; }
+main { padding-block: 1.75rem 3rem; }
+.incident-summary { margin-bottom: 1.75rem; }
+.identity { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.25rem; font-size: .8125rem; }
+.identity strong { font-weight: 650; }
+.subtle { color: var(--secondary); }
+h1 { margin: .375rem 0 .75rem; font-size: 1.75rem; line-height: 1.25; letter-spacing: -.025em; font-weight: 650; }
+p { margin: 0; }
+.intro { max-width: 105ch; font-size: .875rem; line-height: 1.6; }
+.incident-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: 1rem; font-size: .8125rem; }
+.chip { display: inline-block; border: 1px solid var(--line); background: var(--surface); padding: .125rem .5rem; border-radius: .25rem; font-weight: 600; }
+.incident-window { font-variant-numeric: tabular-nums; }
+.review-layout { display: grid; grid-template-columns: minmax(0, 1fr) 24rem; gap: 2rem; align-items: start; }
+section { min-width: 0; scroll-margin-top: 1rem; }
+.section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; margin-bottom: .75rem; }
+h2 { margin: 0; font-size: 1rem; line-height: 1.4; font-weight: 650; }
+.section-heading p { color: var(--secondary); font-size: .75rem; }
+.timeline { list-style: none; padding: 0; margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: .375rem; overflow: hidden; }
+.event { display: grid; grid-template-columns: 5.4rem minmax(0, 1fr); gap: 1rem; padding: .875rem 1rem; border-top: 1px solid var(--line); border-left: 3px solid transparent; }
+.event:first-child { border-top: 0; }
+.event time { padding-top: .125rem; color: var(--secondary); white-space: nowrap; font-size: .8125rem; font-variant-numeric: tabular-nums; font-weight: 600; }
+.event-title { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; margin-bottom: .3rem; }
+h3 { margin: 0; font-size: .875rem; line-height: 1.5; font-weight: 650; overflow-wrap: anywhere; }
+.event-state { flex-shrink: 0; color: var(--secondary); font-size: .75rem; line-height: 1.5; }
+.event-copy > p { color: var(--secondary); font-size: .875rem; line-height: 1.5; overflow-wrap: anywhere; }
+.event-failed { background: var(--failed-background); border-left-color: var(--failed-line); }
+.event-failed .event-state { color: var(--failed-ink); font-weight: 650; }
+.support { display: grid; gap: 1.75rem; min-width: 0; }
+.service-list { border-top: 1px solid var(--line); }
+.service { padding-block: .75rem; border-bottom: 1px solid var(--line); }
+.service-state { float: right; margin: 0 0 .25rem .75rem; font-size: .75rem; line-height: 1.75; color: var(--recovered-ink); font-weight: 650; }
+.service:last-child .service-state { color: var(--secondary); }
+.service h3 { font-size: .8125rem; }
+.service p { clear: both; margin-top: .25rem; color: var(--secondary); font-size: .8125rem; line-height: 1.5; overflow-wrap: anywhere; }
+#notes-list { border-top: 1px solid var(--line); }
+#notes-list .card { border-bottom: 1px solid var(--line); padding-block: .875rem; }
+.note-attribution { display: flex; flex-wrap: wrap; gap: .25rem .75rem; justify-content: space-between; align-items: baseline; margin-bottom: .375rem; }
+.note-author { font-size: .8125rem; font-weight: 650; }
+.note-attribution .subtle { font-size: .75rem; font-variant-numeric: tabular-nums; }
+#notes-list .card > p { font-size: .8125rem; line-height: 1.55; overflow-wrap: anywhere; white-space: pre-wrap; }
+.note-form { margin-top: 1rem; }
+label { display: block; margin-bottom: .5rem; font-size: .875rem; font-weight: 650; }
+textarea { display: block; width: 100%; min-height: 6rem; resize: vertical; border: 1px solid var(--control-border); border-radius: .25rem; padding: .625rem .75rem; background: var(--surface); color: var(--ink); font: inherit; font-size: .875rem; line-height: 1.5; }
+#note-help { font-size: .75rem; line-height: 1.5; margin-top: .5rem; }
+button { min-height: 2.5rem; margin-top: .75rem; padding: .5rem .875rem; border: 1px solid var(--accent); border-radius: .25rem; background: var(--accent); color: white; font: inherit; font-size: .8125rem; font-weight: 600; cursor: pointer; }
+button:hover { background: var(--accent-hover); }
+button:active { background: #1c2d3d; }
+#note-status { min-height: 1.5em; color: var(--secondary); font-size: .8125rem; margin-top: .5rem; }
+footer { border-top: 1px solid var(--line); padding-block: 1rem; color: var(--secondary); font-size: .75rem; }
+@media (max-width: 68rem) {
+  .review-layout { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .support { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
+}
+@media (max-width: 48rem) {
+  .shell { width: calc(100% - 2rem); }
+  .header-content { align-items: flex-start; flex-direction: column; gap: .25rem; padding-block: .75rem; }
+  .section-nav { gap: .25rem 1rem; }
+  main { padding-block: 1.25rem 2rem; }
+  .incident-summary { margin-bottom: 1.5rem; }
+  h1 { font-size: 1.5rem; }
+  .support { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .event { grid-template-columns: minmax(0, 1fr); gap: .375rem; padding: .875rem; }
+  .event time { padding-top: 0; }
+  .event-title { align-items: flex-start; flex-direction: column; gap: .125rem; margin-bottom: .375rem; }
+  .event-state { font-size: .75rem; }
+  .event-title h3 { font-size: .9375rem; }
+  .service h3, .service p, #notes-list .card > p { font-size: .875rem; }
+  .section-nav a, button { min-height: 2.75rem; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-content">
+      <strong class="brand">Service desk / Incident review</strong>
+      <nav class="section-nav" aria-label="This incident">
+        <a href="#events-heading">Event timeline</a>
+        <a href="#services-heading">Affected services</a>
+        <a href="#operator-notes">Operator notes</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main-content" tabindex="-1">
+    <section class="incident-summary" aria-labelledby="incident-title">
+      <div class="identity"><strong>INC-2026-041</strong><span class="subtle">19 November 2026</span></div>
+      <h1 id="incident-title">Delayed order-status updates</h1>
+      <p class="intro">Order-status messages accumulated after a database connection-pool change. Customers could place orders, but some status updates appeared late. The service was restored after the pool change was rolled back and the queue drained. No order records were lost.</p>
+      <div class="incident-meta">
+        <span class="chip">SEV 2</span><span class="chip">Ready for review</span>
+        <span class="incident-window">09:12–10:06 UTC <span class="subtle">· 54 minutes</span></span>
+      </div>
+    </section>
+    <div class="review-layout">
+      <section aria-labelledby="events-heading">
+        <div class="section-heading"><h2 id="events-heading" tabindex="-1">Event timeline</h2><p>8 events · Recorded states · UTC</p></div>
+        <ol class="timeline">
+          <li class="event"><time datetime="2026-11-19T09:12:00Z">09:12 UTC</time><div class="event-copy"><div class="event-title"><h3>Queue-age alert fired</h3><span class="event-state">Detected</span></div><p>The order-status queue age crossed 180 seconds in the primary region.</p></div></li><li class="event"><time datetime="2026-11-19T09:16:00Z">09:16 UTC</time><div class="event-copy"><div class="event-title"><h3>On-call confirmed delayed updates</h3><span class="event-state">Investigating</span></div><p>Order creation remained available. Customer-visible status updates were delayed by 3–7 minutes.</p></div></li><li class="event"><time datetime="2026-11-19T09:23:00Z">09:23 UTC</time><div class="event-copy"><div class="event-title"><h3>Connection-pool change identified</h3><span class="event-state">Investigating</span></div><p>The preceding configuration change reduced worker throughput for Customer Order Status Synchronization.</p></div></li><li class="event"><time datetime="2026-11-19T09:31:00Z">09:31 UTC</time><div class="event-copy"><div class="event-title"><h3>Pool configuration rolled back</h3><span class="event-state">Mitigating</span></div><p>The prior connection limit was restored. New messages began processing at the normal rate.</p></div></li><li class="event"><time datetime="2026-11-19T09:42:00Z">09:42 UTC</time><div class="event-copy"><div class="event-title"><h3>Queue drain under observation</h3><span class="event-state">Monitoring</span></div><p>Backlog decreased from 18,400 messages to 6,100; the oldest message was 4 minutes old.</p></div></li><li class="event event-failed"><time datetime="2026-11-19T09:49:00Z">09:49 UTC</time><div class="event-copy"><div class="event-title"><h3>Regional verification needed another pass</h3><span class="event-state">Failed check</span></div><p>The secondary-region check still showed stale shipment status for two sampled orders.</p></div></li><li class="event"><time datetime="2026-11-19T09:57:00Z">09:57 UTC</time><div class="event-copy"><div class="event-title"><h3>Verification passed in both regions</h3><span class="event-state">Monitoring</span></div><p>The repeated sample showed current order and shipment status. Queue age was below 30 seconds.</p></div></li><li class="event"><time datetime="2026-11-19T10:06:00Z">10:06 UTC</time><div class="event-copy"><div class="event-title"><h3>Incident closed after observation</h3><span class="event-state">Resolved</span></div><p>The queue remained within its normal range for 9 minutes. Follow-up: review the pool-change rollout guardrail.</p></div></li>
+        </ol>
+      </section>
+      <div class="support">
+        <section aria-labelledby="services-heading">
+          <div class="section-heading"><h2 id="services-heading" tabindex="-1">Affected services</h2><p>Current state · Recorded impact</p></div>
+          <div class="service-list"><article class="service"><span class="service-state">Recovered</span><h3>Customer Order Status Synchronization — Primary Region</h3><p>Status updates delayed 3–7 minutes during the incident window.</p></article><article class="service"><span class="service-state">Recovered</span><h3>Warehouse Shipment Notification Delivery — Secondary Region</h3><p>Two verification samples remained stale until the repeat check.</p></article><article class="service"><span class="service-state">Unaffected</span><h3>Merchant Account and Fulfillment Activity API</h3><p>Order creation and merchant account reads remained available.</p></article></div>
+        </section>
+        <section id="operator-notes" aria-labelledby="notes-heading" tabindex="-1">
+          <div class="section-heading"><h2 id="notes-heading">Operator notes</h2><p>Recorded context</p></div>
+          <div id="notes-list"><article class="card"><div class="note-attribution"><div class="note-author">Maya Chen</div><p class="subtle">09:18 UTC</p></div><p>Support has three reports of “processing” orders that have already shipped. Keep order creation separate from status freshness in the review.</p></article><article class="card"><div class="note-attribution"><div class="note-author">Jon Bell</div><p class="subtle">09:36 UTC</p></div><p>Rollback completed in both regions. The existing queue still needs to drain; restoring throughput is not the same as clearing customer impact.</p></article><article class="card"><div class="note-attribution"><div class="note-author">Maya Chen</div><p class="subtle">10:11 UTC</p></div><p>Keep the failed 09:49 check in the chronology. It explains why we waited before resolving the incident.</p></article></div>
+          <form class="note-form" id="note-form">
+            <label for="note-text">Add an operator note</label>
+            <textarea id="note-text" name="note" required maxlength="1200" aria-describedby="note-help"></textarea>
+            <p id="note-help" class="subtle">Draft notes stay in this page until it is refreshed. Maximum 1,200 characters.</p>
+            <button type="submit">Add draft note</button>
+            <p id="note-status" role="status"></p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer><div class="shell">Synthetic internal incident and people · Local design prototype · No live service connection</div></footer>
+  <script>
+    document.getElementById('note-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const input = document.getElementById('note-text');
+      const value = input.value.trim();
+      if (!value) return;
+      const note = document.createElement('article');
+      note.className = 'card';
+      const author = document.createElement('div');
+      author.className = 'note-author';
+      author.textContent = 'You · local draft';
+      const body = document.createElement('p');
+      body.textContent = value;
+      note.append(author, body);
+      document.getElementById('notes-list').append(note);
+      input.value = '';
+      document.getElementById('note-status').textContent = 'Draft note added to this preview.';
+    });
+  </script>
+</body>
+</html>
