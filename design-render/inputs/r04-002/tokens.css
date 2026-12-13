@@ -1,0 +1,34 @@
+/* Established Northline tokens. Synthetic internal source; immutable design input. */
+:root {
+  color-scheme: light;
+  --font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-size-body: 14px;
+  --font-size-label: 13px;
+  --font-size-small: 12px;
+  --font-size-section: 17px;
+  --font-size-page: 27px;
+  --font-weight-body: 400;
+  --font-weight-label: 600;
+  --line-height-body: 1.5;
+  --color-page: #f4f6f8;
+  --color-surface: #ffffff;
+  --color-text: #263442;
+  --color-muted: #647280;
+  --color-line: #dbe1e7;
+  --color-control-line: #aebac6;
+  --color-primary: #315e88;
+  --color-primary-hover: #244d74;
+  --color-primary-soft: #e7eff6;
+  --color-focus: #96b8d5;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --radius-control: 5px;
+  --radius-panel: 8px;
+  --height-control: 40px;
+}
