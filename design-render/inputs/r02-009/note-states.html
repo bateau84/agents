@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operator notes · Static design states</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface: #ffffff;
+  --canvas: #f4f6f8;
+  --ink: #27313c;
+  --secondary: #53616d;
+  --line: #d9dfe5;
+  --control-border: #768593;
+  --accent: #34495e;
+  --accent-hover: #24384c;
+  --focus: #245f92;
+  --state-background: #edf0f3;
+  --failed-background: #fff8eb;
+  --failed-ink: #7c501b;
+  --failed-line: #9b6b27;
+  --recovered-ink: #315f4e;
+  font: 100%/1.5 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--canvas);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:hover { color: var(--accent-hover); }
+a:focus-visible, button:focus-visible, textarea:focus-visible, [tabindex="-1"]:focus-visible {
+  outline: 3px solid var(--focus); outline-offset: 3px;
+}
+.shell { width: min(calc(100% - 4rem), 82.5rem); margin-inline: auto; }
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.header-content { min-height: 3.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { font-size: .875rem; font-weight: 650; }
+.section-nav { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1rem; font-size: .8125rem; }
+.section-nav a { min-height: 2.25rem; display: inline-flex; align-items: center; }
+.skip-link { position: absolute; top: .5rem; left: 1rem; padding: .625rem 1rem; z-index: 5; background: var(--surface); transform: translateY(-200%); }
+.skip-link:focus { transform: none; }
+main { padding-block: 1.75rem 3rem; }
+.incident-summary { margin-bottom: 1.75rem; }
+.identity { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.25rem; font-size: .8125rem; }
+.identity strong { font-weight: 650; }
+.subtle { color: var(--secondary); }
+h1 { margin: .375rem 0 .75rem; font-size: 1.75rem; line-height: 1.25; letter-spacing: -.025em; font-weight: 650; }
+p { margin: 0; }
+.intro { max-width: 105ch; font-size: .875rem; line-height: 1.6; }
+.incident-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: 1rem; font-size: .8125rem; }
+.chip { display: inline-block; border: 1px solid var(--line); background: var(--surface); padding: .125rem .5rem; border-radius: .25rem; font-weight: 600; }
+.incident-window { font-variant-numeric: tabular-nums; }
+.review-layout { display: grid; grid-template-columns: minmax(0, 1fr) 25rem; gap: 2rem; align-items: start; }
+section { min-width: 0; scroll-margin-top: 1rem; }
+.section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; margin-bottom: .75rem; }
+h2 { margin: 0; font-size: 1rem; line-height: 1.4; font-weight: 650; }
+.section-heading p { color: var(--secondary); font-size: .75rem; }
+.timeline { list-style: none; padding: 0; margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: .375rem; overflow: hidden; }
+.event { display: grid; grid-template-columns: 5.8rem minmax(0, 1fr); gap: 1rem; padding: .875rem 1rem; border-top: 1px solid var(--line); border-left: 3px solid transparent; }
+.event:first-child { border-top: 0; }
+.event time { padding-top: .125rem; color: var(--secondary); white-space: nowrap; font-size: .8125rem; font-variant-numeric: tabular-nums; font-weight: 600; }
+.event-meta { display: flex; flex-direction: column; gap: .25rem; }
+.event-copy h3 { margin-bottom: .3rem; }
+h3 { margin: 0; font-size: .875rem; line-height: 1.5; font-weight: 650; overflow-wrap: anywhere; }
+.event-state { flex-shrink: 0; color: var(--secondary); font-size: .75rem; line-height: 1.5; }
+.event-copy > p { color: var(--secondary); font-size: .875rem; line-height: 1.5; overflow-wrap: anywhere; }
+.event-failed { background: var(--failed-background); border-left-color: var(--failed-line); }
+.event-failed .event-state { color: var(--failed-ink); font-weight: 650; }
+.support { display: grid; gap: 1.75rem; min-width: 0; }
+.service-list { border-top: 1px solid var(--line); }
+.service { padding-block: .75rem; border-bottom: 1px solid var(--line); }
+.service-state { float: right; margin: 0 0 .25rem .75rem; font-size: .75rem; line-height: 1.75; color: var(--recovered-ink); font-weight: 650; }
+.service:last-child .service-state { color: var(--secondary); }
+.service h3 { font-size: .875rem; }
+.service p { clear: both; margin-top: .25rem; color: var(--secondary); font-size: .875rem; line-height: 1.5; overflow-wrap: anywhere; }
+[id^="notes-list"] { border-top: 1px solid var(--line); }
+[id^="notes-list"] .card { border-bottom: 1px solid var(--line); padding-block: .875rem; }
+.note-attribution { display: flex; flex-wrap: wrap; gap: .25rem .75rem; justify-content: space-between; align-items: baseline; margin-bottom: .375rem; }
+.note-author { font-size: .8125rem; font-weight: 650; }
+.note-attribution .subtle { font-size: .75rem; font-variant-numeric: tabular-nums; }
+[id^="notes-list"] .card > p { font-size: .875rem; line-height: 1.55; overflow-wrap: anywhere; white-space: pre-wrap; }
+.note-form { margin-top: 1rem; }
+label { display: block; margin-bottom: .5rem; font-size: .875rem; font-weight: 650; }
+textarea { display: block; width: 100%; min-height: 6rem; resize: vertical; border: 1px solid var(--control-border); border-radius: .25rem; padding: .625rem .75rem; background: var(--surface); color: var(--ink); font: inherit; font-size: .875rem; line-height: 1.5; }
+.required-label { font-size: .75rem; font-weight: 400; }
+[id^="note-error"]:empty { display: none; }
+[id^="note-error"] { color: #8a3226; margin-top: .5rem; font-size: .8125rem; }
+textarea[aria-invalid="true"] { border-width: 2px; border-color: #8a3226; }
+[id^="note-help"] { font-size: .75rem; line-height: 1.5; margin-top: .5rem; }
+button { min-height: 2.5rem; margin-top: .75rem; padding: .5rem .875rem; border: 1px solid var(--accent); border-radius: .25rem; background: var(--accent); color: white; font: inherit; font-size: .8125rem; font-weight: 600; cursor: pointer; }
+button:hover { background: var(--accent-hover); }
+button:active { background: #1c2d3d; }
+[id^="note-status"] { min-height: 1.5em; color: var(--secondary); font-size: .8125rem; margin-top: .5rem; }
+footer { border-top: 1px solid var(--line); padding-block: 1rem; color: var(--secondary); font-size: .75rem; }
+@media (max-width: 68rem) {
+  .review-layout { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .support { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
+}
+@media (max-width: 48rem) {
+  .shell { width: calc(100% - 2rem); }
+  .header-content { align-items: flex-start; flex-direction: column; gap: .25rem; padding-block: .75rem; }
+  .section-nav { gap: .25rem 1rem; }
+  main { padding-block: 1.25rem 2rem; }
+  .incident-summary { margin-bottom: 1.5rem; }
+  h1 { font-size: 1.5rem; }
+  .support { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .event { grid-template-columns: minmax(0, 1fr); gap: .375rem; padding: .875rem; }
+  .event time { padding-top: 0; }
+  .event-meta { flex-direction: row; align-items: baseline; justify-content: space-between; gap: .5rem; }
+  .event-copy h3 { margin-bottom: .375rem; }
+  .event-state { font-size: .75rem; }
+  .event-copy h3 { font-size: .9375rem; }
+  .service h3, .service p, [id^="notes-list"] .card > p { font-size: .875rem; }
+  .section-nav a, button { min-height: 2.75rem; }
+}
+
+  .specimen-title { font-size: 1.125rem; }
+  .specimen { margin-top: 2rem; padding-top: 1.25rem; border-top: 2px solid var(--line); }
+  .specimen-label { margin-bottom: .75rem; font-size: .875rem; }
+  .specimen-explanation { margin-top: .5rem; font-size: .8125rem; color: var(--secondary); }
+  .focus-specimen { outline: 3px solid var(--focus); outline-offset: 3px; }
+  .specimen-note { padding-block: .75rem; border-block: 1px solid var(--line); font-size: .875rem; overflow-wrap: anywhere; white-space: pre-wrap; }
+</style></head>
+<body><main class="shell">
+<h1 class="specimen-title">Operator notes · Static design states</h1>
+<p class="specimen-explanation">Appearance specimens at the narrow layout. Controls are inactive. These examples do not demonstrate an executed interaction.</p>
+<div class="specimen" inert><section id="operator-notes" aria-labelledby="notes-heading" tabindex="-1">
+          <div class="section-heading"><h2 id="notes-heading">Operator notes</h2><p>Recorded context</p></div>
+          <div id="notes-list"><article class="card"><div class="note-attribution"><div class="note-author">Maya Chen</div><p class="subtle">09:18 UTC</p></div><p>Support has three reports of “processing” orders that have already shipped. Keep order creation separate from status freshness in the review.</p></article><article class="card"><div class="note-attribution"><div class="note-author">Jon Bell</div><p class="subtle">09:36 UTC</p></div><p>Rollback completed in both regions. The existing queue still needs to drain; restoring throughput is not the same as clearing customer impact.</p></article><article class="card"><div class="note-attribution"><div class="note-author">Maya Chen</div><p class="subtle">10:11 UTC</p></div><p>Keep the failed 09:49 check in the chronology. It explains why we waited before resolving the incident.</p></article></div>
+          <form class="note-form" id="note-form">
+            <label for="note-text">Add an operator note <span class="subtle required-label">(required)</span></label>
+            <textarea id="note-text" name="note" required maxlength="1200" aria-describedby="note-help note-error"></textarea>
+            <p id="note-error"></p>
+            <p id="note-help" class="subtle">Draft notes stay in this page until it is refreshed. Maximum 1,200 characters.</p>
+            <button type="submit">Add draft note</button>
+            <p id="note-status" role="status"></p>
+          </form>
+        </section></div>
+<section class="specimen" inert><h2 class="specimen-label">Empty or whitespace-only note</h2>
+<p class="specimen-explanation">The input is retained and focus returns to the editor. The outline illustrates focus.</p>
+<form class="note-form-error" id="note-form-error">
+            <label for="note-text-error">Add an operator note <span class="subtle required-label">(required)</span></label>
+            <textarea id="note-text-error" name="note" aria-invalid="true" class="focus-specimen" required maxlength="1200" aria-describedby="note-help-error note-error-error"></textarea>
+            <p id="note-error-error">Enter an operator note before adding a draft.</p>
+            <p id="note-help-error" class="subtle">Draft notes stay in this page until it is refreshed. Maximum 1,200 characters.</p>
+            <button type="submit">Add draft note</button>
+            <p id="note-status-error" role="status"></p>
+          </form></section>
+<section class="specimen" inert><h2 class="specimen-label">Draft added</h2>
+<p class="specimen-explanation">The following draft is illustrative and is not part of the recorded incident.</p>
+<article class="specimen-note"><div class="note-author">You · local draft</div><p>Recheck the rollout guardrail before the next connection-pool change.</p></article>
+<form class="note-form-success" id="note-form-success">
+            <label for="note-text-success">Add an operator note <span class="subtle required-label">(required)</span></label>
+            <textarea id="note-text-success" name="note" required maxlength="1200" aria-describedby="note-help-success note-error-success"></textarea>
+            <p id="note-error-success"></p>
+            <p id="note-help-success" class="subtle">Draft notes stay in this page until it is refreshed. Maximum 1,200 characters.</p>
+            <button type="submit">Add draft note</button>
+            <p id="note-status-success" role="status">Draft note added to this preview.</p>
+          </form></section>
+</main></body></html>

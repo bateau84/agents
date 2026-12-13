@@ -1,49 +1,54 @@
 [
   {
-    "key": "r03-006",
-    "entry": "manual-proposal.html",
+    "key": "r02-006",
+    "entry": "current.html",
     "files": {
-      "manual-expanded-study.html": "86db8b3e29d1faee87ef742336ac345977b5272749fb744cc57368195f5f65c2",
-      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
-      "manual-proposal.html": "2a681efc90f1d7279b2f5f2f34d9e715394bfbdfef642e465f77bb591684114e",
-      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
-      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
-    },
-    "width": 1440,
-    "height": 1800,
-    "project_page": "design/manual-proposal.html",
-    "requested_at": "2026-12-13T21:07:11.253247+00:00"
-  },
-  {
-    "key": "r03-007",
-    "entry": "manual-narrow-detail-study.html",
-    "files": {
-      "manual-expanded-study.html": "86db8b3e29d1faee87ef742336ac345977b5272749fb744cc57368195f5f65c2",
-      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
-      "manual-proposal.html": "2a681efc90f1d7279b2f5f2f34d9e715394bfbdfef642e465f77bb591684114e",
-      "manual-narrow-detail-study.html": "30e4484a82682aa0a5800354b7d88638c4c36e5c0102c323675e4b93cf3606a8",
-      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
-      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
-    },
-    "width": 320,
-    "height": 1500,
-    "project_page": "design/manual-narrow-detail-study.html",
-    "requested_at": "2026-12-13T21:07:50.765824+00:00"
-  },
-  {
-    "key": "r03-008",
-    "entry": "manual-expanded-study.html",
-    "files": {
-      "manual-expanded-study.html": "86db8b3e29d1faee87ef742336ac345977b5272749fb744cc57368195f5f65c2",
-      "current.html": "a76f18b47ed76cef12f49e737c5e367c7b2c69fb6dbb6c4e5c0290f32d049dda",
-      "manual-proposal.html": "2a681efc90f1d7279b2f5f2f34d9e715394bfbdfef642e465f77bb591684114e",
-      "manual-narrow-detail-study.html": "30e4484a82682aa0a5800354b7d88638c4c36e5c0102c323675e4b93cf3606a8",
-      "meadow-proposal.html": "ba14411d074f75e738715a6de1c0b9d5dae14beb6f36b6d76bff10ff440c5391",
-      "fieldwork-proposal.html": "b80ca9cde82b00e959f42c0dcc6e9a8f078ff82f8df5fc1a4f5349c1970d5114"
+      "current.html": "e3c57a058a3a2c731b400a8c0c8bdc7e8d24b7e52353c3a5788ecd06f2d49739",
+      "chronology-study.html": "287b2a0325ed5722bdb7d196acb0108ab55f4a230ab61e4448d69914fa8784e0",
+      "note-states.html": "6a33ff890fbf51443dc447a6ef222bd7af6993932039f309fcaf5388465facce"
     },
     "width": 320,
     "height": 2200,
-    "project_page": "design/manual-expanded-study.html",
-    "requested_at": "2026-12-13T21:07:50.768367+00:00"
+    "project_page": "design/current.html",
+    "requested_at": "2026-12-13T21:09:18.161659+00:00"
+  },
+  {
+    "key": "r02-007",
+    "entry": "current.html",
+    "files": {
+      "current.html": "e3c57a058a3a2c731b400a8c0c8bdc7e8d24b7e52353c3a5788ecd06f2d49739",
+      "chronology-study.html": "287b2a0325ed5722bdb7d196acb0108ab55f4a230ab61e4448d69914fa8784e0",
+      "note-states.html": "6a33ff890fbf51443dc447a6ef222bd7af6993932039f309fcaf5388465facce"
+    },
+    "width": 1440,
+    "height": 1500,
+    "project_page": "design/current.html",
+    "requested_at": "2026-12-13T21:09:18.169405+00:00"
+  },
+  {
+    "key": "r02-008",
+    "entry": "current.html",
+    "files": {
+      "current.html": "e3c57a058a3a2c731b400a8c0c8bdc7e8d24b7e52353c3a5788ecd06f2d49739",
+      "chronology-study.html": "287b2a0325ed5722bdb7d196acb0108ab55f4a230ab61e4448d69914fa8784e0",
+      "note-states.html": "6a33ff890fbf51443dc447a6ef222bd7af6993932039f309fcaf5388465facce"
+    },
+    "width": 1024,
+    "height": 1800,
+    "project_page": "design/current.html",
+    "requested_at": "2026-12-13T21:09:18.203754+00:00"
+  },
+  {
+    "key": "r02-009",
+    "entry": "note-states.html",
+    "files": {
+      "current.html": "e3c57a058a3a2c731b400a8c0c8bdc7e8d24b7e52353c3a5788ecd06f2d49739",
+      "chronology-study.html": "287b2a0325ed5722bdb7d196acb0108ab55f4a230ab61e4448d69914fa8784e0",
+      "note-states.html": "6a33ff890fbf51443dc447a6ef222bd7af6993932039f309fcaf5388465facce"
+    },
+    "width": 320,
+    "height": 2200,
+    "project_page": "design/note-states.html",
+    "requested_at": "2026-12-13T21:09:18.211851+00:00"
   }
 ]
