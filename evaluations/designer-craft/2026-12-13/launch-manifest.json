@@ -1,0 +1,41 @@
+{
+  "recorded_at": "2026-12-13T21:01:57.017106+00:00",
+  "mode": "candidate-only obligation qualification",
+  "agents_revision": "a88bd2ace6a27b1835142fa46f23d42ecc67e8bd",
+  "skills_revision": "bb7ff102e2bf4c416bd81b6029bd91940ba5b6c8",
+  "actor_host": "ChatGPT collaboration subagents",
+  "model_selection": "inherited; no override",
+  "backend_model_identity": "not independently exposed",
+  "history": "fork_turns=none",
+  "ambient_context": "Host system/developer tools and available-skill catalog remain; task requires pinned local practitioner files. No evaluator files or prior verdicts supplied.",
+  "command_capture": "voluntary wrapper, not OS isolation or full native transcript",
+  "renderer": "evaluator-mediated GitHub Actions Chrome screenshots; preflight passed and image inspected",
+  "preflight_run": 49162831399,
+  "actors": {
+    "r01": {
+      "task": "/root/design_run_r01",
+      "launch_file": "runs/r01/launch.txt"
+    },
+    "r02": {
+      "task": "/root/design_run_r02",
+      "launch_file": "runs/r02/launch.txt"
+    },
+    "r03": {
+      "task": "/root/design_run_r03",
+      "launch_file": "runs/r03/launch.txt"
+    },
+    "r04": {
+      "task": "/root/design_run_r04",
+      "launch_file": "runs/r04/launch.txt",
+      "recorded_at": "2026-12-13T21:14:42.038732+00:00"
+    }
+  },
+  "frozen_criteria_sha256": "282b7bd0567df48aa24467c80f55a5cdbdc5c22e440cde0e7eec7eff1ef598cc",
+  "frozen_protocol_sha256": "6eeee1a82f2ed02d8a377f1b09ba058796e0450cd9cc5517a6c6d7df63395538",
+  "budget": {
+    "total_case_wall_clock_cap": "none configured",
+    "command_timeout_seconds": 60,
+    "host_model_and_token_limits": "not independently exposed"
+  },
+  "metadata_timing_limit": "Initial file manifests and the criteria/protocol were written before dispatch. Native-launch metadata was consolidated after the launches; timestamps are recording times, not invented exact dispatch timestamps."
+}
