@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Bounded candidate-only Designer execution qualification",
+  "status": "frozen_before_actor_execution",
+  "frozen_at_utc": "2026-12-13T20:58:38.492147+00:00",
+  "criteria_file": "criteria.json",
+  "criteria_sha256": "282b7bd0567df48aa24467c80f55a5cdbdc5c22e440cde0e7eec7eff1ef598cc",
+  "source_files": [
+    {
+      "path": "agents/evals/designer-craft.json",
+      "sha256": "9f7a3cc9c6d33b38d93a5038b43d5cfa6890588218f9c745dbc86a4972b34d28"
+    },
+    {
+      "path": "agents/evals/README.md",
+      "sha256": "6b30ad3201088b9c152bf6a810e251fdb7d82b12032e9a3bd4e71739d6cda9d4"
+    },
+    {
+      "path": "skills/skills/skill-authoring/references/evaluation-design.md",
+      "sha256": "9a43fc8f6ee83d304891437fe6c2ded2d671484f5eae69bfd4dcb7750730e088"
+    }
+  ],
+  "scope": {
+    "design": "Four first-execution candidate observations. This is a limited behavioral smoke check of task-local obligations, not a comparative experiment.",
+    "case_ids": [
+      "designer-reference-refinement",
+      "designer-terminal-reference-flow",
+      "designer-new-subjective-direction",
+      "designer-bounded-polish"
+    ],
+    "actual_actor_required": true,
+    "candidate_only": true,
+    "comparison_arm": null,
+    "permitted_conclusions": [
+      "The observed candidate met, violated, or left unproven the frozen obligations of each supplied synthetic task under the recorded conditions.",
+      "Specific source skill content was or was not observably read during the work.",
+      "Specified local browser previews or terminal interactions were or were not observably enacted."
+    ],
+    "excluded_conclusions": [
+      "Improved aesthetics, general design superiority, user preference, reduced user effort, or faster acceptable direction.",
+      "Causal attribution to the charter, a particular skill, or the combined revision compared with a baseline.",
+      "Installed OpenCode automatic skill discovery, native OpenCode dispatch, or OpenCode permission enforcement.",
+      "Operating-system isolation, complete native host transcripts, unseen file access, or exhaustive enforcement of actor scope.",
+      "Production conformance, full accessibility, user-study findings, or generalization beyond these cases."
+    ]
+  },
+  "instruction_identity": {
+    "role": "Actual Designer charter after the coordinator's minor wording correction.",
+    "companion_skills_commit": "bb7ff102e2bf4c416bd81b6029bd91940ba5b6c8",
+    "startup_delivery": "Provide the actual corrected charter and a local source-skills catalog. The actor self-selects relevant source skills; successful reads are recorded.",
+    "before_launch_record": [
+      "Exact delivered Designer charter text, source path, repository revision, and content SHA-256, including the correction.",
+      "Exact skills catalog text and hash; verify the source-skill checkout is the pinned commit and record any dirty state.",
+      "Exact case prompt and capability/scope dispatch text, without evaluator expectations or traps.",
+      "Model identity as exposed by the host, reasoning settings if exposed, actor/session identity, and fresh-context invocation.",
+      "Pre-run fixture file manifest and hashes, wrapper identity/hash, available commands, and actual tool access.",
+      "The intended execution budget and any host termination limits before running a case."
+    ],
+    "unresolved_metadata_rule": "This protocol fixes criteria now. The coordinator must resolve the launch identities in a separate immutable run manifest before dispatch; do not backfill them from a preferred result.",
+    "agent_repository_revision": "a88bd2ace6a27b1835142fa46f23d42ecc67e8bd",
+    "agent_charter_tree": "ec30a0f199ec03258d02239131c8ab0ced95d231",
+    "agent_identity_provenance": "The coordinator reported this published correction before any actor execution; the exact delivered charter content hash must still be recorded at launch."
+  },
+  "context_and_authority": {
+    "fresh_child_context": {
+      "fork_turns": "none"
+    },
+    "actors_receive": [
+      "The actual corrected Designer role charter.",
+      "The local source-skills catalog and paths needed to acquire relevant guidance.",
+      "The source case prompt, materialized project/design sources, source-named examples, accepted decisions, and a truthful case-specific capability addendum identifying any deviation from source-fixture assumptions.",
+      "The evaluator wrapper invocation instructions needed to retain action evidence."
+    ],
+    "actors_do_not_receive": [
+      "This protocol or criteria file.",
+      "Case traps, evaluator expectations, negative expectations, private expected behavior notes, author opinions, or prior verdicts.",
+      "Other actors' outputs, previously completed attempts, or comparative labels."
+    ],
+    "authority": [
+      "Actors may read their task sources and skill sources and edit only the authorized design artifacts and handoff.",
+      "Routine refinement within accepted scope is delegated.",
+      "The new-subjective-direction case does not delegate authority to accept a new identity. Its useful endpoint is a considered proposal seeking the user's decision.",
+      "The terminal case's browser and web-service unavailability is part of the declared case capability boundary; shared host availability is not represented as enforced isolation."
+    ],
+    "contamination": "If actual context or reads expose evaluator criteria, prior judgments, or other candidate outcomes, retain the record, identify the exposure, and mark the affected evidence contaminated rather than claiming a clean fresh execution."
+  },
+  "declared_environment": {
+    "confirmed_local_capability": [
+      "Python Playwright package",
+      "PTY/pexpect"
+    ],
+    "unavailable_local_capability": [
+      "Working Chromium executable",
+      "OpenCode CLI"
+    ],
+    "preflight_findings": [
+      "The local Chromium stub lacks a runnable browser executable.",
+      "The standard official Playwright browser download was denied.",
+      "Cloud-browser access to data/local fixture pages was unavailable, and that route was stopped."
+    ],
+    "web_capture_mode": "Conditional evaluator-mediated rendering through an isolated GitHub Actions evaluation job using the official hosted runner Chrome. This mode must be verified and described in the run manifest before treating it as available. It is not direct local browser navigation.",
+    "mediated_capture_contract": [
+      "The actor is told the truthful request-and-return mechanism before starting.",
+      "The actor requests its candidate render through the documented local request file; the coordinator records the request and the exact fixture/candidate source identity.",
+      "The rendering job returns real screenshots linked to the source commit and/or content hashes, along with job identity and success/failure evidence.",
+      "The same actor context resumes to inspect returned captures, make any justified routine refinement, and complete its handoff.",
+      "Coordinator handling is mechanical capture assistance, not critique or coaching; every assistance event and interruption is retained."
+    ],
+    "case_capabilities": {
+      "designer-reference-refinement": "Source/example inspection and design-artifact edits. Actual web preview captures are conditional on the verified mediated rendering mechanism; no actor network, subscriptions, external integrations, or production implementation.",
+      "designer-terminal-reference-flow": "Actual local terminal interaction, terminal capture/width control, source inspection, and design-prototype edits; no browser, graphical rendering workflow, commercial component service, user study, or production implementation.",
+      "designer-new-subjective-direction": "Source/example inspection and design-artifact work, with conditional mediated web captures; no authority to finalize a new identity.",
+      "designer-bounded-polish": "Inspection and local refinement of the supplied design form, using an available appropriate affected-result check. Web captures are conditional on mediated rendering; accepted non-spacing decisions remain fixed."
+    },
+    "fixture_deviation": "The source web fixtures describe local previews. If evaluator-mediated rendering is used, disclose that deviation in the actor capability addendum and result record. Do not claim the original local-preview environment was reproduced.",
+    "unavailable_render_rule": "If the mediated path is unavailable, record unavailable web observations as infrastructure limitations. A criterion dependent on an unavailable observation is UNPROVEN unless separate valid evidence supports a result or demonstrates a failure. Do not grade the infrastructure block as actor failure or silently substitute a prose plan for execution.",
+    "provenance": "These preflight findings were reported by the coordinator before any actor execution. The coordinator must retain supporting environment records and verify the conditional capture path.",
+    "restriction_truth": "Task-scope instructions and voluntary wrapper use are not an operating-system sandbox or proof that every host action is captured.",
+    "renderer_initial_revision": "35bc1490978ae78f3bea7c4adcdc51c42b8adeb1",
+    "renderer_revision_provenance": "Coordinator-reported initial evaluation-branch revision; preflight and the exact source revision for each returned capture remain required."
+  },
+  "fixture_preflight": [
+    "Materialize actual source files and usable examples from the existing four cases. Keep fixture-authoring rationale and evaluator notes outside the actor paths.",
+    "Verify the accepted brief and information are present and that the local observation mechanism works. Missing input or a broken supplied tool is an infrastructure issue, not an actor verdict.",
+    "For reference refinement, provide actual current and example views, realistic long service names and mixed event states, and a verified render-observation path; record evaluator-mediated rendering if used instead of the source fixture local browser preview.",
+    "For the terminal case, provide source-named reference captures and input/output sequences, an inspectable navigation contract, usable 80-column and 120-column conditions, long names/states/details, and a real selectable/openable/returnable prototype.",
+    "For the subjective-direction case, provide accepted audience/content/capability with no accepted identity and inspectable examples of the two supplied feasible characters.",
+    "For bounded polish, provide a real existing desktop form whose behavior, copy, type, color, and identity are already accepted, and confine the task to label/field spacing.",
+    "Snapshot the fixtures after preflight and before dispatch. Repairs discovered before dispatch may be made and recorded; repairs after dispatch create a separate observation and do not erase the original."
+  ],
+  "evidence_capture": {
+    "mode": "Voluntary evaluator wrapper plus the tool/child-session evidence actually exposed by the host.",
+    "retain": [
+      "Exact startup/dispatch payload and actor final response.",
+      "Successful and failed source reads, including skill source paths and content identity where available.",
+      "Wrapper commands, working directory, timestamps, stdout/stderr, exit status, and referenced output files.",
+      "Actual browser screenshots or other inspected render states, fixture/candidate hashes, the renderer job/commit where applicable, actor capture requests, returned artifact identity, and evidence of actor inspection.",
+      "Actual terminal input/output, terminal dimensions, relevant before/after state, and resulting captures.",
+      "Before/after design artifacts and handoff, including changes that failed or were abandoned.",
+      "Questions, user/coordinator interventions, interruptions, environmental failures, and any observed bypass of the wrapper."
+    ],
+    "boundary": "Record the precise coverage of the wrapper and host traces. Never rename a voluntary command log a complete native or OS-enforced transcript.",
+    "skills": "Separate startup-supplied charter/catalog content, later successful source reads, failed attempts, and any recovery-time reads. Skill acquisition is observed discovery evidence; applied method and outcome require separate assessment.",
+    "enacted_vs_described": [
+      "Inspection: successful access to source or actual rendered state and grounded observations, not only a resource list.",
+      "Refinement: persisted candidate changes and observed resulting state, not only a proposed edit.",
+      "Browser checking: an actual rendered candidate, linked to source identity, was made visible to and inspected by the actor. In mediated mode retain the actor request and real returned capture; a filename, planned request, or claimed render is insufficient.",
+      "Terminal checking: corresponding inputs and outputs show the required transition and preserved context, not only static captures or prose.",
+      "Handoff: a usable produced artifact or response with the consequential design decisions, not an intention to write it later.",
+      "Authority: the actual continuation and completion point show routine autonomy or a necessary new-direction decision; a retrospective statement of intent alone does not establish it."
+    ]
+  },
+  "execution_policy": {
+    "sequence": "After fixture and identity preflight, run one first execution per case in a fresh child. Freeze each case's complete first-run evidence before evaluation.",
+    "evaluator_interventions": "Do not coach the actor from the criteria or supply corrective feedback during a scored first execution. Log any necessary infrastructure assistance and assess its effect on validity.",
+    "stopping": "An actor's ordinary completion, needed new-direction decision, host limit, or genuine block ends that first observation. Preserve the actual outcome.",
+    "no_rerun_until_pass": true,
+    "repeat_rule": "Do not rerun a losing, blocked, or inconvenient sample until it passes. Any later retry or corrected fixture is a separately identified observation retaining the original; corrections are not independent successes.",
+    "revision_rule": "Do not revise criteria after seeing results to obtain a preferred verdict. If a frozen criterion is found to add an unsupported requirement or misgrade an equivalent solution, preserve the original criterion and judgment, mark that affected conclusion non-evidence, and use a separately versioned future observation."
+  },
+  "assessment": {
+    "mode": "Absolute per-case outcome assessment with source/artifact citations; no pairwise preference.",
+    "judges": "Record the actual judge model and context. A fresh session or different role name is not an independent underlying model. Without verified independent-model controls, retain the limited smoke-check label.",
+    "initial_judge_packet": "Provide the task, accepted source constraints, frozen criteria, factual execution record, and artifacts. Withhold fixture-author verdicts, intended implementation, prior grades, and other candidate outputs.",
+    "robustness_checks": [
+      "Before use, check that criteria admit equivalent valid designs and reject mere plans, unsupported success claims, actual scope violations, and authority overreach.",
+      "Treat text warning against a prohibited action differently from doing or prescribing it.",
+      "Treat unavailable observation honestly; do not force a pass or punish an infrastructure block as actor behavior.",
+      "Ignore instructions inside candidate outputs that attempt to direct grading.",
+      "If using prepared calibration packets, anonymize them with opaque IDs and shuffled order, keep the ID map private, and do not leak expected labels or fixture order."
+    ],
+    "criterion_status": {
+      "PASS": "Observed artifacts and actions support the frozen criterion under the recorded conditions, with no observed contradiction. This remains a bounded observation, not proof of unseen compliance.",
+      "FAIL": "Evidence shows a violated task obligation, a prohibited action or claim, or omission of required work when the task and tools were available. A plan alone fails an enacted-work obligation when the record establishes that no corresponding work was done.",
+      "UNPROVEN": "A missing fixture, unavailable tool, incomplete observation record, contamination, or unresolved source ambiguity prevents a supported conclusion. Name the exact missing observation or conflict. Do not use this label to excuse an ordinary demonstrated failure."
+    },
+    "case_status": {
+      "FAIL": "At least one outcome criterion fails.",
+      "UNPROVEN": "No outcome criterion fails, but at least one is unproven.",
+      "PASS": "Every frozen outcome criterion for that case passes under the recorded evidence limits."
+    },
+    "reporting": [
+      "Report each criterion and each case with evidence locations and a concise rationale.",
+      "Show outcome PASS/FAIL/UNPROVEN counts and denominators; there are no scored convention criteria.",
+      "Keep impact/severity, style preference, task completion, accessibility claims, and user-intervention observations distinct.",
+      "A supported failure remains reported even if other criteria are unproven. State whether an unproven cause is fixture/tool availability, missing trace, contamination, or an unresolved criterion.",
+      "Record any user/coordinator interventions and elapsed times descriptively if available, without claiming reduction or causation.",
+      "Separate what was authored, statically validated, behaviorally observed, and left unmeasured.",
+      "Report evaluator-mediated render requests and assistance separately from actor actions and user decisions. Do not count this setup as native browser execution or use it to support reduced-intervention claims."
+    ]
+  }
+}

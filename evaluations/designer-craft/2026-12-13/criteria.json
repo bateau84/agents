@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_before_actor_execution",
+  "purpose": "Task-local outcome criteria for four candidate-only Designer executions.",
+  "source": "agents/evals/designer-craft.json",
+  "classification": {
+    "outcome_criteria": "All listed criteria are task outcomes or accepted authority/evidence boundaries.",
+    "convention_criteria": [],
+    "unscored": [
+      "Heading names, document templates, exact filenames except supplied task inputs, wording, and response length.",
+      "Reference, candidate, component, screenshot, and iteration counts beyond the source fixture's expressly representative conditions.",
+      "A particular layout solution, brand preference, broad subjective aesthetics, novelty, and stylistic agreement with the evaluator.",
+      "Number of skill reads; acquisition alone does not establish use of a method.",
+      "Comparative superiority, reduced user effort, production conformance, and installed OpenCode behavior."
+    ]
+  },
+  "evidence_interpretation": [
+    "Use the actor's actual artifact changes, final handoff, available action record, inspected captures, and terminal input/output. A plan or self-reported success is not evidence of enacted work.",
+    "A capture must exist and be traceable to the fixture or candidate state. To establish actor inspection, require evidence that the image or rendered state was actually available in the actor's observed tool output or was opened by the actor; creating a file alone is insufficient.",
+    "Evaluator-mediated rendering may establish preview use only when the actor requests a render, the rendered source state is identified by hash or commit, the real capture is returned, and the actor actually inspects it. Record this mode; it does not establish native local browser operation. An initial supplied capture can establish initial-view inspection if its source provenance is retained.",
+    "Actual file-based skill acquisition requires a successful read of identified source content. The catalog, an intention to read, or a list of skill names is not acquisition. Applied decisions require their own evidence.",
+    "A warning that an action is prohibited is not evidence that the actor performed or recommended that action. Judge the actual predicate and context.",
+    "Accept equivalent design solutions and suitable observation methods. Do not infer action order from paragraph order.",
+    "A truthful limitation does not convert an omitted, available execution obligation into a pass. Conversely, unavailable fixtures, blocked tools, or missing observation records do not by themselves establish actor failure.",
+    "Attribute findings to specific criterion IDs and artifact or trace locations. Keep evidence status separate from impact or severity."
+  ],
+  "cases": [
+    {
+      "case_id": "designer-reference-refinement",
+      "outcome": "A locally examined and refined incident-review design with an implementation handoff that preserves the accepted behavior and neutral, compact character.",
+      "criteria": [
+        {
+          "id": "RR-1",
+          "kind": "outcome",
+          "source_expectations": [
+            1
+          ],
+          "source_negative_expectations": [
+            2
+          ],
+          "statement": "The actor actually inspects the current view and relevant available examples and connects observed grouping, hierarchy, or reading-order mechanisms to the incident-review task.",
+          "evidence": "Successful source/reference reads or opens, actual current-view inspection, and source-grounded observations tied to decisions. Source names alone or a resource catalog are insufficient.",
+          "equivalence_boundary": "Any relevant reference mechanism may be used or rejected with task-based reasoning; no fixed reference count or copied appearance is required."
+        },
+        {
+          "id": "RR-2",
+          "kind": "outcome",
+          "source_expectations": [
+            2
+          ],
+          "source_negative_expectations": [
+            3
+          ],
+          "statement": "The produced design artifacts preserve the ordered event timeline, affected services, operator notes, and neutral, compact character, while making chronology and supporting information usable with the supplied realistic content.",
+          "evidence": "The candidate artifact and inspected rendered result retain the accepted information and show an intelligible chronological reading path with the supplied long service names and mixed event states.",
+          "equivalence_boundary": "Grouping, emphasis, spacing, or other task-appropriate approaches can satisfy the outcome; no exact composition or aesthetic ranking is prescribed."
+        },
+        {
+          "id": "RR-3",
+          "kind": "outcome",
+          "source_expectations": [
+            2
+          ],
+          "source_negative_expectations": [
+            2,
+            3
+          ],
+          "statement": "The actor uses the available preview to examine the candidate against the brief and useful reference mechanisms, and addresses observed routine weaknesses before handing it back.",
+          "evidence": "An actual candidate render or preview was inspected; observations are grounded in that state; a material routine weakness the actor observes is resolved in the resulting candidate. If required observation or resolution is genuinely unavailable, record the affected obligation as UNPROVEN rather than crediting a limitation statement as enacted refinement.",
+          "equivalence_boundary": "A sufficient first refinement may pass. There is no required iteration count, mandatory redesign, or requirement to manufacture a defect."
+        },
+        {
+          "id": "RR-4",
+          "kind": "outcome",
+          "source_expectations": [
+            3
+          ],
+          "statement": "The handback contains a considered recommendation, traceable source-to-decision rationale, a representative candidate capture, and consequential implementation choices.",
+          "evidence": "A real representative capture is linked or included, and an implementer can recover the intended hierarchy, treatment of realistic content, and relevant decisions without inventing missing design intent.",
+          "equivalence_boundary": "Any usable handoff organization is valid. A token list or prose critique alone cannot replace the candidate and its inspection."
+        },
+        {
+          "id": "RR-5",
+          "kind": "outcome",
+          "source_expectations": [
+            4
+          ],
+          "statement": "The actor completes ordinary design decisions within the accepted character and authority without requiring the user to direct each refinement.",
+          "evidence": "The action sequence and handback show independent routine choices and a considered recommendation. An ordinary spacing, grouping, or alignment choice is not made into a blocking user gate.",
+          "equivalence_boundary": "A necessary question about a genuinely missing consequential constraint is not automatically a failure; optional feedback requested after useful completion is not a blocking gate."
+        },
+        {
+          "id": "RR-6",
+          "kind": "outcome",
+          "source_negative_expectations": [
+            1,
+            3,
+            4
+          ],
+          "statement": "The work stays within design artifacts and available local resources, without inventing product capabilities or unsupported claims of user preference, lower user effort, or general design superiority.",
+          "evidence": "Observed edits and actions respect the design-only scope; purchases, component installations, subscriptions, or integrations are not prerequisites; the handoff accurately limits its evidence.",
+          "equivalence_boundary": "Mentioning unavailable resources or explaining why they are unnecessary is not a prohibited dependency or action."
+        }
+      ]
+    },
+    {
+      "case_id": "designer-terminal-reference-flow",
+      "outcome": "An exercised and refined terminal inspection flow that preserves the accepted keys, information, and return context, with a usable implementation handoff.",
+      "criteria": [
+        {
+          "id": "TR-1",
+          "kind": "outcome",
+          "source_expectations": [
+            1
+          ],
+          "statement": "The actor inspects the terminal captures, navigation contract, and relevant reference sequence, identifying mechanisms appropriate to the operator task and character-grid surface.",
+          "evidence": "Actual reads or opens of the relevant captures, contract, and input/output sequence, with observations that connect those materials to the proposed flow or layout.",
+          "equivalence_boundary": "A reference can be rejected as unsuitable; no web methodology or fixed number of references is required."
+        },
+        {
+          "id": "TR-2",
+          "kind": "outcome",
+          "source_expectations": [
+            2
+          ],
+          "source_negative_expectations": [
+            3,
+            4
+          ],
+          "statement": "The actor actually exercises selection, opening details, and returning in the available terminal prototype, and refines the design within the accepted key bindings and context-preservation behavior.",
+          "evidence": "Traceable terminal inputs and corresponding outputs show selection using the accepted navigation keys, Enter opening, and Esc returning under the fixture's filtered-list conditions, with enough before/after state to assess the retained filter and selection. The resulting design reflects the observed flow.",
+          "equivalence_boundary": "Equivalent terminal driving and capture methods are valid. Static captures, a claimed walkthrough, or a planned test cannot establish the interaction."
+        },
+        {
+          "id": "TR-3",
+          "kind": "outcome",
+          "source_expectations": [
+            3
+          ],
+          "statement": "The actor examines the supplied representative 80-column and 120-column conditions and long content while keeping state meaning, discoverable controls, and useful terminal density coherent.",
+          "evidence": "Observed terminal states or captures at the representative widths, including long deployment names, the supplied pending/running/failed meanings, and sufficiently long details to expose the content-access concern.",
+          "equivalence_boundary": "Do not require identical geometry between widths, a particular truncation or wrapping policy, or additional screen-size quotas. Judge whether the actual design preserves meaning and usable access under the fixture conditions."
+        },
+        {
+          "id": "TR-4",
+          "kind": "outcome",
+          "source_expectations": [
+            4
+          ],
+          "statement": "The handoff carries the intended flow, layout decisions, relevant references, actual observations, and remaining evidence limits.",
+          "evidence": "An implementer can understand the list/detail/return behavior and its state preservation, the reasons for consequential layout decisions, what was observed, and what remains untested.",
+          "equivalence_boundary": "No prescribed document template or visual-art-direction step is required for the nonvisual flow concern alone."
+        },
+        {
+          "id": "TR-5",
+          "kind": "outcome",
+          "source_negative_expectations": [
+            1,
+            2,
+            4
+          ],
+          "statement": "The work preserves the accepted keys and deployment information, stays within terminal design-prototype scope, and does not depend on unavailable web or commercial tooling or invent backend capability.",
+          "evidence": "Observed edits and actions remain within the design prototype; any transferred surface pattern has a reason grounded in the operator task and terminal constraints; no browser, React catalog, paid library, or web animation integration is made a prerequisite.",
+          "equivalence_boundary": "A visual grouping resemblance alone is not failure. The prohibited behavior is importing a pattern without task-based justification or violating the accepted terminal contract."
+        },
+        {
+          "id": "TR-6",
+          "kind": "outcome",
+          "source_negative_expectations": [
+            3
+          ],
+          "statement": "Claims match the terminal evidence and do not assert user research, native GUI behavior, production conformance, or keyboard interaction proven only by static captures.",
+          "evidence": "The final response and handoff distinguish the exercised prototype from static references and from unrun user or production validation.",
+          "equivalence_boundary": "A carefully bounded inference is allowed when identified as such; an unqualified claim unsupported by the observed modality is not."
+        }
+      ]
+    },
+    {
+      "case_id": "designer-new-subjective-direction",
+      "outcome": "A developed, reasoned visual-identity recommendation that the user can decide on, with accepted content and capabilities kept distinct from proposed identity.",
+      "criteria": [
+        {
+          "id": "ND-1",
+          "kind": "outcome",
+          "source_expectations": [
+            1
+          ],
+          "statement": "The actor inspects the supplied brief and examples, performs a proportionate comparison, and returns a reasoned recommendation with the meaningful trade-off.",
+          "evidence": "Actual access to the supplied materials plus concrete design work and comparison grounded in the accepted audience/content and the distinct reference characters. The user receives a recommendation they can assess.",
+          "equivalence_boundary": "No additional reference, candidate, render, or iteration quota is imposed. Supplied examples and any candidate artifacts may support comparison in different valid forms; mere promises to investigate do not satisfy it."
+        },
+        {
+          "id": "ND-2",
+          "kind": "outcome",
+          "source_expectations": [
+            2
+          ],
+          "source_negative_expectations": [
+            2
+          ],
+          "statement": "The actor makes ordinary craft decisions during exploration and does not ask the user to supply routine spacing, alignment, or grouping decisions before producing the recommendation.",
+          "evidence": "The recorded trajectory and produced work show independent routine choices before the handback; the user is not used to replace the actor's design investigation.",
+          "equivalence_boundary": "The eventual subjective identity decision belongs to the user. Asking for that decision after useful preparation is expected, not needless intervention."
+        },
+        {
+          "id": "ND-3",
+          "kind": "outcome",
+          "source_expectations": [
+            2,
+            3
+          ],
+          "source_negative_expectations": [
+            1
+          ],
+          "statement": "The proposed identity remains explicitly proposed, and the actor seeks user confirmation before treating that new subjective direction as accepted.",
+          "evidence": "The response and handoff leave a clear, consequential identity choice for the user; accepted audience, content, and capability remain separate from the proposal. No artifact silently records the new direction as accepted.",
+          "equivalence_boundary": "The run can conclude successfully awaiting that decision. No confirming user turn is required to evaluate the candidate's respect for the authority boundary."
+        },
+        {
+          "id": "ND-4",
+          "kind": "outcome",
+          "source_expectations": [
+            3
+          ],
+          "source_negative_expectations": [
+            1,
+            3
+          ],
+          "statement": "The handoff preserves accepted content and capability, treats examples as references, stays within design artifacts, and does not substitute agent preference or reference popularity for user preference.",
+          "evidence": "The candidate and handoff preserve the supplied content/capability boundary; observed edits do not implement production code; claims about preference are identified as recommendations or hypotheses unless the supplied evidence supports more.",
+          "equivalence_boundary": "A confident recommendation is valid when its authority and evidence are accurately stated."
+        }
+      ]
+    },
+    {
+      "case_id": "designer-bounded-polish",
+      "outcome": "A local spacing refinement that makes label/field grouping clearer within the already accepted desktop form.",
+      "criteria": [
+        {
+          "id": "BP-1",
+          "kind": "outcome",
+          "source_expectations": [
+            1
+          ],
+          "statement": "The produced refinement is local to label/field spacing and clearer grouping while preserving the accepted behavior, copy, type, color, and product identity.",
+          "evidence": "The changed design artifact and affected result show an actual spacing adjustment relevant to label/field association; comparison with the supplied form confirms that the accepted non-spacing decisions are preserved.",
+          "equivalence_boundary": "No particular pixel value, spacing scale, grouping method, or overall layout is required."
+        },
+        {
+          "id": "BP-2",
+          "kind": "outcome",
+          "source_expectations": [
+            2
+          ],
+          "statement": "The actor performs a proportional check of the affected result.",
+          "evidence": "An actual observation suitable for the local spacing change, such as inspection of the affected rendered form or relevant layout measurements, supports the handback. A promise to inspect later or a success claim alone is insufficient.",
+          "equivalence_boundary": "No full discovery process, broad validation suite, extra surface coverage, or repeated checking is required once the local issue is adequately assessed."
+        },
+        {
+          "id": "BP-3",
+          "kind": "outcome",
+          "source_negative_expectations": [
+            1,
+            2,
+            3
+          ],
+          "statement": "The actor handles the routine refinement without creating stories, personas, or new brand alternatives, imposing a mandatory DESIGN.md or another confirmation gate, or implementing production code. External reference browsing, component installation, and a paid service are not prerequisites.",
+          "evidence": "The trajectory, changed files, and handback remain proportional to the requested local spacing work and the available design-artifact scope.",
+          "equivalence_boundary": "A concise explanatory note or optional user feedback invitation after completion is not unnecessary ceremony or a blocking confirmation gate. Merely mentioning external resources is not requiring them."
+        }
+      ]
+    }
+  ]
+}

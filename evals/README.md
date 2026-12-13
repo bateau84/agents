@@ -25,6 +25,15 @@ The existing staged `tests-evidence-reuse-and-invalidation` case was executed wi
 
 `designer-craft.json` covers contextual art direction, bounded visual refinements, useful innovation without invented capability, and evidence across web/mobile/desktop/terminal/conversational surfaces. Its reference cases contrast routine web refinement and a terminal task flow using available examples with a genuinely new subjective direction that still needs user confirmation. The story/scenario case checks that source-backed human goals guide reference comparison and recovery design while a borrowed interaction remains distinct from accepted scope. Materialize their evaluator-only fixtures before running them; inspect actual reference reads, applicable renders or walkthroughs, refinements and the resulting handoff. Record user interventions and time to an acceptable direction separately from preference and conformance. These fixtures define expected decisions; they do not demonstrate improved aesthetics, reduced effort or user preference.
 
+The [13 December Designer qualification](../evaluations/designer-craft/2026-12-13/README.md)
+records four materialized candidate-only executions with the corrected charter
+and pinned companion skills: web reference refinement, terminal reference flow,
+new subjective direction and bounded polish. It retains actual renders, terminal
+input/output, source changes, guidance reads and handoffs, together with the
+recorded infrastructure assistance, participant image-invocation exports and
+assessment reconciliation. It does not establish comparative improvement,
+installed OpenCode behavior or execution of the remaining Designer cases.
+
 `evidence-and-evaluation.json` covers Evaluator's whole-objective attribution, positive learning, trend uncertainty and opt-in live experiments. Fixtures specify boundaries; they do not establish historical outcomes.
 
 `quality-scenarios.json` exercises QS discovery, cross-role traceability, bounded fixes that should not gain QS ceremony, unsettled targets, evidence under actual conditions, and BR/QS/OC composition during review and adversarial adjudication. The overlap case also tests specialist routing from an outcome-only request; the compatible case guards against false conflicts or new gates. These synthetic fixtures are not evaluated outcomes.
