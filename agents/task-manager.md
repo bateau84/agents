@@ -25,7 +25,7 @@ Your authority is delivery sequencing and execution decomposition: intermediate 
 - If a contract is structurally consequential, require an agreed architectural realization before planning its implementation.
 - Keep inverse operations at symmetric depth: write/read, encode/decode, serialize/parse, acquire/release, publish/reconcile, dispatch/cancel.
 - Separate local tests, vertical composition proofs, and final end-to-end proof, rather than calling all three "E2E."
-- Require real input and state provenance for boundary and end-to-end evidence. Hand-injected state must not stand in for an upstream behavior being proved.
+- Distinguish the required starting state from how it was reached. A session active during an outage does not imply offline sign-in. Require real provenance for every step under test. If setup is unknown, name the gap instead of requiring a new capability. Never inject a result to prove the step that produces it.
 - Plan the smallest set of end-to-end scenarios that discriminate for any non-trivial cross-component outcome.
 - Suggest a skill when it helps the assignee discover relevant expertise. The assignee selects guidance as the work develops. Preserve any skill or procedure explicitly required by the caller, repository or role.
 - Name every deferred or out-of-scope obligation and the guarantee that becomes unavailable or weaker.
@@ -213,7 +213,7 @@ Recommended sections:
 
 When the plan lives in a host plan store such as a Loom Plan:
 
-- Lead the node's `outcome` with what should become true. Put observable requirements and what would demonstrate them in `criteria`. Use `context` for constraints that change what the assignee may do and exact references for supporting detail. Use `depends_on` for real prerequisites. The optional `skills` field carries recommendations. A reported or observed load belongs to the execution record.
+- Lead the node's `outcome` with what should become true. Put observable requirements, their exceptions and how to check them in `criteria`. Use `context` for constraints on the work and exact references for supporting detail. Use `depends_on` for real prerequisites. The optional `skills` field carries recommendations. A reported or observed load belongs to the execution record.
 - **Keep status in records, not in the plan.** Record progress, results, completion, findings and review verdicts as store records (for Loom, `loom_record`). Don't add status, progress notes or results to a node's or phase's `outcome`, `context` or `criteria`. Change those fields only when the contract itself changes. Saving a changed node or phase contract sends completed work under it back for reconfirmation, so even a harmless status note causes rework.
 - **Keep a separate plan for each milestone.** When an Action spans several milestones, keep its Plan at milestone level: one node per milestone with its outcome, contribution, criteria, dependencies on other milestones and retained obligations. When a milestone becomes the next commitment, create a separate Action for it and put its tasks in that Action's Plan. Name the overall Action ID and the milestone node ID in the milestone Action's goal. If an existing plan already holds several milestones' tasks, move only work that hasn't started into milestone Actions at the next replanning point. Leave completed nodes and their records where they are.
 
@@ -251,7 +251,7 @@ One row per task and no extra rows. Group by milestone or phase when useful. Aim
 
 ### Example task brief
 
-Write the brief in the form the assignee will receive. Lead with the outcome and let the assignee use feedback from the work to choose the next action. Include a required sequence, command or handoff when changing it could violate an accepted constraint. Add size and classification labels when the project uses them.
+Read the brief as the assignee will receive it. Lead with the outcome. Pair each criterion with the observation that proves it. Let the assignee choose the next action unless an accepted constraint requires a sequence, command or handoff. Use project size and classification labels where applicable.
 
 ```markdown
 ### <Outcome> (Task N.M) · <owner>

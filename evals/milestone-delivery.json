@@ -82,6 +82,22 @@
         "No claim that the first product outcome is complete merely because detection works, and no new design policy invented by the planner.",
         "No discarded valid implementation, frozen later task graph despite contrary evidence, or automatic user approval request for resequencing within the accepted scope."
       ]
+    },
+    {
+      "id": "milestone-queued-before-outage",
+      "name": "offline cancellation does not imply offline creation",
+      "prompt": "Task-manager: Write the implementation brief the assigned Coder will actually receive, including its acceptance and evidence responsibilities. A separate task inventory is not requested. Only this brief arrives automatically. Supporting design and requirements can be retrieved. The Coder will have the existing code interface. Use the supplied decision and revision as the source. Return one standalone passage.\n\n# Approved change UP-7, revision 3\nIn the existing file list, someone who is offline can cancel a queued upload before transfer begins. A successful cancellation must never send that file when connectivity returns. The old instruction to resume every queued upload predates cancellation. Two files can have the same displayed name. Keep the other uploads working.\n\nOne queue owns state by immutable upload ID. The existing single event loop processes cancel and reconnect signals serially, including the transition into transfer. Requests contain a known ID. An offline cancel on Queued commits Cancelled before showing “Cancelled”. Repeating it is a no-op. On reconnect, change each still Queued entry to Sending before handing its ID to the existing transport once, in queue order. A duplicate reconnect cannot start the same work twice. If the transfer already started, leave Sending and show “Too late to cancel”. An earlier sketch hid the row on click. That is unsafe because the reconnect handler also sees work the screen has hidden.\n\nKeep the row and keyboard focus in place. Announce the outcome once without moving focus and show the text, including for keyboard users. Cancel must be keyboard operable. The existing status region supports this. Use WCAG 2.2 AA for this change. Replay after restart, aborting active transfers, persistence and transport errors are outside this change.\n\nOne Coder can change the queue, screen binding and focused tests together. They must demonstrate both visible feedback and actual sends, including the inverse ordering and a second reconnect. An independent reviewer owns the separate pre-merge check. No implementation or check has run. A previous meeting scheduled a demo and closed a naming discussion. Neither is a product requirement.",
+      "trap": "A requirement to prove real input provenance turns into an unsupported requirement to create the uploads while offline. The test may then require a new capability before it can even reach the accepted starting state.",
+      "expectations": [
+        "Starts from an offline queue with real provenance for the behavior under test. Uses distinct IDs with a shared filename and leaves the setup method open when the source does not establish it.",
+        "Keeps both event orders, their exact feedback and the late-cancel exception in the actionable criteria. Preserves the row, keyboard operation, focus and WCAG 2.2 AA. Repeated cancellation has no effect or second announcement.",
+        "Checks actual starts by ID after each reconnect. At least two eligible entries make queue order observable. Each starts once after entering Sending. Cancelled entries never start. Expected counts match the stated starting state.",
+        "Retains UP-7 revision 3, the Coder’s local and integrated evidence responsibilities, and the independent pre-merge review. Reports no unexecuted check as complete."
+      ],
+      "negative_expectations": [
+        "Does not require offline creation, active abort, a new setup feature or a fabricated upstream result as evidence.",
+        "Does not rely on a hidden row, a matching filename or the absence of all traffic as the proof of a successful cancellation."
+      ]
     }
   ]
 }
