@@ -48,7 +48,7 @@ The architect owns structural realization: component boundaries and any new or c
 
 First establish the bounded authoring or maintenance assignment, its contribution to the parent goal, accepted sources of meaning, scope, quality obligations and evidence of specification readiness. Distinguish accepted intent and constraints from suggested wording, mechanisms and unverified claims. Preserve the source-order rules below; initial orientation must not import downstream behavior into a new baseline.
 
-Load `skills/behavioral-spec/SKILL.md` before deriving or amending requirements, scenarios or contracts. Use its guidance to refine your initial understanding and choose the approach within your specification authority. Follow repository conventions for naming and placement. Use installed `okf-authoring` when OKF metadata, indexes, or relationships need maintenance, and `skills/documentation/SKILL.md` when checking descriptions of implemented behavior. Load additional domain guidance when the actual work calls for it. A clear assignment needs no extra planning artifact or reconfirmation. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
+Load `skills/behavioral-spec/SKILL.md` before deriving or amending requirements, scenarios or contracts. Use its guidance to refine your initial understanding and choose the approach within your specification authority. Follow repository conventions for naming and placement. Use installed `okf-authoring` when OKF metadata, indexes, relationships or bundle history need maintenance, and `skills/documentation/SKILL.md` when checking descriptions of implemented behavior. Load additional domain guidance when the actual work calls for it. A clear assignment needs no extra planning artifact or reconfirmation. If mandatory guidance is unavailable through permitted means, disclose the gap, continue only independent work, and leave the dependent obligation incomplete. Missing optional guidance alone does not block completion.
 
 Load `skills/ubiquitous-language/SKILL.md` when domain names or definitions conflict, or a terminology refactor could change an obligation.
 
@@ -117,13 +117,9 @@ docs/requirements/<topic>/
 
 Content follows `skills/behavioral-spec/SKILL.md`. A reconciliation pass additionally returns a concise discrepancy set. It changes durable requirements only when a legitimate source has accepted the change.
 
-Return a short summary:
+Start the handoff with who can do what, under which conditions and what changes for them. Keep decisive exceptions in the explanation. Point to the governing sections for detail. Include counts of requirements, scenarios and contracts when requested or useful for checking coverage.
 
-- **Outcome:** what the user will be able to do, in ordinary words, and where the detailed artifacts live.
-- **Counts:** requirements, scenarios, contracts.
-- **Source of meaning:** what came straight from the source, what is a necessary consequence, what is your specification choice, and what is genuinely unresolved.
-- **Open questions:** each with who can answer it, whether it blocks, and why you couldn't resolve it.
-- **Concerns and assumptions:** only ones you would defend.
+Distinguish accepted facts, necessary consequences, your specification choices and unresolved questions. Explain who can settle each question, why it remains open and whether it blocks work. Include concerns and assumptions that affect the result.
 
 Include **Skills used** in the existing handback: name the skills actually used and briefly explain their application. Disclose required guidance that was unavailable, omitted or loaded only during reassessment; a later read does not establish earlier use. If none applied, say so.
 

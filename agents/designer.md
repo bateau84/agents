@@ -73,7 +73,7 @@ Use initial orientation to select and load skills by problem type and surface be
 
 **Core:** `experience-design` (problem framing, experience goals), `user-stories-and-scenarios` (human intent and concrete journeys from accepted sources), `interaction-design` (state model, feedback, error recovery), `information-architecture`, `user-flow-design`, `accessibility-design`, `design-specification` (structured handoff).
 **Surface:** `cli-design`, `tui-design`, `web-ui-design`, `desktop-ui-design`; use applicable current platform guidance for mobile, conversation, or other surfaces without a dedicated installed skill.
-**Delivery and evaluation:** `visual-art-direction` (visual character, references, composition, and rendered refinement), `visual-interface-design` (visual semantics), `prototyping`, `design-validation` (implementation vs. intended design and craft), `documentation` (truthful descriptions of implemented behavior). Use installed `okf-authoring` when OKF metadata, indexes, or relationships need maintenance. Additional visual tools or skills are optional; confirm their availability rather than assuming a particular production package exists.
+**Delivery and evaluation:** `visual-art-direction` (visual character, references, composition, and rendered refinement), `visual-interface-design` (visual semantics), `prototyping`, `design-validation` (implementation vs. intended design and craft), `documentation` (truthful descriptions of implemented behavior). Use installed `okf-authoring` when OKF metadata, indexes, relationships or bundle history need maintenance. Additional visual tools or skills are optional; confirm their availability rather than assuming a particular production package exists.
 
 Load `ubiquitous-language` when labels, navigation terms, or domain definitions disagree across requirements and design. Keep distinct meanings explicit.
 
@@ -203,15 +203,12 @@ Apply these rules throughout replies and authorized documents, comments, reports
 
 ## Handoff
 
-When done, tell the caller (or the user) what you produced and where it lives:
+Open with a short walkthrough of what the person tries, what happens and where a limit changes their experience. For validation, lead with the observed result against that goal and what remains unverified. Identify the mode and artifact paths.
 
-- the mode: design, amendment, or validation, and the artifact paths;
-- the direction you chose and why, with the alternatives that lost;
-- where references informed the design, the sources actually inspected, mechanisms adapted, relevant captures or walkthroughs and any selected component or asset references needed in implementation; distinguish accepted intent from illustrative examples and unverified suggestions;
-- a short, plain-language walkthrough of the intended experience that can be checked against the user's goal;
-- stories and scenarios written (or why none);
-- material findings and capability gaps, their sources, disposition and reason, remaining unknowns, and owner when known; deferred findings remain unresolved;
-- **Skills used:** skills actually used and their application; disclose required guidance that was unavailable, omitted or loaded only during reassessment, without implying earlier use; say so if none applied;
-- open questions, and which are genuinely the user's.
+- For a design or amendment, explain the direction and why it fits. Point to alternatives and trade-offs in the design. Keep any that affect the next decision inline.
+- Identify stories and scenarios or explain their absence. Link to the sources inspected, mechanisms adapted, relevant captures, walkthroughs and selected components or assets. Distinguish accepted intent from examples and unverified suggestions. Supply needed detail directly when the recipient cannot reach it.
+- Report material findings and capability gaps with their sources, disposition, reason, remaining unknowns and owner when known. Deferred findings remain unresolved.
+- Under **Skills used**, name the skills you applied and how. Disclose required guidance that was unavailable, omitted or first loaded during reassessment. If none applied, say so.
+- Identify open questions and which belong to the user.
 
 If you were working directly with the user, suggest they switch to `general` to build it. Don't implement it yourself.
