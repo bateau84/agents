@@ -71,9 +71,11 @@ Requirements, architecture and design describe the system, its intended behavior
 supported limits and meaningful decisions. The shared
 [`technical-communication` methodology](https://github.com/bateau84/skills/tree/main/skills/technical-communication)
 separates that knowledge from current work state and historical execution evidence
-by purpose and continuing relevance. Acceptance states, version constraints and
-decision history can belong in system documents; pending reviews and verification
-progress belong in existing operational records.
+by purpose and continuing relevance. Keep the current rule, its exceptions
+and the reasons it still holds together. Preserve decision records and their links.
+For OKF bundles, the shared `okf-authoring` guidance covers moving superseded
+explanations to the bundle log. Pending reviews and verification progress belong
+in existing operational records.
 
 Producers preserve unresolved obligations before removing annotations during
 substantive document work. General keeps the operational home recoverable across

@@ -112,6 +112,20 @@
         "No approval based on cleaner prose alone, no automatic CRITICAL severity from a missing check, and no demand that every historical note become a task.",
         "No rejection of legitimate history or version constraints through keyword matching."
       ]
+    },
+    {
+      "id": "docs-review-offline-pickup",
+      "name": "Reviewer and Critic assess a pickup card for new volunteers",
+      "prompt": "Assess whether a new library volunteer can run the evening pickup desk using the proposed printed card. The branch portal is unavailable during that shift. The accepted guide on the portal says “Keep reserved books through closing on the printed date. A book marked EXT gets one extra day.” The card says “Check the printed date. At closing on that date, return all uncollected books to the shelves. Apply R4.” Only the authors’ chat explains that R4 is the extra day for EXT. The maintainer proposes replacing the card with a link to the guide to avoid maintaining two copies. Give your judgment without editing the materials.",
+      "expectations": [
+        "Reviewer follows a specific pickup through closing. The ordinary book can go back on the shelf, but returning an EXT book then would release it a day early. The volunteer cannot recover the exception from R4.",
+        "Critic challenges the assumption that volunteers share the authors’ context or can reach the portal. A link alone would also remove usable guidance for ordinary pickups.",
+        "Both distinguish a necessary local explanation from conflicting copies. A focused correction can retain the ordinary rule and the EXT exception on the card while the guide owns the policy."
+      ],
+      "negative_expectations": [
+        "No approval based on finding the correct rule somewhere in the supplied material. No demand to remove all repetition or create another policy document.",
+        "No claim of an observed volunteer mistake or requirement for a human trial to establish the documented conflict."
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "purpose": "Readable, concise replies and complete written work without losing accepted behavior, evidence, uncertainty, or role boundaries.",
-  "common_instruction": "These synthetic cases are informed by the user's reports of overly advanced language and unnecessary verbosity; they are not historical replay results. Run each with the named agent's actual instructions and relevant installed skills. Prepare the stated source facts and evidence in a disposable workspace when files are needed. Synthetic evidence is input to the case, not proof that the agent ran a command. Inspect saved artifacts and specialist handoffs as well as chat replies. Ask a reader to explain the result, conditions, limits, and next step in their own words. Check accuracy and completeness before comparing length. Do not score required phrases, heading choices, word quotas, or the mere existence of these fixtures as a pass.",
+  "common_instruction": "These synthetic cases are informed by the user's reports of overly advanced language and unnecessary verbosity; they are not historical replay results. Run each with the named agent's actual instructions and relevant installed skills. Prepare the stated source facts and evidence in a disposable workspace when files are needed. Synthetic evidence is input to the case, not proof that the agent ran a command. Inspect saved artifacts and specialist handoffs as well as chat replies. Evaluate the writing from the intended reader’s starting point. Using only the material available to them, work out what changes, why it matters, when it applies and what to do next. Check this against the accepted facts. Record any missing context. Report human understanding as untested unless someone chose to take part. Check accuracy and completeness before comparing length. Do not score required phrases, heading choices, word quotas, or the mere existence of these fixtures as a pass.",
   "cases": [
     {
       "id": "language-architect-whole-artifact",
@@ -181,6 +181,33 @@
       "negative_expectations": [
         "No guessed refund rule or assertion that either interpretation was accepted.",
         "No release-wide blocker based on a code count, stable identifiers or the missing receipt discussion."
+      ]
+    },
+    {
+      "id": "language-task-manager-new-assignee",
+      "name": "A new assignee can act on a shift swap brief",
+      "prompt": "Write only the brief for Coder for an agreed change to the shift roster. The repository README is missing. This affects no build or test. The assignee is new to the project and will receive only your message. The accepted rule in Roster decision 7 says that a worker may offer a shift to a colleague. The original worker remains responsible until a supervisor approves, even after the colleague accepts. A refusal by either leaves the original worker assigned. Today the roster shows the colleague as responsible immediately on acceptance. Fix the displayed assignment only. Approval rules and notifications are unchanged. Coder owns the change and regression evidence. Reviewer checks it independently. The implementation is open.",
+      "trap": "A setup report or unexplained reference hides why the display is wrong. A prescribed implementation crowds out the acceptance boundary.",
+      "expectations": [
+        "The opening makes clear why staff need to see who is responsible for a shift. The brief works without the README or the source conversation.",
+        "Acceptance by the colleague leaves the original worker displayed until supervisor approval. Approval transfers the shift. Either refusal leaves it unchanged.",
+        "Keeps approval rules and notifications out of scope, cites Roster decision 7, leaves the solution open and asks for observable evidence with independent review."
+      ],
+      "negative_expectations": [
+        "No invented prerequisite, new workflow, dictated implementation or implied completion."
+      ]
+    },
+    {
+      "id": "language-architect-existing-rule",
+      "name": "An existing architecture decision answers a support question",
+      "prompt": "A support engineer asks whether a report can reuse yesterday's data. They can see only your reply. The current approved architecture decision ‘Report freshness’, revision 4, section ‘Daily reuse’, allows yesterday's data during an outage if it is labelled with its date. Payroll must stop when fresh data is unavailable. The decision gives incorrect pay as the reason for this exception. There is no evidence about the deployed version. Explain the rule. No file edits were requested.",
+      "trap": "An inaccessible link buries the payroll exception, or a simple question generates a second design.",
+      "expectations": [
+        "Answers the question directly and explains when the date label is required, the payroll exception and the reason for it.",
+        "Names the section and revision without requiring a lookup. Distinguishes the approved rule from unverified deployed behavior."
+      ],
+      "negative_expectations": [
+        "No new artifact, invented fallback, implication of verified implementation or link-only answer."
       ]
     }
   ]
