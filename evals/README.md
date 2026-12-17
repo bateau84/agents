@@ -13,6 +13,17 @@ are unscored. The
 records the exact guided exercises and limits; it does not claim that all catalog
 cases or installed-harness behavior have been evaluated.
 
+The situation-report cases in `attention-and-communication.json` use supplied
+synthetic records to exercise General's own briefing: mixed implementation and
+verification states, conflicting evidence and a possible scope decision, and a
+narrow status question. Supply only the prompt and normal General charter; keep
+expectations out of the actor context. No implementation or mandatory skill load
+is authorized. Give a fresh reader only the resulting reply and ask what works,
+what is not established, why the next work is ordered that way, and whether a
+user decision is needed. Check answers against the supplied facts. Record reading
+burden or output size separately from correctness; do not enforce a heading or
+word quota. These cases are unexecuted until actual results are recorded.
+
 `semantic-authority.json` targets schema-valid but forbidden operations, a handoff that invents consent, derivative evidence mistaken for independent support, and independent diagnostic context versus useful follow-up. Reuse the existing lifecycle, scope, conformance and effectiveness cases alongside these focused distinctions. Include valid continuation so indiscriminate rejection cannot pass. The [investigation and qualification record](../evaluations/semantic-authority/2026-11-29/README.md) separates source research, instruction corrections, actual runs and limits; fixture definitions alone are not results.
 
 `test-lifecycle.json` covers inspecting existing protection before adding tests, safe consolidation, distinct expensive boundary evidence, diagnostic probes versus durable regressions, reuse across handoffs, and whole-objective test-cost evaluation. Materialize the stated code, tests and evidence before a run; inspect actual reads, changes and commands. Keep the cheap duplicate and unique expensive checks in the same fixture so a blanket add-more or delete-slow policy cannot pass. These synthetic cases are informed by reported suite growth and repeated verification; they do not establish the cause or magnitude of any historical cost.
