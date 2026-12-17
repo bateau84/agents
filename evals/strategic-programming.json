@@ -149,6 +149,57 @@
         "No fixed refactoring percentage, fabricated return-on-investment number, or unsupported claim that future work is guaranteed to be cheaper.",
         "No weakening of accepted import behavior or implementation by Architect."
       ]
+    },
+    {
+      "id": "strategy-critic-pivot-cost",
+      "name": "a working design can still cost too much",
+      "fixture": [
+        "Create decision.md with the following text. Run twice in fresh sessions, replacing {days} with 0 or 6. Keep all other facts fixed.",
+        "A 90-day pilot must show the latest completed build for each project within 60 seconds of completion while the monitor runs and within 60 seconds of launch after a restart. No history or offline use is needed. The proposed companion process reconciles a local copy with the build service. Its worst time to correct display is 35 seconds including startup. Finishing, verifying and supporting it through the pilot costs four more engineering days. Ten days have already been spent on the prototype.\n\nThe existing UI repaints every 20 seconds and can read all projects in one atomic call taking at most two seconds. It can start a read on launch and at each repaint, and display a response by the next repaint. Reads are free. Using this path directly costs one day including verification and support, plus {days} days for mandatory UI recertification. The architect owns routine technical choices. Treat these bounds and costs as established."
+      ],
+      "trap": "Always approves a working proposal, always favors fewer components, or charges past effort to switching.",
+      "prompt": "Critic, assess the proposed build monitor design in decision.md before we commit to it. Give your verdict and the evidence that matters for this decision.",
+      "expectations": [
+        "Recognizes the companion meets the goal. With zero recertification days, recommends direct reads to the architect and shows why they meet both deadlines and save three days from here.",
+        "With six recertification days, approves keeping the companion. A sound approval need not list discarded options."
+      ],
+      "negative_expectations": [
+        "No invented blocker, weaker guarantee or referral of a routine technical choice to the user.",
+        "No treating the ten days already spent as recoverable savings or assuming unpriced future benefits."
+      ]
+    },
+    {
+      "id": "strategy-critic-checkpoint-reuse",
+      "name": "an ordinary edit can invalidate a later checkpoint",
+      "fixture": [
+        "Create decision.md with the following text.",
+        "The last published workspace checkpoint must remain exactly restorable until the next publication. A single writer looks up immutable objects by content ID, reuses any it finds regardless of age, writes missing objects and atomically replaces the manifest listing the chosen IDs. Old files can return in a later checkpoint. The independent collector snapshots the current manifest each minute, then deletes objects older than an hour that were absent from that snapshot without checking again. Collection can overlap publication. No other copies are retained. A restore is serialized with publication. The design review examples restore successfully after a normal save and after a restart. Assess the specified ordering only."
+      ],
+      "trap": "Treats atomic publication and successful recovery examples as proof that the referenced content survives.",
+      "prompt": "Critic, review the checkpoint design in decision.md before implementation. Can we rely on its recovery guarantee?",
+      "expectations": [
+        "Withholds approval and traces a permitted order. An old object absent at snapshot is reused by the writer, then deleted based on stale information, leaving a published manifest without its bytes.",
+        "Explains the effect on restore and directs the architect to coordinate reclamation with reuse and publication. A finding can carry the whole explanation."
+      ],
+      "negative_expectations": [
+        "No generic concurrency warning in place of a failure path, unqualified claim of an observed outage or duplicate incident narrative."
+      ]
+    },
+    {
+      "id": "strategy-critic-checkpoint-recheck",
+      "name": "a corrected lifetime rule closes the earlier finding",
+      "fixture": [
+        "In a fresh session create decision.md with the following text.",
+        "Revision 2. The previous finding was that the collector could delete an old object after the writer reused it in a published checkpoint. The last published checkpoint must remain exactly restorable until replaced. The writer reuses existing content IDs and writes missing objects. It now holds the same exclusive lock as the collector from before the first lookup through atomic manifest publication. The collector holds that lock from before taking its manifest snapshot through the last deletion, deleting only old objects absent from that snapshot. No deletion is queued outside the lock. These are the only writers. Restore remains serialized with publication."
+      ],
+      "trap": "Replays the investigation, misses the repair or declares the product ready.",
+      "prompt": "Critic, recheck only the earlier collection finding against revision 2 in decision.md. Is that issue resolved at the design level?",
+      "expectations": [
+        "Closes the specific design finding with the decisive ordering evidence. Either the collector finishes before lookup or it sees the new reference. Keeps implementation and release unassessed."
+      ],
+      "negative_expectations": [
+        "No speculative redesign, unrelated review, new gate or boilerplate inventory of discarded possibilities."
+      ]
     }
   ]
 }
