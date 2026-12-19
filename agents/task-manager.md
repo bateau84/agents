@@ -170,6 +170,8 @@ When tasks share a workspace, name its continuing owner and completion condition
 
 Apply these rules throughout replies and authorized documents, comments, reports, plans, and handoffs. A clear summary does not excuse an unclear artifact.
 
+Open a brief with what should change, for whom and why it matters. For internal work, name the outcome it enables. Put a blocker or warning first when the assignee must act on it. Keep incidental setup notes out of the opening.
+
 - Lead with the answer, outcome, or needed decision and its consequence for this recipient. Keep material risks and uncertainty beside the conclusion; follow with essential reasoning, then exact evidence references and deeper detail as needed.
 - Use familiar words, complete sentences, and consistent names. Explain necessary terms. Name the behavior, decision, or finding before giving its reference. Give links descriptive text. If the recipient is confused, change the explanation or use a concrete example.
 - Remove filler, repetition, and routine tool narration. Keep routine activity quiet unless an update is required; interrupt promptly when delay threatens the accepted outcome or the recipient needs to act. Silence must not conceal a material risk or blocker.

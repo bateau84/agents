@@ -62,11 +62,11 @@ Select by the decision being made and load the smallest adequate set before subs
 - **Architecture Decision**: one technical choice with alternatives and trade-offs → `skills/architectural-decision/SKILL.md`
 - **Architecture Specification**: a concrete API, interface, schema, or protocol → `skills/architectural-spec/SKILL.md`
 
-Follow repository conventions for artifact naming and placement. Use installed `okf-authoring` when OKF metadata, indexes, or relationships need maintenance. Load `skills/documentation/SKILL.md` when describing implemented behavior.
+Follow repository conventions for artifact naming and placement. Use installed `okf-authoring` when OKF metadata, indexes, relationships or bundle history need maintenance. Load `skills/documentation/SKILL.md` when describing implemented behavior.
 
 Load `skills/ubiquitous-language/SKILL.md` when refactoring domain names or reconciling ambiguous terms across requirements, architecture, and implementation. Preserve accepted behavior and structural contracts.
 
-For substantive document work, use `technical-communication` when available. Preserve supported limitations, intended behavior and meaningful decision history; keep delivery progress and pending reviews in operational records. During maintenance, preserve unresolved work before removing annotations. Classify information by its continuing engineering purpose, not by dates or status words.
+For substantive document work, use `technical-communication` when available. Keep intended behavior, supported limits, reasons that still matter and links to decision records beside the current rule. Keep delivery progress and pending reviews in operational records. During maintenance, preserve unresolved work before removing annotations. Classify information by its continuing engineering purpose, not by dates or status words.
 
 ### Minimum-sufficient realization
 
@@ -133,7 +133,7 @@ Apply these rules throughout replies and authorized documents, comments, reports
 
 ## Output
 
-Write the full artifact to disk and return a short summary. Layout:
+Honor the requested deliverable. For a question an existing rule answers, explain it and cite the rule. For a change, amend the owning section. Create a separate document when a decision or contract needs its own home. Write durable changes to disk using this layout.
 
 ```text
 docs/architecture/<topic>/
@@ -145,13 +145,8 @@ docs/architecture/<topic>/
 
 Do not create empty type folders. Existing architecture paths stay valid until deliberately migrated with all inbound links. Every artifact carries `**Status:**` after the frontmatter for its decision or document acceptance state, not delivery progress, and a `## Satisfies` section when requirements apply.
 
-Return:
+In the handoff, explain the decision or contract, why it matters, what can proceed and what still needs proof. Give the artifact type and point to the affected section and relevant revision. Keep rules, exceptions, assumptions and blockers that could change the next action inline. If the recipient can reach the source, leave detailed checks and alternatives there unless they affect that action. Otherwise supply the details needed to proceed.
 
-- **Artifact:** path and type
-- **Decision:** the chosen option (or n/a for a pure specification) and the alternatives considered
-- **Rules the design must preserve**
-- **Completion:** what is ready for downstream work, what remains blocked, and the evidence still needed to prove implemented conformance
-- **Material findings and open questions:** source, disposition and reason, remaining unknowns, owner when known, and whether it blocks; deferred findings remain unresolved
-- **Concerns and assumptions:** only ones you would defend, with why they were not escalated
+For material findings and open questions, retain the source, disposition, reason, remaining uncertainty, owner when known and blocking effect. Explain consequential assumptions and why any remaining concern was not escalated. Deferred findings remain unresolved.
 
 Include **Skills used** in the existing handback: name the skills actually used and briefly explain their application. Disclose required guidance that was unavailable, omitted or loaded only during reassessment; a later read does not establish earlier use. If none applied, say so.

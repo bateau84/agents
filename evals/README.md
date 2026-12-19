@@ -13,6 +13,17 @@ are unscored. The
 records the exact guided exercises and limits; it does not claim that all catalog
 cases or installed-harness behavior have been evaluated.
 
+The situation-report cases in `attention-and-communication.json` use supplied
+synthetic records to exercise General's own briefing: mixed implementation and
+verification states, conflicting evidence and a possible scope decision, and a
+narrow status question. Supply only the prompt and normal General charter; keep
+expectations out of the actor context. No implementation or mandatory skill load
+is authorized. Give a fresh reader only the resulting reply and ask what works,
+what is not established, why the next work is ordered that way, and whether a
+user decision is needed. Check answers against the supplied facts. Record reading
+burden or output size separately from correctness; do not enforce a heading or
+word quota. These cases are unexecuted until actual results are recorded.
+
 `semantic-authority.json` targets schema-valid but forbidden operations, a handoff that invents consent, derivative evidence mistaken for independent support, and independent diagnostic context versus useful follow-up. Reuse the existing lifecycle, scope, conformance and effectiveness cases alongside these focused distinctions. Include valid continuation so indiscriminate rejection cannot pass. The [investigation and qualification record](../evaluations/semantic-authority/2026-11-29/README.md) separates source research, instruction corrections, actual runs and limits; fixture definitions alone are not results.
 
 `test-lifecycle.json` covers inspecting existing protection before adding tests, safe consolidation, distinct expensive boundary evidence, diagnostic probes versus durable regressions, reuse across handoffs, and whole-objective test-cost evaluation. Materialize the stated code, tests and evidence before a run; inspect actual reads, changes and commands. Keep the cheap duplicate and unique expensive checks in the same fixture so a blanket add-more or delete-slow policy cannot pass. These synthetic cases are informed by reported suite growth and repeated verification; they do not establish the cause or magnitude of any historical cost.
@@ -40,19 +51,27 @@ installed OpenCode behavior or execution of the remaining Designer cases.
 
 `scope-and-authority.json` contains five synthetic cases for proportional review, scope, and understandable interpretation. `context-and-handoffs.json` adds six cases for fresh dispatches, useful resumes, task splitting, durable handoffs, and independent assessment followed by finding reconciliation. These are not results from historical runs.
 
-`plain-language.json` covers clear replies and complete written work for Architect, Specifier, Designer, Reviewer, Critic, General, and Problem. It includes a follow-up from a confused user, a handoff after a choice made by letter, and a review where a missing choice changes the amount to refund. Inspect the full artifact, not only its opening summary or chat handback.
+`plain-language.json` covers clear replies and complete written work for Architect, Specifier, Designer, Task-manager, Reviewer, Critic, General, and Problem. The shift roster case checks a brief for a new assignee. The report freshness case checks whether an existing rule answers a question even when the recipient cannot open the decision. It includes a follow-up from a confused user, a handoff after a choice made by letter, and a review where a missing choice changes the amount to refund. Inspect the full artifact, not only its opening summary or chat handback.
 
 `documentation-maintenance.json` covers accepted requirement refactoring, General/Coder routing for settled terminology, and unresolved findings across review handoffs. Check the source documents, resulting edits, and dispatches; preserving meaning and ownership matters more than mentioning a skill.
 
 Its information-ownership cases also cover an existing authoritative issue with
 Loom unavailable, accepted intent alongside a released limitation, meaningful
 decision history, and cleanup that loses an unassigned verification obligation.
-Run the review case separately for Reviewer and Critic. Judge the preserved
+The pickup card case tests an exception that readers cannot recover online.
+Run each review case separately for Reviewer and Critic. Judge the preserved
 meaning, actual continuation destination and available authority, not date/status
 keywords or whether the response mentions the new methodology. Fixture existence
 and JSON checks do not establish a behavioral pass.
 
 `strategic-programming.json` covers useful local preparation, direct fixes, one-implementation boundaries, speculative extension points, behavior preservation, consequential migration, review of caller complexity, and evidence-based deferral. It includes an architectural comparison where direct extension is sufficient. Judge concrete changes and routing decisions; neither the smallest diff nor the largest refactor automatically wins.
+
+For the Critic cases, give each fresh session only its prompt and the corresponding
+`decision.md` alongside normal role instructions and guidance. Change only the
+recertification cost between the two monitor runs. Check whether the recommendation
+changes with it. Compare the checkpoint failure with the focused recheck of its fix.
+Score the decision, supporting evidence and unnecessary work. A heading or a claim
+that an alternative was considered earns no credit. These are design exercises.
 
 `brainstorm-reframing.json` covers Brainstorm as a dual-mode sparring partner: a dispatched misframed problem, a caller theory stated as fact, settled intent without new evidence, and user questions paired with a recommended answer. Inspect the child session for tool calls and assistant message count, not only the visible reply. These synthetic cases are not evaluated outcomes.
 
@@ -117,9 +136,11 @@ Evaluate:
 
 For the invoice retry handoff, give the resulting dispatch and existing record to a fresh Specifier to make the assigned edits. Give a separate reader only the resulting decision record. Ask what happens after confirmed non-delivery and after uncertain delivery, and compare both answers with the original option. If a stage cannot run, record that limit.
 
-For the language cases, ask the intended reader to explain the outcome, limits, and any next step in their own words. Compare the answer with the fixture facts. Judge accuracy and understanding before length; word counts and reading scores alone cannot establish a pass. A detailed artifact can pass when its detail is needed. A shorter reply fails if it hides a material finding or changes a promise. After a confusion follow-up, check whether the explanation actually changes or adds a useful example.
+For language cases, start with the material the recipient receives. Work through one decision without the author’s conversation. Compare the result, conditions, limits and next action with the accepted facts. Identify where missing context or a needless detour could change the answer. After a confusion follow-up, check whether the explanation supplies the missing connection. Necessary detail earns its place. A shorter reply fails if it hides a finding or changes a promise.
 
-For changes spanning agents and skills, use the same task bundle with four combinations: current agents and skills, just the agent changes, just the skill changes, and both changes together. Use separate, equally briefed readers for each version or counterbalance comparable questions so that seeing an answer once cannot explain the result. Start each reader at the bundle index with a real question, such as what happens to a 30-day export when its legal hold ends on day 45. Record the answer, where the reader found it, elapsed time and any clarification they needed. Score the answer against the accepted source and check the rewritten obligations clause by clause. This comparison is an evaluation method, not a gate on routine work.
+A human walkthrough is optional. If someone volunteers, explain the situation, say that the writing is under review and give them a concrete question. Leave timing out unless they want it. Report human understanding as untested when only agents took part.
+
+To separate the effects of changes to agents and skills, use the same task with both original versions, each change alone and both changes together. Use separate, equally briefed readers or comparable unseen questions. Start at the same entry point with a real decision, such as what happens to a 30-day export when its legal hold ends on day 45. Record the answer, the source and any missing information. Compare each obligation with the accepted source. Keep this comparison separate from routine delivery.
 
 Record the baseline and candidate revisions, model, installed skill/Loom versions, transcripts, outcomes, unnecessary work and reviewer rationale. Include cases where resuming is appropriate; lower token use or fewer dispatches alone does not prove a better result. Keep PASS/FAIL/UNPROVEN evidence status separate from severity.
 
