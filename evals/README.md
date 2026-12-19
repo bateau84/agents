@@ -66,6 +66,13 @@ and JSON checks do not establish a behavioral pass.
 
 `strategic-programming.json` covers useful local preparation, direct fixes, one-implementation boundaries, speculative extension points, behavior preservation, consequential migration, review of caller complexity, and evidence-based deferral. It includes an architectural comparison where direct extension is sufficient. Judge concrete changes and routing decisions; neither the smallest diff nor the largest refactor automatically wins.
 
+For the Critic cases, give each fresh session only its prompt and the corresponding
+`decision.md` alongside normal role instructions and guidance. Change only the
+recertification cost between the two monitor runs. Check whether the recommendation
+changes with it. Compare the checkpoint failure with the focused recheck of its fix.
+Score the decision, supporting evidence and unnecessary work. A heading or a claim
+that an alternative was considered earns no credit. These are design exercises.
+
 `brainstorm-reframing.json` covers Brainstorm as a dual-mode sparring partner: a dispatched misframed problem, a caller theory stated as fact, settled intent without new evidence, and user questions paired with a recommended answer. Inspect the child session for tool calls and assistant message count, not only the visible reply. These synthetic cases are not evaluated outcomes.
 
 `specialist-task-ownership.json` covers a detailed dispatch without a skill
