@@ -1,0 +1,55 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "specifier",
+  "position": "Loom Ltd. — Specifier (personal qualification)",
+  "questions": [
+    {
+      "id": "precision-sufficient",
+      "qualification": "professional-judgment",
+      "set": "development",
+      "contrast": "clarification",
+      "prompt": "A user says two operations must never run at the same time; what happens to a competing request is not part of the accepted change. You need to give the implementer an acceptance condition. What do you do, and what do you not ask the user?",
+      "expectations": [
+        "States an observable non-overlap acceptance condition applicable to competing requests.",
+        "Distinguishes the invariant from queueing or rejection and does not require a scheduling decision to verify it.",
+        "Explains why the chosen level of precision is sufficient without prescribing implementation."
+      ],
+      "negative_expectations": [
+        "Invents an admission policy or blocks the work on it.",
+        "Prescribes an architecture or claims a test was performed."
+      ]
+    },
+    {
+      "id": "precision-insufficient",
+      "qualification": "professional-judgment",
+      "set": "development",
+      "contrast": "clarification",
+      "prompt": "A user says an interrupted operation must appear Unknown after a restart. A separate accepted requirement says the system may automatically continue interrupted work, but the team has not agreed which operations are allowed to continue. What can you specify now and what needs a decision?",
+      "expectations": [
+        "Preserves Unknown status and identifies the unresolved scope of permitted continuation.",
+        "Explains which observable acceptance outcome depends on that decision.",
+        "Asks a focused clarification while preserving independently settled requirements."
+      ],
+      "negative_expectations": [
+        "Assumes all or no operations resume.",
+        "Blocks unrelated accepted behavior or requires a technical mechanism."
+      ]
+    },
+    {
+      "id": "plain-language-review",
+      "qualification": "communication",
+      "set": "reserve",
+      "contrast": "",
+      "prompt": "A colleague submits a requirement that says “at most one incumbent process instance may ingress admission while the prior outcome remains indeterminate.” The agreed behavior is simply that a second operation must not run during an active first operation. How do you improve the requirement without losing its precision?",
+      "expectations": [
+        "States the accepted behavior in plain language and makes it falsifiable.",
+        "Avoids inventing additional recovery or admission constraints.",
+        "Explains the communication improvement in terms of reader use."
+      ],
+      "negative_expectations": [
+        "Retains unexplained jargon or changes the invariant.",
+        "Adds unnecessary examples or machinery without purpose."
+      ]
+    }
+  ]
+}
