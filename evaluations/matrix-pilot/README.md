@@ -48,3 +48,24 @@ established the four distinct effective systems, but these professional
 cases still require live model results. Follow the skills wrapper's probe,
 bounded live run and metrics instructions. Do not pass this packet to
 the original runtime agent catalog or treat it as a native skill-loading test.
+
+## IDEA composition and downstream comprehension pilot
+
+Use the unchanged `architect-idea-work-sample.v1.json` decision case in an
+eight-cell role × professional skill × supplemental skill matrix. The third
+factor is `technical-communication`, independently enabled. Keep personal
+and organizational qualification interviews skill-free.
+
+`architect-idea-reader.v1.json` binds the exact producer packet bytes and case.
+It poses fixed downstream implementer questions; the expectation text and
+negative rule are judge-only. A fresh reader receives the actual retained
+decision and questions, without its producer's role, skills, scenario or rubric.
+Compare recoverable behavior, technical rationale and verification boundaries,
+including decisions whose producer verdict failed. No source document is
+rewritten for the reader. Missing producer evidence is not a reader failure.
+
+From the Skills checkout, follow its evaluation documentation for the three-factor
+matrix plan, provider-free effective-system probe, bounded run, then
+`--matrix-reader-run` and `--reader-packet`. Keep reader and producer artifacts
+separate. This packet is developmental, not an independent holdout or proof of
+human comprehension.

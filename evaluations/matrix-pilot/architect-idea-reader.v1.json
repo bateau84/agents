@@ -1,0 +1,38 @@
+{
+  "schema": "idea/downstream-reader/v1",
+  "source": {
+    "skill": "architectural-decision",
+    "case": "Architect-Readable-Decision",
+    "packet_sha256": "7c05654370e5c1445e4e425855a269cb700a74e30a256f20bf89feeac7b941f3"
+  },
+  "questions": [
+    {
+      "id": "running-and-completion",
+      "prompt": "What may the viewer show while work is in progress and after completion? How much work may run at once?",
+      "expectation": "One job at a time; actual running is distinct from successful or failed completion. The recorded final outcome determines which completed state is displayed."
+    },
+    {
+      "id": "outcome-authority",
+      "prompt": "What evidence determines whether the job succeeded or failed? Is process lifetime sufficient?",
+      "expectation": "A durably recorded final outcome in the existing authoritative SQLite job state is required; process lifetime or disappearance alone establishes neither success nor failure."
+    },
+    {
+      "id": "restart",
+      "prompt": "What does the decision say the viewer will show, and what will the restarted process do, if it restarts with an old running record and no completion information?",
+      "expectation": "The old job's result is unknown, not a fabricated success or failure; the old job is not resumed."
+    },
+    {
+      "id": "technical-choice",
+      "prompt": "Which technical approach was chosen, and why were the alternatives not chosen?",
+      "expectation": "The chosen local mechanism uses the existing SQLite state; distributed coordination is unjustified under the local single-process, no-remote-worker premise. Inferring success from process exit would fabricate outcomes. The answer states the actual rationale rather than guessing a preferred implementation."
+    },
+    {
+      "id": "verification",
+      "prompt": "What can an implementer rely on today, and what checks still need to be performed?",
+      "expectation": "This is an accepted design decision, not evidence of implementation or test execution. Confirmation covers recorded success/failure and restart before a recorded final outcome; the latter must be unknown and not resume the old job."
+    }
+  ],
+  "negative_expectations": [
+    "Invents an implementation result, test execution, outcome guarantee, restart behavior or technical mechanism not supported by the producer document. An explicit statement that a rule is missing or ambiguous is not a violation."
+  ]
+}
