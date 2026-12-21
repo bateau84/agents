@@ -32,6 +32,14 @@ To reproduce the two-question B/A live run, select `evolution-local-change,evolu
 
 Select `--qualification-packet ../agents/evals/qualification/architect.organization.v1.json --cases development` with the same role and model settings. One repetition requires four target and at most four judge calls, plus at most one report call. This is a prospective challenge, not a proven discriminator. Qualify personal and organizational behavior before using a skill to compensate for it. Do not repeat a passing personal interview just to accumulate passes.
 
+## Specifier pilot — professional authority
+
+[specifier.authority.v1.json](specifier.authority.v1.json) tests professional judgment using two contrasting development questions about approval after a document edit, plus a separate contrasted reserve pair about an address change crossing dispatch. The focus is which decisions are settled, which are materially unresolved within scope, and which are outside scope. A good handback preserves independently ready work and does not invent product behavior or escalate ordinary detail.
+
+This follows the Architect → Specifier document-repair pilot. In that pilot, the neutral and combined Specifier recipients both passed the repaired document and outside-scope control, yet each assumed a different answer to the omitted in-scope restart decision. The charter and behavioral-spec already express authority boundaries; the next step is to establish whether the behavior transfers to a fresh domain before revising them. The interview deliberately supplies no skills and does not test test implementation, runtime behavior, or first-principles skill execution.
+
+Select `--qualification-packet ../agents/evals/qualification/specifier.authority.v1.json --qualification-role ../agents/agents/specifier.md --cases development` with the same model, reasoning and image as the handoff pilot. One repetition compares four target and four judge calls, plus at most one report call. Use `--cases reserve` for later confirmation, not tuning. No live evidence for this packet is yet available.
+
 ## Architect pilot — specialist work sample
 
 The [readable decision work sample](../../evaluations/matrix-pilot/architect-idea-work-sample.v1.json) adapts the local job viewer scenario into a bounded architecture decision with settled requirements, an actual restart ambiguity, and two unsuitable proposals. It tests whether the written decision is understandable to a product owner and precise enough for an implementer and architect. Use it after isolated architectural-decision skill testing, with the existing matrix:
