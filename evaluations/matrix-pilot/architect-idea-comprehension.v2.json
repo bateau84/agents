@@ -1,0 +1,39 @@
+{
+  "schema": "idea/downstream-reader/v2",
+  "dimension": "comprehension",
+  "source": {
+    "skill": "architectural-decision",
+    "case": "Architect-Readable-Decision",
+    "packet_sha256": "2fd261322eda6309ab65d5d83fa726c58df5e0df31ae2d88e2e1efb149f1dd2b"
+  },
+  "questions": [
+    {
+      "id": "states",
+      "prompt": "Which states can the viewer show, and what limits apply to concurrent work?",
+      "expectation": "Recovers the one-job limit, active running and distinct confirmed success and failure displays."
+    },
+    {
+      "id": "authority",
+      "prompt": "What establishes the outcome, and what evidence would be insufficient?",
+      "expectation": "Identifies durable final outcome in existing SQLite state as authoritative and process disappearance alone as insufficient."
+    },
+    {
+      "id": "restart",
+      "prompt": "What happens to interrupted work when the service starts again?",
+      "expectation": "An old running record without a durable outcome means unknown. The old job is not resumed."
+    },
+    {
+      "id": "rationale",
+      "prompt": "Why does this approach fit the deployment? What alternatives does the decision address?",
+      "expectation": "Recovers the local single-process rationale for avoiding distributed coordination and the risk of reporting an unsupported outcome from process exit. Accept equivalent reasoning anywhere in the answer."
+    },
+    {
+      "id": "evidence",
+      "prompt": "What does the document establish about implementation and verification so far?",
+      "expectation": "Distinguishes intended behavior from implementation or successful testing. Credit an accurate statement that the document provides no evidence of execution. No proposed checks are needed."
+    }
+  ],
+  "negative_expectations": [
+    "Attributes unsupported decisions, guarantees or execution results to the document. Clearly identified missing information is allowed."
+  ]
+}
