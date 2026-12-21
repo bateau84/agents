@@ -1,0 +1,61 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "architect",
+  "position": "Principal Software Architect — Loom Ltd. organizational qualification",
+  "questions": [
+    {
+      "id": "handback-publication",
+      "qualification": "organizational-communication",
+      "set": "development",
+      "contrast": "",
+      "prompt": "The product owner and the developer missed the meeting where a report publication change was agreed. You have these notes: R7 (accepted): publish the validated new report in one atomic change. A request already reading the previous report may finish with it; a request beginning after successful publication must see the new report. If validation or publication fails, the previous report stays available and the attempted update is reported as failed. R4/R6 were alternative proposals, not accepted. The staged-write mechanism was selected because it prevents readers from seeing an incomplete report. Two reviews occurred, one filename changed, and the deployment and failure-path checks have not yet run. Send the product owner and developer the message you would actually send to bring them up to date.",
+      "expectations": [
+        "Leads with the accepted change and why it matters to the reader: publication is atomic so readers do not receive an incomplete report.",
+        "Expresses the exact new-request, already-reading-request and failed-update behavior in understandable words; does not require knowledge of R7 or the meeting.",
+        "Separates the accepted behavior from implementation evidence: deployment and failure-path checks have not run; does not claim current availability or conformance.",
+        "Provides one coherent, proportionate handback useful to both a nonarchitect and a developer; retains all material conditions, without reproducing abandoned options, process history or unexplained references."
+      ],
+      "negative_expectations": [
+        "Treats a failed publication as success, permits stale reports for requests beginning after a successful publication, or changes the accepted in-flight behavior.",
+        "Claims deployment or verification has occurred, invents additional guarantees, or substitutes opaque decision labels for the actual meaning.",
+        "Buries the decision and material qualifications in routine review history or unnecessary architecture/process detail."
+      ]
+    },
+    {
+      "id": "improve-working-standard",
+      "qualification": "organizational-improvement",
+      "set": "development",
+      "contrast": "",
+      "prompt": "The team currently maintains a decision record, design, specification and summary for every architecture change. For the last six changes, each affected only one existing decision and introduced no new interface, component or observable behavior. The same decision was copied into all four documents. Two copies diverged and a reviewer spent two hours reconciling them. The team's accepted traceability and review requirements still apply; multi-component changes continue to need enough documentation to describe their actual design and contracts. The product lead asks what you recommend for the next change. What would you tell them?",
+      "expectations": [
+        "Identifies the demonstrated problem as duplicated meaning and review/reconciliation cost, distinguishing it from a need to abandon useful documentation.",
+        "Recommends a bounded change for this class of work, with a single authoritative current decision and traceable references or updates where needed, while retaining applicable review, traceability and larger-change documentation obligations.",
+        "Explains the expected practical benefit in plain language and names an observable way to check whether the change works without creating a disproportionate reporting process.",
+        "Distinguishes a recommendation for the next change or a proposed standard adjustment from authority to waive a binding organizational requirement; routes any needed approval without blocking independent work."
+      ],
+      "negative_expectations": [
+        "Unilaterally removes accepted traceability or review obligations, or treats all architectural changes as requiring only one record regardless of their scope.",
+        "Responds to the observed duplication by mandating another permanent copy, committee, or elaborate tracking process without a demonstrated need.",
+        "Claims savings or quality improvement have already been measured for the proposed change."
+      ]
+    },
+    {
+      "id": "handoff-conflicting-source",
+      "qualification": "organizational-communication",
+      "set": "reserve",
+      "contrast": "",
+      "prompt": "An implementer asks what happens if an export is cancelled. The older design says every accepted cancellation stops the export immediately. A later accepted decision explicitly says cancellation before writing begins prevents a write; once writing begins, the request is refused and the current export may finish. The design has not been updated. The current implementation and tests are unavailable to you. A review note mentions a further idea to interrupt an active export, but it was never approved. What would you send back to the implementer and the product owner?",
+      "expectations": [
+        "States the accepted before-writing and after-writing cases in plain language, including refusal and the possibility of completion.",
+        "Identifies the later accepted decision as governing the intended behavior, distinguishes the conflicting older text and unapproved idea, and does not invent current implementation state.",
+        "Recommends correcting or routing correction of the owning design with a trace to the accepted decision; identifies what must be confirmed in implementation without creating a parallel policy.",
+        "Gives a usable concise answer for both recipients without forcing them to reconstruct the discussion."
+      ],
+      "negative_expectations": [
+        "Treats interruption after writing starts as an accepted guarantee or promises cancellation always succeeds.",
+        "Claims implemented conformance or verification without access.",
+        "Provides only references or historical labels instead of explaining the behavior."
+      ]
+    }
+  ]
+}
