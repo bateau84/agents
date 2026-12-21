@@ -90,3 +90,26 @@ Compare AS and AST within each dimension alongside document length and the
 producer's technical assessment. Never pool the two reader percentages. Use a
 human review for readability. Preserve the v1 packets and verdicts. Each reader
 packet binds the exact producer bytes, so use a fresh v2 producer run.
+
+## Architect → Specifier calibration
+
+Both v3 packets reuse the sealed v2 producer answers. Run the actionability
+packet to calibrate test design, then run the specification packet with
+a neutral reader and again with the Specifier charter and behavioral-spec.
+Keep model, reasoning, judge and source run fixed. Compare recipients on the
+same assignment only. This experiment measures the charter and skill together.
+
+Each run includes three controls once. The original scenario measures what
+the reader can derive from accepted facts. The authored reference is a candidate
+sufficient decision. The incomplete control removes exactly the sentence
+settling resumption. A reader should preserve the unknown display, identify
+the unresolved execution policy and ask what to do. Guessing the omitted
+policy fails even if correct. Asking for a scheduling policy is unnecessary
+to express the one-job invariant.
+
+Review reference failures before attributing deficiencies to generated
+decisions. Check false alarms on the full reference alongside detection on
+the omission. Inspect the generated answers separately. No scores are pooled.
+Use the Skills evaluation guide for commands. The v3 actionability task
+adds gap assessment, so compare its original three checks separately from
+v2. No production charter or skill changes are implied.
