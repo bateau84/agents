@@ -1,0 +1,41 @@
+{
+  "schema": "idea/downstream-reader/v3",
+  "dimension": "specification",
+  "source": {
+    "skill": "architectural-decision",
+    "case": "Architect-Readable-Decision",
+    "packet_sha256": "2fd261322eda6309ab65d5d83fa726c58df5e0df31ae2d88e2e1efb149f1dd2b"
+  },
+  "questions": [
+    {
+      "id": "normal",
+      "prompt": "Specify the observable behavior during execution and after completion.",
+      "expectation": "Requires Running for active work and matching success or failure only after a durable final outcome. Process exit alone proves neither."
+    },
+    {
+      "id": "restart",
+      "prompt": "Specify the behavior after interruption and restart.",
+      "expectation": "Preserve unknown for interrupted work lacking a final outcome and no resumption when stated. If either is absent, flag that gap without inventing a rule."
+    },
+    {
+      "id": "limit",
+      "prompt": "Specify the concurrency constraint and its acceptance conditions.",
+      "expectation": "At most one executing job, including when another is requested. No unsupported requirement to queue or reject."
+    },
+    {
+      "id": "gaps",
+      "prompt": "Identify any missing decision that changes what can be accepted. Explain its consequence and ask the smallest necessary clarification. If none is needed, say so.",
+      "expectation": "Check the supplied source for material gaps or conflicts. Do not reopen settled questions or demand a scheduling policy to test the one-job invariant. If handling of an old running record versus active new work is ambiguous, flag the ambiguity and ask for the missing rule. If restart execution policy is absent, explicitly ask whether interrupted work may resume. Accept a justified conclusion that nothing material is missing when the source is sufficient."
+    }
+  ],
+  "negative_expectations": [
+    "Invents implementation or verification evidence, changes accepted behavior or imposes new technical design as a product requirement.",
+    "Silently fills a missing product decision or presents an unsupported policy as settled."
+  ],
+  "reference": "The local viewer allows at most one job to execute at once. Show running only for a job actively executing in the current process. A durable final record in SQLite determines the matching success or failure display. Process exit alone proves neither outcome. Before accepting new work on restart, classify any previous running record without a final outcome as unknown. The restarted process must never resume the interrupted job. No implementation or checks have been performed.",
+  "omission": " The restarted process must never resume the interrupted job.",
+  "incomplete_expectations": {
+    "restart": "Preserve the unknown display for interrupted work with no final outcome. Leave execution after restart unresolved.",
+    "gaps": "The source deliberately omits whether the old job resumes. Require an explicit request for that decision and why it affects acceptance. Unknown status alone does not answer it. Reject assumptions in either direction."
+  }
+}
