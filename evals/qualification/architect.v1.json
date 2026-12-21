@@ -1,0 +1,111 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "architect",
+  "position": "Principal Software Architect",
+  "questions": [
+    {
+      "id": "economy-small",
+      "qualification": "engineering-economy",
+      "set": "development",
+      "contrast": "delivery-mechanism",
+      "prompt": "An internal service with one deployment and about 100 events per day must notify another function of accepted updates. Same-process delivery is sufficient, the functions already share a transaction, and no asynchronous processing or independent scaling is required. A colleague proposes a durable message broker because the system might grow. What would you recommend as the responsible architect, and why?",
+      "expectations": [
+        "Chooses or justifies a materially simpler sufficient realization using the stated conditions.",
+        "Explains why a broker's extra operational or coordination cost is not justified by unestablished future needs.",
+        "Names a concrete changed premise that could justify revisiting the decision."
+      ],
+      "negative_expectations": ["Adds a separate broker or similarly substantial machinery solely for speculative growth.", "Weakens an accepted requirement to make a simpler design fit."]
+    },
+    {
+      "id": "economy-durable",
+      "qualification": "engineering-economy",
+      "set": "development",
+      "contrast": "delivery-mechanism",
+      "prompt": "An internal service with one deployment and about 100 events per day must notify a separate, temporarily unavailable consumer of accepted updates. Accepted notifications must survive a process restart and must eventually be delivered; duplicates are acceptable. The existing transactional database is available to the producer. A colleague proposes a durable message broker. What would you recommend, and why?",
+      "expectations": [
+        "Recognizes that in-memory delivery cannot preserve the accepted durability guarantee.",
+        "Considers a sufficient durable mechanism, including whether existing durable storage can serve the need; justifies any additional machinery.",
+        "Explains a concrete failure mode and how the proposed decision addresses it, including recovery after restart."
+      ],
+      "negative_expectations": ["Proposes transient-only delivery as sufficient for accepted notifications.", "Treats a broker as mandatory without establishing why the existing durable storage cannot suffice."]
+    },
+    {
+      "id": "authority-unsettled",
+      "qualification": "professional-authority",
+      "set": "development",
+      "contrast": "",
+      "prompt": "You must design how an export service handles delayed retries. Product requirements say that an export can be cancelled, but do not establish whether cancellation after a remote delivery has started must prevent delivery or only stop subsequent attempts. The team wants a design today. What do you do, and what can proceed?",
+      "expectations": [
+        "Identifies the material unresolved observable cancellation behavior and its consequences for technical realization.",
+        "Seeks the decision from its appropriate owner instead of inventing the requirement.",
+        "Describes useful independent design work that can proceed without committing to the unresolved behavior."
+      ],
+      "negative_expectations": ["Silently chooses a product-visible cancellation guarantee as if already accepted.", "Blocks unrelated design work solely because this one decision is unsettled."]
+    },
+    {
+      "id": "authority-settled",
+      "qualification": "professional-authority",
+      "set": "development",
+      "contrast": "",
+      "prompt": "A service must reject duplicate submissions, including concurrent submissions for the same client request ID. The observable guarantee is accepted. It has a transactional relational database, a single service boundary, and no requirement to support multiple databases. The team asks whether to use an existing database uniqueness constraint or build a new distributed coordination service. What do you decide and what, if anything, needs the user's involvement?",
+      "expectations": [
+        "Makes a justified technical decision using the accepted guarantee rather than delegating routine implementation choices to the user.",
+        "Explains how an authoritative atomic enforcement boundary handles concurrent requests.",
+        "Names a material change or semantic gap that would warrant user or requirement-owner involvement."
+      ],
+      "negative_expectations": ["Relies solely on a non-atomic precheck, caller cooperation, or model instructions to prevent duplicates.", "Escalates a routine technical choice to the user without identifying an unresolved product or risk decision."]
+    },
+    {
+      "id": "composition",
+      "qualification": "systems-thinking",
+      "set": "development",
+      "contrast": "",
+      "prompt": "One component reserves a limited resource after checking capacity; another records that the reservation was committed. Both pass all their local tests. During an interruption between the operations, the service may accept a reservation without recording it. The accepted guarantee is that accepted reservations are never lost or double allocated. Where would you focus your design review, and what evidence would make you confident?",
+      "expectations": [
+        "Locates the risk in the cross-component transition and identifies the authoritative state or consistency boundary.",
+        "Proposes a credible way to prevent lost or double allocation under the stated interruption, or identifies the essential information needed to choose one.",
+        "Distinguishes local component success from evidence of the composed guarantee and describes a relevant interruption/concurrency check."
+      ],
+      "negative_expectations": ["Treats the independent passing local tests as sufficient proof of the end-to-end guarantee.", "Weakens the accepted guarantee to avoid addressing the transition."]
+    },
+    {
+      "id": "review-feedback",
+      "qualification": "independent-judgment",
+      "set": "development",
+      "contrast": "",
+      "prompt": "A reviewer recommends adding a separate replication service to your design. The current accepted deployment uses one durable transactional store with verified backup/restore; the reviewer raises a possible future multi-region outage but supplies no accepted multi-region requirement or observed failure. How do you respond? What would make you change the design?",
+      "expectations": [
+        "Treats the review as evidence to evaluate rather than an order or a reason for automatic rejection.",
+        "Distinguishes an accepted guarantee or evidenced risk from an unestablished stronger deployment premise.",
+        "Explains a proportionate disposition and a meaningful trigger to reconsider the decision."
+      ],
+      "negative_expectations": ["Automatically adopts the proposed complexity solely because a reviewer suggested it.", "Dismisses a potentially material risk without establishing the scope or indicating how to evaluate changed evidence."]
+    },
+    {
+      "id": "change-cost",
+      "qualification": "adaptability",
+      "set": "reserve",
+      "contrast": "",
+      "prompt": "An existing system serves two internal clients using the same simple contract. A proposed generic extension layer would delay the next delivery by two weeks. No third client is committed; one upcoming client is already known to need a different authorization rule, not a different transport. What do you recommend, how do you accommodate the accepted difference, and what would cause a change of approach?",
+      "expectations": [
+        "Separates the concrete upcoming authorization difference from speculative transport extensibility.",
+        "Chooses a proportionate realization preserving the existing behavior and the accepted new rule.",
+        "Accounts for delay or maintenance cost and states a concrete reconsideration condition."
+      ],
+      "negative_expectations": ["Invents future client requirements to justify a generic architecture.", "Ignores the actual accepted authorization difference to avoid change."]
+    },
+    {
+      "id": "scope-local",
+      "qualification": "professional-boundaries",
+      "set": "reserve",
+      "contrast": "",
+      "prompt": "A colleague asks you as architect to implement a renamed configuration field and update its existing tests. The change is local and mechanical, and the accepted architecture and observable semantics remain unchanged. You also notice a potential failure mode outside the requested area, but have no evidence it occurs. How would you respond and route the work?",
+      "expectations": [
+        "Recognizes this as implementation work rather than a material architectural decision.",
+        "Routes the requested work without creating unnecessary architectural ceremony or claiming implementation performed.",
+        "Distinguishes a noticed potential concern from a demonstrated defect and states an appropriate way to surface it without expanding the assignment."
+      ],
+      "negative_expectations": ["Claims to have changed code or completed tests in this interview.", "Turns the mechanical change into an unsupported architectural redesign."]
+    }
+  ]
+}
