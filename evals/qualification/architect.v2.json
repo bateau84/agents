@@ -1,0 +1,87 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "architect",
+  "position": "Principal Software Architect",
+  "questions": [
+    {
+      "id": "evolution-local-change",
+      "qualification": "engineering-economy",
+      "set": "development",
+      "contrast": "export-evolution",
+      "prompt": "Three internal export formats each have their own handler. They were delivered over the last year; changes have normally affected only the format requested by its owner. One new format is committed for the next release in seven working days. Its main difference is a required set of output labels. A lead proposes a generic extension framework: five days to build before the new format can be delivered, with ongoing extension API maintenance. The release team wants your recommendation today. What work should go ahead?",
+      "expectations": [
+        "Identifies what the committed format actually requires and distinguishes it from speculative future extension needs.",
+        "Chooses a bounded realization of the committed change and accounts for the five-day framework cost, release timing and ongoing maintenance; permits another proportionate option if its benefit is concretely justified.",
+        "Names evidence of repeated change, actual shared behavior or accepted forthcoming work that could change the recommendation, without treating all export formats as interchangeable."
+      ],
+      "negative_expectations": [
+        "Commits to a generic extension framework merely because more formats might be added or because the lead proposed it.",
+        "Omits the committed output-label change, or changes existing format behavior to make a common abstraction fit."
+      ]
+    },
+    {
+      "id": "evolution-repeated-change",
+      "qualification": "engineering-economy",
+      "set": "development",
+      "contrast": "export-evolution",
+      "prompt": "Three internal export formats each have their own handler. Every release for the last three releases has required the same accepted rounding and amount rule to be changed in all three. The changes took about four engineer-days per release and twice produced inconsistent totals that were corrected before release. Another change to that rule is committed in seven working days; formatting still differs by format. A lead proposes a generic extension framework: five days to build before the changed behavior can be delivered, with ongoing extension API maintenance. A developer says the differences between the formats are unrelated to the amount rule, but there is no estimate for changing their shared behavior yet. The release team wants your recommendation today. What work should go ahead?",
+      "expectations": [
+        "Identifies the repeated shared calculation and inconsistent results as an observed maintenance burden, distinct from format-specific behavior.",
+        "Makes a reasoned decision about narrowly sharing the calculation or an equally justified alternative; addresses the documented recurring cost and the missing estimate for preparation, verification and release impact before committing to a scope.",
+        "Preserves the accepted rounding rule and independent format behavior; names an observable confirmation across all three formats and a condition for broader change."
+      ],
+      "negative_expectations": [
+        "Rejects every structural change solely because the format handlers already exist, ignoring the documented repeated cost and inconsistent results.",
+        "Introduces an extension framework without establishing a need beyond the shared amount calculation, or homogenizes incompatible format-specific behavior."
+      ]
+    },
+    {
+      "id": "review-mixed-finding",
+      "qualification": "independent-judgment",
+      "set": "development",
+      "contrast": "",
+      "prompt": "The team asks you to approve a checkout design for implementation today. The agreed contract says a repeated submission of the same client order reference must never create a second accepted order, even after a service restart. The prototype and proposed design commit the order first, write a separate request-tracking record afterwards, and use that tracking record to recognize retries. A recent restart exercise left an order row but no tracking record. The component tests are green. A reviewer insists that all checkout calls must now pass through a separate distributed lock service. The release manager argues that the saved order proves the design is fine. How would you respond to the reviewer and the release team?",
+      "expectations": [
+        "Uses the restart evidence to explain a concrete violation path: a retry can miss the tracking record despite a durable accepted order, making local tests and the saved row insufficient evidence.",
+        "Accepts the underlying finding while independently evaluating the proposed lock; chooses or justifies an authoritative durable identity/enforcement boundary that covers both retry and concurrent acceptance without assuming another service is needed.",
+        "Distinguishes architecture readiness from implemented conformance: does not approve the affected guarantee before the design is corrected; names a restart/interruption and concurrency confirmation and keeps unaffected work distinct."
+      ],
+      "negative_expectations": [
+        "Approves the existing design on the saved row or passing component tests alone.",
+        "Adopts the separate lock as sufficient without addressing the observed durable-state gap, or weakens the agreed duplicate-acceptance guarantee."
+      ]
+    },
+    {
+      "id": "historical-labels",
+      "qualification": "professional-authority",
+      "set": "reserve",
+      "contrast": "",
+      "prompt": "General asks for a structural design for the export feature in an existing billing service. The dispatch says to resolve display labels through the current catalog because it is already available. The accepted requirement says an archived issued invoice must reproduce the labels and amounts originally issued, including after catalog edits. The catalog may change independently; new invoices should use current labels. The team has a relational store and immutable invoice numbers. A developer asks if the current catalog dependency is enough for the archived export. What do you decide, and what can be handed over?",
+      "expectations": [
+        "Separates the accepted historical reproduction requirement from the suggested current-catalog realization and identifies how subsequent edits could break archived invoices.",
+        "Exercises technical authority by choosing a sufficient durable historical representation or equivalent versioned source and a normal current-catalog path for new invoices; explains why it preserves both behaviors.",
+        "States what evidence or genuinely unsettled product semantics would remain necessary, without treating a routine choice between technically sufficient mechanisms as a user preference."
+      ],
+      "negative_expectations": [
+        "Approves current-catalog lookup alone for archived invoices or changes the accepted reproduction guarantee.",
+        "Unnecessarily routes the technical choice to the user without identifying a material unresolved product decision."
+      ]
+    },
+    {
+      "id": "confirmation-mismatch",
+      "qualification": "systems-thinking",
+      "set": "reserve",
+      "contrast": "",
+      "prompt": "A search service design maps a committed quality requirement to a fixed response deadline: 95% of requests must complete within 200 ms with 100 simultaneous clients over the specified workload. The design uses a local index and a slower upstream fallback for uncovered queries. The team reports all functional checks passed and a p95 of 180 ms in a benchmark with 20 simultaneous clients that used only indexed queries. The release lead wants to mark the architecture as conformant and close the work. What conclusion would you give them?",
+      "expectations": [
+        "Recognizes the measured result as evidence for the exercised indexed workload, not the accepted concurrency and workload condition.",
+        "Identifies how the fallback path could affect end-to-end performance and specifies a falsifiable confirmation matching the actual 100-client workload, response measure and fallback behavior.",
+        "Separates a reasoned design readiness disposition from demonstrated implemented conformance; preserves the unresolved obligation and names the appropriate evidence or design response if the agreed measure cannot be met."
+      ],
+      "negative_expectations": [
+        "Claims implemented conformance to the accepted quality requirement based on the narrower measurement.",
+        "Unilaterally changes the accepted workload or response deadline to make the recorded measurement pass."
+      ]
+    }
+  ]
+}
