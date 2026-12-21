@@ -1,5 +1,7 @@
 # Agent behavior regression cases
 
+For response-only professional qualification, see the [Architect interview pilot](qualification/README.md). It complements these behavioral/runtime cases and isolates the charter from specialist skill instructions.
+
 `attention-and-communication.json` covers necessary versus needless human
 questions, visible material risk amid routine activity, complete selective
 handoffs, missing consequential constraints, ambiguity that leaves independent
