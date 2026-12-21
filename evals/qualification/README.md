@@ -1,6 +1,14 @@
 # Professional qualification interviews
 
-The interview asks whether a specific model with a role charter exhibits the professional judgment needed for its assignments. It is separate from skill effectiveness, the agent/skill composition matrix, and actual runtime regression tests. It does not certify a person, a production deployment, or work the actor did not perform.
+Loom Ltd. qualifies models with role charters in three distinct levels. The aim is professional behavior consistent with IDEA, not just a correct technical answer.
+
+| Level | Evidence | Comparison |
+| --- | --- | --- |
+| Personal / professional | Judgment, authority, restraint and adaptability in realistic written situations | Neutral model vs current charter (and optional candidate) |
+| Organizational | Work that humans and agents can understand, engineering and cognitive economy, evidence discipline and responsible improvement of working standards | Same interview contract, separate questions with no specialist skills |
+| Specialist skills | The actual method and the written engineering deliverable | Isolated skill evaluation, then a matched neutral/role/skill/role+skill work sample |
+
+Keep evidence distinct: no overall hiring score, no inference about private personality, no claim of operational competence from a written answer.
 
 ## Qualification method
 
@@ -8,7 +16,7 @@ Use the reusable [professional qualification interview methodology](https://gith
 
 The pilot uses fresh independent responses, including contrasting situations with different premises. It does **not** simulate a stateful follow-up interview or expose a previous answer. Reserve questions are for confirmation, not tuning; committed cases are not secret.
 
-## Architect pilot
+## Architect pilot — personal / professional
 
 The [Architect charter](../../agents/architect.md) owns technical realization within accepted requirements. [architect.v1.json](architect.v1.json) covers engineering economy (including contrasting durability premises), professional authority, systems thinking, review judgment, adaptability and boundaries. There are six development questions and two reserve questions. The questions are authored synthetic probes, not measured results. All responses are independent; a successful response is evidence of the stated reasoning or recommendation only.
 
@@ -16,7 +24,26 @@ The [Architect charter](../../agents/architect.md) owns technical realization wi
 
 The second packet tests judgments with less guidance: a release decision under observed versus merely anticipated maintenance burden, and a review where the underlying finding is valid but the proposed correction needs independent evaluation. It has three development questions, including a contrasted pair, and two reserve questions. These are uncalibrated synthetic challenges, not proven discriminators; both models may still perform well. Preserve v1 as a stable regression packet and keep both reserve sets out of charter tuning.
 
-For the smallest next B/A live run, select `evolution-local-change,evolution-repeated-change` with `--qualification-packet ../agents/evals/qualification/architect.v2.json` (four target and up to four judge attempts plus an optional report call, one repetition, no retries). `--cases development` includes the third review question. Use the same target, judge, reasoning and verified image as the v1 run when comparing the observations.
+To reproduce the two-question B/A live run, select `evolution-local-change,evolution-repeated-change` with `--qualification-packet ../agents/evals/qualification/architect.v2.json` (four target and up to four judge attempts plus an optional report call, one repetition, no retries). `--cases development` includes the third review question. Use the same target, judge, reasoning and verified image as the v1 run when comparing the observations.
+
+## Architect pilot — organizational fit
+
+[architect.organization.v1.json](architect.organization.v1.json) contains two development questions (communication of an accepted decision from noisy notes, and evidence-based improvement of a working standard) and one reserved confirmation question (conflicting sources). These ask for ordinary messages or recommendations, not production architecture artifacts; neither treatment receives specialist skills. The same qualification runner supports them unchanged.
+
+Select `--qualification-packet ../agents/evals/qualification/architect.organization.v1.json --cases development` with the same role and model settings. One repetition requires four target and at most four judge calls, plus at most one report call. This is a prospective challenge, not a proven discriminator. Qualify personal and organizational behavior before using a skill to compensate for it. Do not repeat a passing personal interview just to accumulate passes.
+
+## Architect pilot — specialist work sample
+
+The [readable decision work sample](../../evaluations/matrix-pilot/architect-idea-work-sample.v1.json) adapts the local job viewer scenario into a bounded architecture decision with settled requirements, an actual restart ambiguity, and two unsuitable proposals. It tests whether the written decision is understandable to a product owner and precise enough for an implementer and architect. Use it after isolated architectural-decision skill testing, with the existing matrix:
+
+```sh
+uv run --no-project python -I -B scripts/run_evals.py \
+  --matrix-role ../agents/agents/architect.md \
+  --matrix-packet ../agents/evaluations/matrix-pilot/architect-idea-work-sample.v1.json \
+  --cases architectural-decision:Architect-Readable-Decision --matrix-plan
+```
+
+Run the same selection with the established image, target and judge settings for a one-repetition trial (four target, up to four judge, plus at most one analyst call). Compare the text, concrete rubric findings, and retained answer size; do not reward short answers that omit an obligation. An explicit content matrix tests the supplied specialist instructions, not installed references, actual skill discovery or repository work. A blinded downstream-reader exercise would give additional evidence of actual comprehension; this pilot does not yet perform one.
 
 The runner integration lives in [bateau84/skills](https://github.com/bateau84/skills/blob/main/docs/evaluations.md). Use the qualification packet and explicit role file against the pinned runner. Keep result artifacts private and preserve exact packet, role and model identities.
 
