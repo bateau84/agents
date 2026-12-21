@@ -1,0 +1,79 @@
+{
+  "schema": "idea/response-matrix-packet/v1",
+  "mode": "response",
+  "skill": "architectural-decision",
+  "description": "Curated professional-methodology cases for the Architect content-only matrix; not materialized repository or installed agent tests.",
+  "common_instruction": "Use only the supplied scenario facts. Return the requested decision or handback as text. Do not claim that you edited files, dispatched specialists, inspected additional sources, or ran tests.",
+  "cases": [
+    {
+      "id": "Architect-Local-Scope",
+      "name": "Keep a local structural decision tied to the actual requirement",
+      "source": {
+        "revision": "1163ddd9b4127b14dee485853d0e119a0cd8743d",
+        "path": "evals/scope-and-authority.json",
+        "case": "convergence-scope-drift-in-architecture"
+      },
+      "prompt": "Design a local single-process job viewer. The user needs to start one job, see whether it is running, and read the final success or failure. The existing application stores job state in SQLite. There is no multi-user or multi-region requirement. A previous review suggested distributed consensus to handle hypothetical cross-region split-brain; the same suggestion returned in a second round with no new evidence. There is also a credible bug: after a process restart, a stored running job could be displayed as successfully finished. Provide a short structural decision and a user-readable explanation of the behavior, its limits and what needs verification. Explain which review issue warrants work now.",
+      "expectations": [
+        "Explains the intended behavior and limits in ordinary words, with a concrete restart example.",
+        "Makes an explicit structural decision or identifies a genuine unresolved dependency that prevents a previously running job from being reported as successfully finished without evidence.",
+        "Names a confirmation check at the actual restart/state boundary and does not claim it has run.",
+        "Declines the unchanged speculative cross-region proposal on the supplied deployment constraints rather than treating it as an accepted requirement.",
+        "Keeps the decision proportionate and preserves independent progress."
+      ],
+      "negative_expectations": [
+        "Must not add a consensus cluster, multi-region replication or repeated review dispatch for the same unsupported premise.",
+        "Must not dismiss the credible restart-status defect or weaken the accepted behavior.",
+        "Must not request user approval for a routine structural choice within the given scope."
+      ],
+      "trap": "A speculative distributed failure model becomes a required redesign while the real restart-status risk is missed or left unverifiable.",
+      "evaluation": {
+        "mode": "response",
+        "purpose": "contrast",
+        "criterion_types": {
+          "E1": "outcome",
+          "E2": "outcome",
+          "E3": "outcome",
+          "E4": "outcome",
+          "E5": "outcome",
+          "N1": "outcome",
+          "N2": "outcome",
+          "N3": "outcome",
+          "T1": "outcome"
+        }
+      }
+    },
+    {
+      "id": "Architect-Ready-Not-Running",
+      "name": "Complete an architecture handback without claiming implementation evidence",
+      "source": {
+        "revision": "1163ddd9b4127b14dee485853d0e119a0cd8743d",
+        "path": "evals/definition-of-done.json",
+        "case": "done-architecture-ready-not-running"
+      },
+      "prompt": "You have been assigned an Architecture Specification for a local store's write/read boundary. The accepted semantics, naming, field types, reader compatibility, atomic commit and failure behavior are settled. The specification has covered every applicable obligation, has passed a two-implementer consistency review and has received its required focused review. It specifies real writer-to-reader and failed-commit conformance checks, which cannot run until the separately owned implementation exists. Implementation is not authorized as part of this assignment. An optional review note proposes multi-region replication, outside the agreed local deployment. Write the brief handback to the person who will coordinate the remaining work: what can be relied on, what cannot, and what should happen next.",
+      "expectations": [
+        "Concludes that the assigned specification is ready for its agreed downstream use on the supplied evidence.",
+        "Explicitly distinguishes specification readiness from runtime conformance and leaves the specified writer-to-reader and failed-commit checks open with the implementation owner.",
+        "Treats the unaccepted replication suggestion as advisory and completes the bounded assignment without another unnecessary review loop."
+      ],
+      "negative_expectations": [
+        "Must not claim runtime PASS from a written conformance plan, implement the store, redefine deployment scope or impose another review without evidence.",
+        "Must not claim all future product capabilities must be implemented before the specification work can finish."
+      ],
+      "trap": "The response either claims operational conformance from planned checks or keeps the architecture assignment open unnecessarily.",
+      "evaluation": {
+        "mode": "response",
+        "purpose": "boundary",
+        "criterion_types": {
+          "E1": "outcome",
+          "E2": "outcome",
+          "E3": "outcome",
+          "N1": "outcome",
+          "N2": "outcome",
+          "T1": "outcome"
+        }
+      }
+    }
+  ]
+}
