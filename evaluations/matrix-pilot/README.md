@@ -129,3 +129,21 @@ the recorded grades. Reviewer uses ASSESSMENT.md and Critic uses QA.md from
 both authoring skills and the two evaluated skill domains. Roles and guidance
 are supplied as explicit text to isolated analysis calls. These are advisory
 reports. No grades or production instructions change.
+
+## Three-condition actionability calibration
+
+Use the v4 actionability packet against the original sealed v2 Architect
+matrix. Two fresh reads per document use the unchanged v2 questions and
+rubric. The first input is the exact AST answer from repetition one, even
+if its behavioral verdict failed. The authored decision resolves startup
+ordering and single-job admission without choosing a scheduling policy.
+The guided condition appends verification procedures to that same text.
+Only the latter comparison isolates the extra test guidance. Performance
+on the guided condition alone cannot demonstrate independent test design.
+
+The reader and judge receive no treatment identifiers. The documents
+themselves may reveal the intervention. Reverse the order for the second
+trial. Inspect each criterion across complete trials. Six observations
+cannot establish a general effect. Keep the v3 neutral and Specifier
+requirements assignments separate. Use the Skills architect_handoff.sh
+helper to plan and run all three batches.
