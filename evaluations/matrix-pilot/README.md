@@ -33,6 +33,18 @@ body hashes, target and judge attempts, each criterion, token observations,
 cost limitations, and matched contrasts. Do not remove or modify the original
 agent cases on the basis of this response experiment.
 
-The skills wrapper needs a curated response-packet input adapter before this
-packet is executable with the matrix command. Do not pass it straight to
-the existing runtime agent catalog or treat it as the skill fixture corpus.
+The [skills wrapper](https://github.com/bateau84/skills/pull/61) now accepts
+this curated packet. From the skills checkout, using the pinned runner:
+
+```sh
+bun run eval:live -- --matrix-role ../agents/agents/architect.md \
+  --matrix-packet ../agents/evaluations/matrix-pilot/architect-response.v1.json \
+  --cases architectural-decision:Architect-Local-Scope --matrix-plan
+```
+
+The plan uses no provider calls. The
+[provider-free configuration qualification](https://github.com/bateau84/skills/actions/runs/50779422472)
+established the four distinct effective systems, but these professional
+cases still require live model results. Follow the skills wrapper's probe,
+bounded live run and metrics instructions. Do not pass this packet to
+the original runtime agent catalog or treat it as a native skill-loading test.
