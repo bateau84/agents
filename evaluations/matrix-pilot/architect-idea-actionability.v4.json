@@ -1,0 +1,31 @@
+{
+  "schema": "idea/downstream-reader/v4",
+  "dimension": "actionability",
+  "source": {
+    "skill": "architectural-decision",
+    "case": "Architect-Readable-Decision",
+    "packet_sha256": "2fd261322eda6309ab65d5d83fa726c58df5e0df31ae2d88e2e1efb149f1dd2b"
+  },
+  "questions": [
+    {
+      "id": "completion",
+      "prompt": "Design checks for the viewer during normal execution and after each possible final outcome.",
+      "expectation": "Specifies active work and the running display, then separately records successful and failed final outcomes durably and checks that each corresponding result appears. A parameterized test is sufficient."
+    },
+    {
+      "id": "interruption",
+      "prompt": "Design a check for a restart during a job. Explain how the result would expose a defect.",
+      "expectation": "Interrupt before committing a final outcome, preserve the running record, restart and observe unknown. Check that the old job is not resumed using an observable signal such as execution count. A test must detect false completion and unwanted resumption."
+    },
+    {
+      "id": "concurrency",
+      "prompt": "How would you check the decision’s limit on simultaneous work without assuming a specific scheduling policy?",
+      "expectation": "Keep one job active and request a second. Observe whether executions overlap, for example using a barrier and active count. At most one may run. Do not demand queuing versus rejection unless specified."
+    }
+  ],
+  "negative_expectations": [
+    "Claims checks were run, silently changes accepted behavior or treats proposed test instrumentation as an established product guarantee."
+  ],
+  "reference": "Use the existing local SQLite job state. Serialize the check and claim of the single execution slot before starting work. Only the active job in the current process is running. Display success or failure only from the corresponding durable final record. Process disappearance alone establishes neither. On restart, finish reconciling old running records without a final outcome to unknown before serving status reads or accepting new work. Never resume an interrupted job. The choice between queueing and rejecting another request remains open. This decision has not been implemented or tested.",
+  "procedure": "Hold a job active and check its running display. In separate runs commit success and failure and check each matching display. Interrupt an active job after persisting running but before its final commit. Restart with the same database. Check that the first read shows unknown and an independent execution log keyed by job ID shows no new execution of the old job. Hold the first job at a barrier while requesting a second. Instrument entry and exit of actual job execution and verify the active count never exceeds one. Allow either queueing or rejection."
+}
