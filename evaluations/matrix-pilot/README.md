@@ -69,3 +69,24 @@ matrix plan, provider-free effective-system probe, bounded run, then
 `--matrix-reader-run` and `--reader-packet`. Keep reader and producer artifacts
 separate. This packet is developmental, not an independent holdout or proof of
 human comprehension.
+
+## Version 2 — separate recovery and application
+
+Run `architect-idea-work-sample.v2.json` with the same Architect selection.
+The task and common instruction are unchanged. E4 accepts any presentation
+that lets readers resolve both outcomes. A table can suffice. A worked example
+that leaves the decisive condition ambiguous still fails.
+
+Use the same sealed producer run twice with separate fresh readers and judges.
+
+- `architect-idea-comprehension.v2.json` asks what the decision actually communicates.
+  Credit equivalent evidence across the answer. Verification status is distinct
+  from designing future tests.
+- `architect-idea-actionability.v2.json` asks for a verification plan. Credit a
+  new procedure grounded in the decision even if the author supplied no test plan.
+  Stating the rule alone is insufficient. This measures proposed work only.
+
+Compare AS and AST within each dimension alongside document length and the
+producer's technical assessment. Never pool the two reader percentages. Use a
+human review for readability. Preserve the v1 packets and verdicts. Each reader
+packet binds the exact producer bytes, so use a fresh v2 producer run.
