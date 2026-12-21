@@ -113,3 +113,19 @@ the omission. Inspect the generated answers separately. No scores are pooled.
 Use the Skills evaluation guide for commands. The v3 actionability task
 adds gap assessment, so compare its original three checks separately from
 v2. No production charter or skill changes are implied.
+
+## Independent assessment
+
+Use the Skills wrapper's `--matrix-report RUN --independent-assessment ../agents`
+with a complete Architect v2 three-factor matrix. The optional reader inputs
+are sealed runs, never copied summaries. See the Skills evaluation guide for
+reader selectors. Without a report model the command only validates and plans.
+
+[Architect assessment criteria](architect-assessment.v1.md) capture the
+pilot's product intentions. Critic first records observations from ungraded
+material. Evaluator interprets matched evidence. Reviewer checks source
+conformance independently. Critic then reconciles the three accounts with
+the recorded grades. Reviewer uses ASSESSMENT.md and Critic uses QA.md from
+both authoring skills and the two evaluated skill domains. Roles and guidance
+are supplied as explicit text to isolated analysis calls. These are advisory
+reports. No grades or production instructions change.
