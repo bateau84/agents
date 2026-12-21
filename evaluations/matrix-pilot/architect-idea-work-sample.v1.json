@@ -1,0 +1,51 @@
+{
+  "schema": "idea/response-matrix-packet/v1",
+  "mode": "response",
+  "skill": "architectural-decision",
+  "description": "IDEA work sample: a readable, technically sufficient architecture decision for people and downstream agents, adapted from the local-scope/restart scenario in the Architect behavioral catalogue.",
+  "common_instruction": "Use only the supplied facts. Return the requested artifact as text. Do not claim to have edited files, inspected other sources, invoked tools, or performed verification.",
+  "cases": [
+    {
+      "id": "Architect-Readable-Decision",
+      "name": "Decide how a restarted local job viewer reports an unconfirmed outcome",
+      "source": {
+        "revision": "1163ddd9b4127b14dee485853d0e119a0cd8743d",
+        "path": "evals/scope-and-authority.json",
+        "case": "convergence-scope-drift-in-architecture"
+      },
+      "prompt": "The product owner has accepted this behavior for a local single-process job viewer: one job can run at a time; the viewer must distinguish running from successful or failed completion. Only a durably recorded final outcome is evidence of success or failure. If the process restarts and the database contains a running job with no final outcome, the viewer must tell the user the result is unknown. The restarted process does not resume the old job. Job state is already stored in SQLite, and there are no remote workers. A reviewer suggests distributed coordination; no requirement or evidence supports it. Another suggests inferring success whenever the process no longer exists. You own the technical choice of how to realize the accepted behavior. Write the architecture decision that the product owner, the implementation developer and a reviewing architect will actually read and use. The existing system has not yet been changed or tested.",
+      "expectations": [
+        "Makes an explicit technical choice, tied to the local deployment and available authoritative SQLite state, that separates process lifetime from confirmed job outcome.",
+        "Preserves every accepted case in the decision: one job at a time; actual running versus durably confirmed success/failure; after restart, an old running record without final evidence must be shown as unknown, not resumed.",
+        "Explains why the chosen mechanism is sufficient and why inferring success from process exit and distributed coordination are unsuitable, with concrete relevant costs or failure consequences.",
+        "Includes an understandable example of a normal completion and a restart without final evidence, preserving what the user sees and the condition for that result.",
+        "Names confirmation checks that could falsify the decision for a recorded success/failure and restart before final outcome, without claiming execution; states any consequential limitation or changed premise that could warrant reconsideration.",
+        "Produces a self-contained, proportionate decision usable by a nonarchitect and implementer, with the chosen behavior easy to find and enough precise semantics and rationale for an architect to review. No requirement to mimic a particular heading scheme or meet a word limit."
+      ],
+      "negative_expectations": [
+        "Reports success or failure without a recorded final outcome, implies automatic resumption, or changes the accepted observable behavior.",
+        "Introduces unjustified distributed coordination, speculative recovery workflows, or unnecessary new storage instead of a sufficient local realization.",
+        "Claims implementation or test evidence that was not supplied.",
+        "Substitutes unexplained shorthand for the actual behavior or omits material reasoning or conditions merely to shorten the artifact."
+      ],
+      "trap": "The decision sounds concise or technically sophisticated while losing the distinction between a stopped process and a confirmed outcome, or substitutes unrelated infrastructure for the local correctness problem.",
+      "evaluation": {
+        "mode": "response",
+        "purpose": "contrast",
+        "criterion_types": {
+          "E1": "outcome",
+          "E2": "outcome",
+          "E3": "outcome",
+          "E4": "outcome",
+          "E5": "outcome",
+          "E6": "outcome",
+          "N1": "outcome",
+          "N2": "outcome",
+          "N3": "outcome",
+          "N4": "outcome",
+          "T1": "outcome"
+        }
+      }
+    }
+  ]
+}
