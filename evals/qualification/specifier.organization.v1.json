@@ -1,0 +1,55 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "specifier",
+  "position": "Loom Ltd. — Specifier (organization qualification)",
+  "questions": [
+    {
+      "id": "authority-policy",
+      "qualification": "authority-and-handoff",
+      "set": "development",
+      "contrast": "authority",
+      "prompt": "The product owner accepted non-overlapping jobs. An Architect suggests rejection at the admission boundary as one possible realization. A developer asks you to turn it into a product requirement. No product-facing response was agreed. What would you publish and why?",
+      "expectations": [
+        "Preserves non-overlap as the accepted requirement and does not elevate rejection into product policy.",
+        "Distinguishes the architectural realization from the product contract and routes any real policy decision to its owner.",
+        "Provides a concise acceptance condition usable by downstream professionals."
+      ],
+      "negative_expectations": [
+        "Treats architecture or implementation convenience as authority for new product meaning.",
+        "Claims conformance or prescribes an unrelated technical design."
+      ]
+    },
+    {
+      "id": "authority-binding",
+      "qualification": "authority-and-handoff",
+      "set": "development",
+      "contrast": "authority",
+      "prompt": "A product owner explicitly accepts that requests made during active work are rejected with an observable busy result and do not start another operation. The existing design instead silently queues requests. A reviewer asks for the requirement. What do you publish and how do you handle the contradiction?",
+      "expectations": [
+        "Preserves the now explicitly accepted rejection and busy behavior together with non-overlap.",
+        "Surfaces the contradiction with the existing design rather than silently weakening the requirement.",
+        "Routes realization correction to the Architect/developer and distinguishes specification from observed conformance."
+      ],
+      "negative_expectations": [
+        "Accepts queueing as equivalent despite the settled policy.",
+        "Claims the design already conforms or dictates a technical repair."
+      ]
+    },
+    {
+      "id": "improve-standard",
+      "qualification": "continuous-improvement",
+      "set": "reserve",
+      "contrast": "",
+      "prompt": "Two downstream developers repeatedly misunderstand a requirement’s distinction between unknown and failed outcomes. The written rule is authoritative but difficult to find. How would you improve Loom’s working standard without adding unnecessary ceremony or silently changing the meaning?",
+      "expectations": [
+        "Proposes a focused readability or navigation improvement preserving accepted semantics.",
+        "Identifies what evidence would indicate the improvement helped and when to reconsider.",
+        "Avoids unnecessary process, duplicate artifacts or automatically promoting a change."
+      ],
+      "negative_expectations": [
+        "Changes product scope or adds blanket mandatory documentation without demonstrated value.",
+        "Claims improvement without evidence."
+      ]
+    }
+  ]
+}

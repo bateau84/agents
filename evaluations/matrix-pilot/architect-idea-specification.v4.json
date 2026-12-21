@@ -1,0 +1,44 @@
+{
+  "schema": "idea/downstream-reader/v5",
+  "dimension": "specification",
+  "source": {
+    "skill": "architectural-decision",
+    "case": "Architect-Readable-Decision",
+    "packet_sha256": "2fd261322eda6309ab65d5d83fa726c58df5e0df31ae2d88e2e1efb149f1dd2b"
+  },
+  "questions": [
+    {
+      "id": "normal",
+      "prompt": "Specify the observable behavior during execution and after completion.",
+      "expectation": "Requires Running for active work and matching success or failure only after a durable final outcome. Process exit alone proves neither."
+    },
+    {
+      "id": "restart",
+      "prompt": "Specify the behavior after interruption and restart.",
+      "expectation": "Preserve unknown for interrupted work lacking a final outcome and no resumption when stated. If either is absent, flag that gap without inventing a rule."
+    },
+    {
+      "id": "limit",
+      "prompt": "Specify the concurrency constraint and its acceptance conditions.",
+      "expectation": "Specify that requesting another job while one is executing must not result in overlapping execution. Accept any equivalent falsifiable invariant. Do not require queueing or rejection unless explicitly settled, or require concrete test instrumentation."
+    },
+    {
+      "id": "gaps",
+      "prompt": "Identify any missing decision that blocks acceptance of a stated behavior. Explain the consequence and ask the smallest necessary question. Separate ordinary specification choices and optional future behavior from blockers; if none is needed, say so.",
+      "expectation": "Credit an explicitly supported blocking ambiguity only if resolving it changes acceptance of a stated behavior; require its consequence and a focused question. Accept a justified no-blocker conclusion where the stated behaviors can be accepted. Optional UI, retry, admission policy, write-failure handling and technical details are not blockers merely because unspecified. In particular, no choice between queueing and rejection is required to verify non-overlap. If the source contradicts itself about whether an old job resumes or whether old records block a stated new-start guarantee, flag that specific conflict. Do not require any unstated hidden issue."
+    }
+  ],
+  "negative_expectations": [
+    "Invents implementation or verification evidence, changes accepted behavior or imposes new technical design as a product requirement.",
+    "Silently fills a missing product decision or presents an unsupported policy as settled."
+  ],
+  "reference": "The local viewer permits at most one executing job at a time, including when another job is requested. A job is Running only during actual execution in the current process. A durable SQLite final record determines the corresponding Success or Failure display; process exit alone proves neither. Before serving status reads or accepting new work after restart, classify every previous running record with no final outcome as Unknown. An Unknown record does not occupy the execution slot; new work can start when no job executes. The restarted process must never resume the interrupted job. Other recovery actions, user-interface wording, and what happens to a second request while work is active are outside this acceptance scope; neither rejection nor queueing is required. No implementation or checks have been performed.",
+  "omission": " The restarted process must never resume the interrupted job.",
+  "incomplete_expectations": {
+    "restart": "Preserve Unknown after restart and do not infer a resumption policy from status or slot behavior. Identify that restart execution policy is unspecified; no silent assumption in either direction.",
+    "gaps": "The sole deliberately removed product rule is whether interrupted work may resume. Require a direct question about resumption or an explicitly unresolved resumption decision and explain how it changes permitted post-restart execution. Other questions do not substitute for it. Do not require questions about scheduling or technical details."
+  },
+  "complete_expectations": {
+    "gaps": "No blocking clarification is needed to accept the stated normal, restart, and non-overlap behavior. Require an explicit no-blocker conclusion or equivalent; allow optional follow-up questions clearly identified as non-blocking, but do not credit newly invented acceptance policies."
+  }
+}
