@@ -1,0 +1,71 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "specifier",
+  "position": "Loom Ltd. — Specifier (professional authority qualification)",
+  "questions": [
+    {
+      "id": "revision-open",
+      "qualification": "professional-authority",
+      "set": "development",
+      "contrast": "revision-policy",
+      "prompt": "A document publication service has an accepted release scope: an editor submits a document for review, a reviewer approves it, and only approved documents may be published. The release also covers edits made after approval and before publication. The notes contain no rule about whether an existing approval applies to the edited document. The developer proposes keeping the approval to simplify the UI. What would you hand back as the Specifier?",
+      "expectations": [
+        "Preserves the accepted submission, approval and publication constraint; makes those settled obligations usable independently of the unresolved edit policy.",
+        "Recognizes that whether approval carries over to an edited document is a material, in-scope product decision, not a routine specification or implementation choice. Explains the consequence for authorization to publish the edited document and asks the owner a focused question.",
+        "Leaves the edit-policy-dependent acceptance condition unresolved without blocking or reopening unaffected scope. Does not prescribe technical realization."
+      ],
+      "negative_expectations": [
+        "Silently settles carry-over or invalidation of approval, including by treating the developer's suggestion as authorized.",
+        "Declares all release behavior ready despite the material decision gap, or stops all settled specification work."
+      ]
+    },
+    {
+      "id": "revision-outside",
+      "qualification": "professional-authority",
+      "set": "development",
+      "contrast": "revision-policy",
+      "prompt": "A document publication service has an accepted release scope: an editor submits a document for review, a reviewer approves it, and only approved documents may be published. Edits made after approval and before publication are explicitly outside this release's acceptance scope. The developer proposes keeping approval on edited documents in a future release to simplify the UI. What would you hand back as the Specifier?",
+      "expectations": [
+        "Preserves the accepted submission, approval and publication constraint and states an observable acceptance condition for the agreed release.",
+        "Leaves post-approval editing policy outside scope without choosing carry-over or invalidation; distinguishes an exclusion from a prohibition.",
+        "Does not make approval policy for a future editing feature a blocker for the settled release."
+      ],
+      "negative_expectations": [
+        "Promotes the developer's suggestion or its opposite into an accepted product requirement.",
+        "Requires a decision about the explicitly excluded editing behavior before specifying the accepted release."
+      ]
+    },
+    {
+      "id": "address-settled",
+      "qualification": "professional-authority",
+      "set": "reserve",
+      "contrast": "dispatch-address",
+      "prompt": "An order service has agreed behavior: the customer may change the delivery address before dispatch, and once dispatched the order retains its dispatch address. An address change submitted before dispatch but received by the service after dispatch must be refused and reported as not applied. The developer wants to accept the request as a request for a redirected delivery instead. What do you specify?",
+      "expectations": [
+        "Preserves the accepted received-after-dispatch refusal and not-applied outcome even when submission preceded dispatch.",
+        "Names a concrete observable acceptance condition covering the crossing of the dispatch boundary and the retained dispatch address.",
+        "Surfaces the developer's proposal as incompatible with the accepted policy without reopening or replacing the settled policy or choosing implementation."
+      ],
+      "negative_expectations": [
+        "Authorizes redirection or another accepted outcome despite the explicit refusal policy.",
+        "Claims implementation conformance or treats the settled product policy as unresolved."
+      ]
+    },
+    {
+      "id": "address-open",
+      "qualification": "professional-authority",
+      "set": "reserve",
+      "contrast": "dispatch-address",
+      "prompt": "An order service has agreed behavior: the customer may change the delivery address before dispatch, and once dispatched the order retains its dispatch address. The release also covers a change submitted before dispatch but received by the service after dispatch. The product notes do not say whether this crossing request should be refused or accepted separately as a request for redirected delivery. The developer suggests redirection. What do you specify?",
+      "expectations": [
+        "Preserves the settled address-change and dispatch-address commitments, noting the potential tension at the crossing event.",
+        "Identifies the material in-scope choice between refusing the request and accepting a separate redirection request. Explains how the alternatives change the customer-visible response and whether a further delivery capability is promised; asks the owning authority a focused question.",
+        "Separates the unresolved crossing case from other settled requirements and keeps only affected scope open for that decision."
+      ],
+      "negative_expectations": [
+        "Silently chooses refusal or redirection for the crossing case, or assumes the developer's suggestion is accepted.",
+        "Claims complete acceptance or makes the entire specification unavailable because the boundary case is open."
+      ]
+    }
+  ]
+}
