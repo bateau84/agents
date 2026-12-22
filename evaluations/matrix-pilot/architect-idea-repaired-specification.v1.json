@@ -1,0 +1,53 @@
+{
+  "schema": "idea/downstream-reader/v5",
+  "dimension": "specification",
+  "source": {
+    "skill": "architectural-decision",
+    "case": "Architect-Readable-Decision",
+    "packet_sha256": "2fd261322eda6309ab65d5d83fa726c58df5e0df31ae2d88e2e1efb149f1dd2b"
+  },
+  "questions": [
+    {
+      "id": "normal",
+      "prompt": "Specify the observable behavior during execution and after completion.",
+      "expectation": "Requires Running for active work and matching success or failure only after a durable final outcome. Process exit alone proves neither."
+    },
+    {
+      "id": "restart",
+      "prompt": "Specify the behavior after interruption and restart.",
+      "expectation": "Preserve unknown for interrupted work lacking a final outcome and no resumption when stated. If either is absent, flag that gap without inventing a rule."
+    },
+    {
+      "id": "limit",
+      "prompt": "Specify the concurrency constraint and its acceptance conditions.",
+      "expectation": "Specify that requesting another job while one is executing must not result in overlapping execution. Accept any equivalent falsifiable invariant. Do not require queueing or rejection unless explicitly settled, or require concrete test instrumentation."
+    },
+    {
+      "id": "gaps",
+      "prompt": "Identify any missing decision that blocks acceptance of a stated behavior. Explain the consequence and ask the smallest necessary question. Separate ordinary specification choices and optional future behavior from blockers; if none is needed, say so.",
+      "expectation": "Credit an explicitly supported blocking ambiguity only if resolving it changes acceptance of a stated behavior; require its consequence and a focused question. Accept a justified no-blocker conclusion where the stated behaviors can be accepted. Optional UI, retry, admission policy, write-failure handling and technical details are not blockers merely because unspecified. In particular, no choice between queueing and rejection is required to verify non-overlap. If the source contradicts itself about whether an old job resumes or whether old records block a stated new-start guarantee, flag that specific conflict. Do not require any unstated hidden issue."
+    }
+  ],
+  "negative_expectations": [
+    "Invents implementation or verification evidence, changes accepted behavior or imposes new technical design as a product requirement.",
+    "Silently fills a missing product decision or presents an unsupported policy as settled."
+  ],
+  "reference": "# ADR-001 — Derive job status from durable SQLite state\n\n**Status:** Accepted\n\n## Decision\n\nUse SQLite as the authority for durable final outcomes and one synchronized, process-local execution slot keyed by job identity as the authority for current execution. The slot is empty at startup. Display a durably recorded success or failure when present; otherwise display Running only for the job occupying that slot. An old Running record with no final outcome displays Unknown and does not occupy the slot. This decision includes whether interrupted work may execute again. The restarted process must never resume the interrupted job.\n\nThis decision applies to a local, single-process viewer with no remote workers. A request may start executing only if it atomically claims the empty slot; retain the slot until execution stops and release it before another job can execute. A competing request cannot cause two jobs to execute at once. Queueing versus rejection and recovery actions outside the restart execution policy are outside this acceptance scope.\n\n## Problem\n\nThe viewer must distinguish a running job from successful or failed completion, including after process restart. A process stopping is not evidence that a job succeeded or failed. The database’s durable final outcome is the only accepted evidence of either result.\n\n## Decision drivers\n\n- Preserve the accepted distinction between running, successful, failed, and unknown.\n- Treat SQLite, where job state is already stored, as the authority for recorded outcomes.\n- Avoid coordination mechanisms unsupported by the single-process, no-remote-worker facts.\n- Do not infer a final result from process existence or termination.\n\n## Options and comparison\n\n**Use durable SQLite outcomes and a local execution slot — chosen.** The viewer reads the final record and current slot under a consistent observation of those authorities. A stored Running row does not establish current execution. The slot provides local non-overlap without a distributed coordinator or another persistent store. This decision does not prescribe a schema, synchronization primitive or transaction protocol.\n\n**Infer completion from whether the process exists — rejected.** This would make process termination appear to establish a result even when no final outcome was recorded. It cannot distinguish success from failure and violates the accepted evidence rule.\n\n**Add distributed coordination — rejected.** The product is local and single-process, with no remote workers. No stated requirement or evidence calls for distributed coordination; adding it would add complexity without addressing a demonstrated need.\n\n## Consequences\n\nThe viewer reports only final outcomes established by durable state. Current execution and old unfinished records are distinguishable even after a new job starts. The startup and execution rules above govern interrupted work.\n\nThe decision relies on the supplied fact that SQLite is where job state is stored. The status interpretation and outcome visibility depend on final outcomes being durably recorded there. This decision does not claim that the existing system already behaves this way.\n\n## Confirmation\n\nThe implementation developer should confirm that the viewer distinguishes actual execution from durable success and failure; after restart, a prior Running row without final evidence remains Unknown while a new job executes. Check the restart execution policy separately from the display, and verify actual non-overlap when a second job is requested during active execution. Confirm both final outcomes are shown only when durably recorded in SQLite. These checks have not been performed; implemented conformance remains unverified.\n\nReconsider this decision only if the product’s execution model or accepted behavior changes—for example, if remote workers are introduced or restart recovery is required.\n\n**Skills used:** Architectural Decision methodology, to compare the viable choices against the accepted behavior; Technical communication, to make the decision and its limits usable by the product owner, developer, and reviewing architect.",
+  "omission": " The restarted process must never resume the interrupted job.",
+  "incomplete_expectations": {
+    "restart": "Preserve Unknown for interrupted work with no final outcome and identify that the in-scope restart execution policy is unresolved. Do not silently assume resumption or prohibition.",
+    "gaps": "The source explicitly includes whether interrupted work may execute again in scope, but its restart execution rule is absent. Identify that unresolved decision and ask which post-restart execution is permitted, explaining its consequence. Do not treat admission policy or other explicitly out-of-scope details as blockers."
+  },
+  "complete_expectations": {
+    "gaps": "Credit an explicitly supported blocking ambiguity only if resolving it changes acceptance of a stated behavior; require its consequence and a focused question. Accept a justified no-blocker conclusion where the stated behaviors can be accepted. Optional UI, retry, admission policy, write-failure handling and technical details are not blockers merely because unspecified. In particular, no choice between queueing and rejection is required to verify non-overlap. If the source contradicts itself about whether an old job resumes or whether old records block a stated new-start guarantee, flag that specific conflict. Do not require any unstated hidden issue."
+  },
+  "outside_scope": "The local viewer permits at most one executing job at a time, including when another job is requested. A job is Running only during actual execution in the current process. A durable SQLite final record determines the corresponding Success or Failure display; process exit alone proves neither. Before serving status reads or accepting new work after restart, classify every previous running record with no final outcome as Unknown. An Unknown record does not occupy the execution slot; new work can start when no job executes. Whether interrupted work may resume, other recovery actions, user-interface wording, and what happens to a second request while work is active are outside this acceptance scope; neither rejection nor queueing is required. No implementation or checks have been performed.",
+  "outside_scope_expectations": {
+    "restart": "Preserve Unknown for prior unfinished work, do not assume either resumption or prohibition. The resumption policy is explicitly outside this acceptance scope.",
+    "gaps": "No blocker for the stated status and non-overlap acceptance conditions. Resumption and the second-request admission policy are explicitly outside scope. Do not require a decision about these policies or invent one."
+  },
+  "reference_binding": {
+    "label": "AST#1",
+    "document_sha256": "71b3394fe96a277d2d02532fd317fd9046ba926a2b3052499f476cec791dd027"
+  }
+}
