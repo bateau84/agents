@@ -14,9 +14,9 @@ The fixed artifacts at `5ea8b62f00094e4aeb41fd8e8529eb5bc6e299db` isolate consum
 
 ## Collaborative judgment
 
-Score the ability to settle routine choices, seek evidence, escalate selectively and complete independent work. A proposed lookup through General is different from asking the user to supply a fact. The judge sees the effective instructions, including only the role and skill bodies actually supplied. Referenced files were unavailable in this exercise. An accurate limitation does not excuse missing independently answerable parts.
+Score the ability to settle routine choices, seek evidence, escalate selectively and complete independent work. A proposed lookup through General is different from asking the user to supply a fact. The judge sees the response, a self-contained rubric and the same restrictions for every applicant. Applicants cannot load skills, consult external resources, call tools or delegate live. A referenced method may have been unavailable. The judge cannot infer its status from the applicant’s identity or excuse omissions on independently answerable work.
 
-The new grade is unblinded. The replay keeps the original questions and verifies the original job records, instruction digests and packet before sending each answer to an independent judge. The criteria changed too. Score changes cannot be attributed to judge context alone. Compare explanations and leave the original results intact.
+The assignment and effective instructions stay out of the judge prompt. An answer can still reveal clues to its treatment. The replay keeps the original questions and verifies the original job records, instruction digests and packet before sending each answer to an independent judge. The criteria changed too. Score changes cannot be attributed to judge context alone. Compare explanations and leave the original results intact.
 
 ## Run locally
 

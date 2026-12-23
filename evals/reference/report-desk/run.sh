@@ -17,7 +17,7 @@ skills=$(cd "${SKILLS_ROOT:-$base/skills}" && pwd)
 agents=$(cd "${AGENTS_ROOT:-$base/agents}" && pwd)
 old=c11c5e415ec1ab61318c039076c05783b59e73ca
 new=63fa24c7f977dd09182c2d3f99b647500f8f924f
-framework=bca54a4c393622df713d474c9b8ef691364bf718
+framework=1195f3697240ee3ce76d41d71d7affc39b2fa311
 sources=()
 if [[ $scope == replay || $scope == all ]]; then
   (( $# )) || { echo 'Pass original Report Desk run roots after the scope.' >&2; exit 2; }
@@ -45,7 +45,7 @@ work=$(mktemp -d "$(dirname "$skills")/.report-desk-tools-XXXXXXXX")
 echo "Private run directory $out"
 git -C "$skills" archive "$framework" scripts skills/architectural-decision | tar -x -C "$work"
 cd "$work"
-printf 'original=%s\ncandidate=%s\nskills=%s\njudge=effective-instructions/v1 (unblinded)\n' "$old" "$new" "$framework" > "$out/revisions.txt"
+printf 'original=%s\ncandidate=%s\nskills=%s\njudge=shared-restrictions/v1 (treatment-blind)\n' "$old" "$new" "$framework" > "$out/revisions.txt"
 cp "$here"/*.json "$out/"
 for name in "${stages[@]}"; do
   git -C "$agents" show "$old:agents/$name.md" > "$out/$name.original.md"
