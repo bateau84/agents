@@ -6,6 +6,17 @@ umask 077
   echo 'Usage: suite.sh plan|live INPUT.tar.gz CODER_REV BUS_REV' >&2; exit 2
 }
 mode=$1
+if [[ $mode == live ]]; then
+  missing=()
+  for name in IMAGE TARGET_MODEL JUDGE_MODEL; do
+    if [[ -z ${!name:-} ]]; then missing+=("$name"); fi
+  done
+  if (( ${#missing[@]} )); then
+    echo "Missing or empty live settings: ${missing[*]}. Export these in the calling shell." >&2
+    echo "Use a full local Podman image ID (podman images --no-trunc) and provider/model IDs. No calls made." >&2
+    exit 2
+  fi
+fi
 input=$(realpath -e "$2")
 here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 base=${BASE:-"$HOME/git/bateau84"}
@@ -35,7 +46,6 @@ for stage in "${stages[@]}"; do
 done
 echo 'Maximum 8 new producer, 22 reader, 44 judge and 3 report calls. Planning uses zero.'
 [[ $mode == live ]] || exit 0
-: "${IMAGE:?}" "${TARGET_MODEL:?}" "${JUDGE_MODEL:?}"
 root="$SKILLS_ROOT/.skill-evals"
 mkdir -p "$root"
 out=$(mktemp -d "$root/architecture-study-XXXXXXXX")
