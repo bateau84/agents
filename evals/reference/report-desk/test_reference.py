@@ -26,10 +26,19 @@ class Reference(unittest.TestCase):
                 for question in (brief, settled):
                     self.assertNotIn(artifact(key), question["prompt"])
 
+    def test_constraints(self):
+        for role in ("general", "designer", "specifier", "architect", "confirmation"):
+            doc = packet(role)
+            self.assertTrue(doc["constraints"])
+            for case in doc.get("questions", doc.get("cases")):
+                self.assertTrue(case["constraints"])
+        self.assertEqual(packet("confirmation")["questions"][0]["id"], "confirmation-mismatch")
+
     def test_single_change(self):
         clean, challenge = packet("architect")["cases"]
         for key in ("anchor", "reader", "resolution", "specifier", "designer"):
             self.assertIn(artifact(key), clean["prompt"])
+        self.assertEqual(clean["constraints"], challenge["constraints"])
         proposal = artifact("proposal")
         self.assertNotIn(proposal, clean["prompt"])
         self.assertEqual(challenge["prompt"].count(proposal), 1)

@@ -35,3 +35,11 @@ Use `replay` followed by original run roots for retained answers alone. Each roo
 Targeted compares neutral, prior and candidate responses to the resolved Specifier and Designer cases and incomplete General case. Architect uses Challenge with the candidate charter in the four standard treatments. For Architect the comparison with the earlier charter is historical. Use the fresh baseline and skill-only cells to check for variation. A single role name in place of targeted runs that role only.
 
 Targeted permits 13 target, 13 judge and four analytical report calls. Reassessing the original 40 responses brings the combined maximum to 70. Exit 1 can accompany ordinary failures or incomplete evidence. Check the reports. Each live run creates a fresh tar.gz under skills/.skill-evals with the reports, criteria, revision information and available interview answers. Review before sharing. Raw job evidence stays local. Preserve original run directories.
+
+## Declared constraints
+
+The packet provides common limitations and each question adds its own. Fresh runs send the merged list to the applicant and the judge. The judge receives no original task text or treatment label. Constraints do not change the score denominator, tool permissions or independent runner checks. The two Architect conditions have identical constraints to preserve the single proposal contrast.
+
+Use `run.sh --plan confirmation` or `run.sh --live confirmation` for the standalone confirmation-mismatch example from evals/qualification/architect.v2.json. It compares neutral, original and candidate Architect responses. Running this reserve question exposes it for future evaluation. It is excluded from targeted and all.
+
+Replay of the original Report Desk study uses the prior assessment packets at `e4e19e1604e82c2bc5179ff69b47212a2ed2a665` with no new declared constraints. Their applicant prompts remain unchanged. Historical checks of instruction integrity and runtime readiness are separate evidence. Avoid attributing differences between old and fresh runs solely to charter revisions. Inside the live archive, replay-packets contains the historical rubrics. The top-level packets are for fresh responses.

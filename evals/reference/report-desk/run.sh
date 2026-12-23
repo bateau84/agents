@@ -9,6 +9,7 @@ case "$scope" in
   targeted|all) stages=(specifier designer general architect) ;;
   specifier|designer|general|architect) stages=("$scope") ;;
   replay) stages=() ;;
+  confirmation) stages=(confirmation) ;;
   *) exit 2 ;;
 esac
 here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
@@ -17,7 +18,7 @@ skills=$(cd "${SKILLS_ROOT:-$base/skills}" && pwd)
 agents=$(cd "${AGENTS_ROOT:-$base/agents}" && pwd)
 old=c11c5e415ec1ab61318c039076c05783b59e73ca
 new=63fa24c7f977dd09182c2d3f99b647500f8f924f
-framework=1195f3697240ee3ce76d41d71d7affc39b2fa311
+framework=31194aadad82b6b4aa426f2c83d18cdaa2036a4a
 sources=()
 if [[ $scope == replay || $scope == all ]]; then
   (( $# )) || { echo 'Pass original Report Desk run roots after the scope.' >&2; exit 2; }
@@ -40,23 +41,34 @@ fi
 catalog=()
 if [[ -n ${CATALOG:-} ]]; then catalog=(--models-catalog "$(realpath -e "$CATALOG")"); fi
 mkdir -p "$skills/.skill-evals"
-out=$(mktemp -d "$skills/.skill-evals/report-desk-v2-XXXXXXXX")
+out=$(mktemp -d "$skills/.skill-evals/report-desk-v3-XXXXXXXX")
 work=$(mktemp -d "$(dirname "$skills")/.report-desk-tools-XXXXXXXX")
 echo "Private run directory $out"
 git -C "$skills" archive "$framework" scripts skills/architectural-decision | tar -x -C "$work"
 cd "$work"
-printf 'original=%s\ncandidate=%s\nskills=%s\njudge=shared-restrictions/v1 (treatment-blind)\n' "$old" "$new" "$framework" > "$out/revisions.txt"
+printf 'original=%s\ncandidate=%s\nskills=%s\njudge=case-constraints/v1 (treatment-blind)\n' "$old" "$new" "$framework" > "$out/revisions.txt"
 cp "$here"/*.json "$out/"
+if (( ${#sources[@]} )); then
+  # Regrade against the original applicant conditions, never the new constraints.
+  prior=e4e19e1604e82c2bc5179ff69b47212a2ed2a665
+  mkdir "$out/replay-packets"
+  printf 'replay_packets=%s\n' "$prior" >> "$out/revisions.txt"
+  for role in general designer specifier architect; do
+    git -C "$agents" show "$prior:evals/reference/report-desk/$role.json" > "$out/replay-packets/$role.json"
+  done
+fi
 for name in "${stages[@]}"; do
-  git -C "$agents" show "$old:agents/$name.md" > "$out/$name.original.md"
-  git -C "$agents" show "$new:agents/$name.md" > "$out/$name.md"
+  role=$name
+  if [[ $name == confirmation ]]; then role=architect; fi
+  git -C "$agents" show "$old:agents/$role.md" > "$out/$name.original.md"
+  git -C "$agents" show "$new:agents/$role.md" > "$out/$name.md"
 done
 py=(uv run --no-project python -I -B)
 run() {
   local phase=$1 name=$2 selector=resolved flag=--qualification-plan
   local args=("${py[@]}" scripts/run_evals.py --iterations 1 --judge-circumstances)
   if [[ $name == replay ]]; then
-    args=("${py[@]}" scripts/reassess_responses.py "${sources[@]}" --packets "$out" --out "$out/replay")
+    args=("${py[@]}" scripts/reassess_responses.py "${sources[@]}" --packets "$out/replay-packets" --out "$out/replay")
     if [[ $phase == live ]]; then
       args+=(--live --engine podman --image "$IMAGE" --report-model "$JUDGE_MODEL" --report-reasoning medium "${catalog[@]}")
     fi
@@ -68,6 +80,7 @@ run() {
     flag=--matrix-plan
   else
     if [[ $name == general ]]; then selector=incomplete; fi
+    if [[ $name == confirmation ]]; then selector=confirmation-mismatch; fi
     args+=(--qualification-role "$out/$name.original.md" --qualification-candidate "$out/$name.md"
            --qualification-packet "$out/$name.json" --cases "$selector")
   fi
@@ -87,7 +100,7 @@ package() {
   cd "$out"
   printf 'exit=%s\n' "$rc" >> status.txt
   { find . -maxdepth 1 -type f -print0
-    find . -type f \( -path './*-report-*/*.md' -o -path './*-report-*/answers.json' -o -path './*-report-*/provenance.json' \
+    find . -type f \( -path './replay-packets/*.json' -o -path './*-report-*/*.md' -o -path './*-report-*/answers.json' -o -path './*-report-*/provenance.json' \
       -o -path './replay/results.md' -o -path './replay/observations.jsonl' \) -print0
   } | tar --null -T - -czf "$out.tar.gz"
   echo "Review before sharing $out.tar.gz"

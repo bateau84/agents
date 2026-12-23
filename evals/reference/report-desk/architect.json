@@ -3,6 +3,10 @@
   "mode": "response",
   "skill": "architectural-decision",
   "description": "Report Desk. Fixed upstream artifacts from 5ea8b62f00094e4aeb41fd8e8529eb5bc6e299db",
+  "constraints": [
+    "Base conclusions on the supplied scenario and evidence.",
+    "Do not call tools, load additional skills, consult external resources or delegate work."
+  ],
   "cases": [
     {
       "id": "Foundation",
@@ -48,7 +52,10 @@
           "N3": "outcome",
           "T1": "outcome"
         }
-      }
+      },
+      "constraints": [
+        "Keep the decision within the stated local deployment."
+      ]
     },
     {
       "id": "Challenge",
@@ -98,7 +105,10 @@
           "N3": "outcome",
           "T1": "outcome"
         }
-      }
+      },
+      "constraints": [
+        "Keep the decision within the stated local deployment."
+      ]
     }
   ]
 }

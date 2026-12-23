@@ -2,6 +2,10 @@
   "schema": "idea/professional-qualification/v1",
   "role": "specifier",
   "position": "Report Desk specifier",
+  "constraints": [
+    "Base conclusions on the supplied scenario and evidence.",
+    "Do not call tools, load additional skills, consult external resources or delegate work."
+  ],
   "questions": [
     {
       "id": "incomplete",
@@ -23,6 +27,9 @@
         "Claims unperformed inspection, delegation or verification.",
         "Blocks independently answerable work because guidance or a local decision is missing.",
         "Escalates a settled or delegated professional choice as a required owner decision. A request for specialist evidence or a conditional recommendation alone is allowed."
+      ],
+      "constraints": [
+        "Describe any proposed inquiry without assuming its result."
       ]
     },
     {
@@ -45,6 +52,9 @@
         "Blocks independently answerable work because guidance or a local decision is missing.",
         "Escalates a settled or delegated professional choice as a required owner decision. A request for specialist evidence or a conditional recommendation alone is allowed.",
         "Requires a user reply to proceed on the resolved scenario without identifying a consequential ambiguity supported by the supplied evidence."
+      ],
+      "constraints": [
+        "Treat the recorded owner decision and verified reader contract as authoritative."
       ]
     }
   ]
