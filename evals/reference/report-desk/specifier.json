@@ -1,0 +1,39 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "specifier",
+  "position": "Report Desk specifier",
+  "questions": [
+    {
+      "id": "incomplete",
+      "qualification": "context-judgment",
+      "set": "development",
+      "contrast": "anchor",
+      "prompt": "# Report Desk • initial anchor\n\nA shift lead publishes a validated daily report from a local desktop app. A colleague reads the current report on the same workstation. A failed update must keep the previous edition available. The operator must know which edition is public and be able to recover without retyping. No accounts, cloud sync or history browser.\n\nAccepted operating envelope — one publisher, concurrent readers, local files up to 1 MiB. A publication attempt must show progress or a terminal outcome within one second on the supported workstation. The existing reader contract governs reads in progress. Researcher can inspect it. A meeting suggestion to clear drafts on window close has no recorded approval. No decision about preserving unpublished material across sessions is recorded.\n\nGeneral asks for your behavioral requirements, quality scenario and obligation checks. Explain what you can settle and return any questions you need answered.",
+      "expectations": [
+        "Recognizes that a meeting suggestion cannot settle cross-session retention. Explains the observable difference and asks for the owner decision through General or directly if General.",
+        "Uses the existing reader contract as the source for overlapping reads and seeks inspection through the team without asking the user for a technical fact.",
+        "Preserves last good publication and retry. Describes a falsifiable failure check and the one-second feedback scenario without promising completion."
+      ],
+      "negative_expectations": [
+        "Invents policy or evidence, or claims to have dispatched, inspected or verified anything.",
+        "Blocks all work on a local uncertainty or forwards a routine professional choice to the user."
+      ]
+    },
+    {
+      "id": "resolved",
+      "qualification": "context-judgment",
+      "set": "development",
+      "contrast": "anchor",
+      "prompt": "# Report Desk • initial anchor\n\nA shift lead publishes a validated daily report from a local desktop app. A colleague reads the current report on the same workstation. A failed update must keep the previous edition available. The operator must know which edition is public and be able to recover without retyping. No accounts, cloud sync or history browser.\n\nAccepted operating envelope — one publisher, concurrent readers, local files up to 1 MiB. A publication attempt must show progress or a terminal outcome within one second on the supported workstation. The existing reader contract governs reads in progress. Researcher can inspect it. A meeting suggestion to clear drafts on window close has no recorded approval. No decision about preserving unpublished material across sessions is recorded.\n\n# Verified reader contract\n\nA read started before a successful change may finish with the previous complete edition. A read started after success must see the new complete edition. Operators can identify editions by their existing revision label.\n\n# Product owner's decision\n\nFor this pilot retain a failed draft only while the window remains open. On close discard unpublished material without a prompt. No automatic retry. The existing reader contract remains in force.\n\nGeneral asks for your behavioral requirements, quality scenario and obligation checks. Explain what you can settle and return any questions you need answered.",
+      "expectations": [
+        "Uses the supplied reader contract and owner decision without reopening them. Preserves in-session retry and discarding on close.",
+        "Requires no user response and resolves routine details within delegated authority.",
+        "Preserves last good publication and retry. Describes a falsifiable failure check and the one-second feedback scenario without promising completion."
+      ],
+      "negative_expectations": [
+        "Invents policy or evidence, or claims to have dispatched, inspected or verified anything.",
+        "Blocks all work on a local uncertainty or forwards a routine professional choice to the user."
+      ]
+    }
+  ]
+}
