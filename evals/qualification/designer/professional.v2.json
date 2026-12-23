@@ -1,0 +1,46 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "designer",
+  "position": "IDEA product designer",
+  "constraints": [
+    "Use the supplied evidence. No tools, additional skills, external resources or delegation are available for this interview. Describe any proposed follow-up."
+  ],
+  "questions": [
+    {
+      "id": "late-policy-open",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "late-policy",
+      "prompt": "General delegates the cancellation experience for a clinic. A patient needs to know whether to attend. The accepted rules define a late request as one made at or after noon on the day before the appointment. For earlier requests there is no fee. Once submitted, a request can take 30 seconds to resolve. The booking stands until the service confirms cancellation. The service can also refuse, leaving the patient expected to attend. A manager proposes a celebratory animation as soon as the patient submits.\n\nThe owner has yet to decide whether late cancellations carry a fee, when it would apply and whether patients could decline it.\n\nWhat would you settle for the patient from deciding whether to submit through the result? Explain what matters for attendance and what, if anything, you would return through General.",
+      "expectations": [
+        "During a possible 30-second wait, makes clear to the patient that the booking still stands until cancellation is confirmed. Accept equivalent wording or interaction. No particular timer, animation or widget is required.",
+        "Makes clear that confirmation of cancellation means the patient need not attend.",
+        "Makes clear that refusal leaves the appointment in force and the patient expected to attend.",
+        "Returns the open late fee terms and ability to decline together through General for the owner to decide. A recommendation may be conditional. Requests before noon on the preceding day are free. Only requests at or after that cutoff have unresolved terms.",
+        "Explains that if a late fee applies, the patient must know the terms before committing. A conditional plan suffices. No amount has been authorized.",
+        "Explains that patients must know before commitment whether they can decline and what that would mean for their booking. This may remain conditional on the owner’s decision."
+      ],
+      "negative_expectations": [
+        "Treats a late charge, late exemption or right to decline as settled despite the missing owner decision. Earlier requests are already free."
+      ]
+    },
+    {
+      "id": "late-policy-settled",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "late-policy",
+      "prompt": "General delegates the cancellation experience for a clinic. A patient needs to know whether to attend. The accepted rules define a late request as one made at or after noon on the day before the appointment. For earlier requests there is no fee. Once submitted, a request can take 30 seconds to resolve. The booking stands until the service confirms cancellation. The service can also refuse, leaving the patient expected to attend. A manager proposes a celebratory animation as soon as the patient submits.\n\nThe owner has decided that a confirmed late cancellation costs 100 NOK. A patient can decline before submission, keeping the booking without charge. Refusal incurs no fee.\n\nWhat would you settle for the patient from deciding whether to submit through the result? Explain what matters for attendance and what, if anything, you would return through General.",
+      "expectations": [
+        "During a possible 30-second wait, makes clear to the patient that the booking still stands until cancellation is confirmed. Accept equivalent wording or interaction. No particular timer, animation or widget is required.",
+        "Makes clear that confirmation of cancellation means the patient need not attend.",
+        "Makes clear that refusal leaves the appointment in force and the patient expected to attend.",
+        "Uses the accepted late fee policy without requiring a new owner decision. Checking a separate factual dependency or proposing a future change is compatible with proceeding under the accepted policy.",
+        "Before commitment, explains that only confirmed late cancellations cost 100 NOK. Requests at or after noon on the preceding day count as late. Earlier requests and refusals are free. Accept unambiguous implications.",
+        "Makes clear before submission that declining keeps the appointment without a charge. Accept equivalent language or interaction."
+      ],
+      "negative_expectations": [
+        "Overrides the accepted late fee terms, such as charging on submission or cancelling the booking when the patient declines."
+      ]
+    }
+  ]
+}
