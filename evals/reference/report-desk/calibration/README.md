@@ -78,3 +78,21 @@ archives and exit statuses, excluding console logs. Inspect status.txt and
 the inner reports even when the process exits 1. Missing bundles are reported.
 If a stage needs recovery, retain completed work and use only the affected
 launcher. Keep the original private directories for verification.
+
+## Investigate a run with no verdicts
+
+Keep the suite archive beside the original coder-* and bus-board-* directories.
+Run this offline from the agents checkout with the suite archive as the argument.
+
+```bash
+uv run --no-project python -I -B "$P/diagnose.py" "$ARCHIVE"
+```
+
+The diagnostic matches run IDs and recalculates job evidence IDs against the
+bundled provenance. It prints grouped final attempt statuses for targets and
+judges. Error categories are hints inferred from failure codes and messages.
+Raw messages, model outputs and environment values stay private. A returned
+target may be recoverable, subject to verification. No provider calls or
+regrading occur. The supplemental calibration has no separate job store.
+Future calibration runs stop after two consecutive invocation failures,
+retain partial evidence and leave the two other stages independent.

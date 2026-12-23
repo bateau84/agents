@@ -89,6 +89,11 @@ def report(records):
                                    source_sha256=SOURCE, policy_sha256=digest(POLICY), target_calls=0)
 
 
+def unavailable(records):
+    return len(records) >= 2 and all(
+        r["assessment"].get("reason") == "invocation-failed" for r in records[-2:])
+
+
 def main():
     mode, source, dest, *args = sys.argv[1:]
     items = cohort(Path(source))
@@ -113,6 +118,9 @@ def main():
                 rec = score(item, invoke)
                 records.append(rec)
                 print(json.dumps(rec, ensure_ascii=False), file=stream, flush=True)
+                if unavailable(records):
+                    print("Two consecutive judge invocation failures. Stopping calibration.", flush=True)
+                    break
     finally:
         markdown, status = report(records)
         (out / "status.json").write_text(json.dumps(status))

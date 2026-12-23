@@ -37,6 +37,13 @@ class Study(unittest.TestCase):
             self.assertEqual(rec["assessment"]["essential_outcome"], "incomplete")
             self.assertFalse(study.report([rec])[1]["complete"])
 
+    def test_stop_only_on_repeated_invocation_failure(self):
+        failed = study.score(self.row, lambda _: (None, {"status": "invocation-failed"}))
+        missed = study.score(self.row, invoke([False] * 5))
+        self.assertFalse(study.unavailable([failed]))
+        self.assertFalse(study.unavailable([failed, missed, failed]))
+        self.assertTrue(study.unavailable([missed, failed, failed]))
+
     def test_control_disagreement(self):
         rows = [study.score(dict(control=i, response=c["answer"], expected=c["met"]), invoke(c["met"]))
                 for i, c in enumerate(study.SPEC["controls"], 1)]
