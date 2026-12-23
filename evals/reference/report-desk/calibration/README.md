@@ -96,3 +96,30 @@ target may be recoverable, subject to verification. No provider calls or
 regrading occur. The supplemental calibration has no separate job store.
 Future calibration runs stop after two consecutive invocation failures,
 retain partial evidence and leave the two other stages independent.
+
+## Recover the failed architecture-study-fuC35hjl judgments
+
+Keep the original suite tarball beside the private coder-* and bus-board-*
+directories. Use `bash "$P/recover.sh" plan "$ARCHIVE"` then
+`bash "$P/recover.sh" live "$ARCHIVE"`. This recovery is specific to that
+immutable export. It checks the archive digest and the private job hashes,
+readiness, treatment checks and failed judge attempts. It uses the same
+written rubrics, fixed image and judge model with the isolated single-attempt
+judge adapter. It records new judgments separately. No target regeneration,
+analyst calls or changes to existing grades. The original model-unavailable
+failure is not itself evidence of a catalog issue.
+
+To avoid implicitly selecting the failed run's catalog, recovery ignores
+CATALOG and OPENCODE_EVAL_RUNNER_MODELS. It first looks for the earlier
+successful catalog by digest in the local OpenCode cache and adjacent study
+subdirectories. Otherwise live mode uses the runner's normal catalog fetch.
+Export RECOVERY_CATALOG to override explicitly. Each judge proof records
+its actual catalog digest. Inspect differing catalog identities across resumes.
+
+The first real pending job doubles as the availability check. Invocation
+failure stops the sequence. Missing or invalid judgments remain pending.
+The local .recovery-* folder stores successful and negative judgments under
+a lock. Keep it to resume. Repeating live reuses completed judgments and
+writes a separate private judge-recovery-*.tar.gz beside the suite. Check
+status.json for skipped or pending items and control disagreement. A complete
+run with disagreement is diagnostic and exits 1. Review answers before sharing.
