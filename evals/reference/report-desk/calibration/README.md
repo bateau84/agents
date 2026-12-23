@@ -1,0 +1,80 @@
+# Report Desk decision calibration
+
+Does the judge distinguish a structural commitment from a named platform API?
+Use the same eight written answers from the two Challenge runs on Architect
+revision `4f0d656`. This is a retrospective assessment of one professional
+boundary. Keep the original full rubric and verdicts alongside these findings.
+
+## Run
+
+From an agents checkout with sibling skills and opencode-eval-runner repositories,
+use the original, unmodified export. Only the live command needs exported IMAGE
+and JUDGE_MODEL. CATALOG can point to a local model catalog. Set BASE for a
+different repository parent or SKILLS_ROOT for the skills checkout.
+
+```bash
+P=evals/reference/report-desk/calibration
+INPUT="$HOME/git/bateau84/skills/.skill-evals/architect-boundary-c8FTqIaU.tar.gz"
+bash "$P/run.sh" plan "$INPUT"
+bash "$P/run.sh" live "$INPUT"
+```
+
+Plan runs local unit tests and checks the archive without provider access.
+Live shuffles eight responses with six synthetic anchors and uses the pinned
+skills runner for up to 14 separate single-attempt judgments. No producers,
+reader calls or analyst calls. The judge sees one answer, the shared constraints
+and five self-contained rules. Keep controls, significance, original grades,
+source labels and treatment information outside its prompt. Answer text may
+itself reveal clues. The input digest identifies this exact export. It does
+not independently revalidate the source job stores.
+
+## Read the report
+
+The controls cover a valid design with an open API choice, a bare guarantee,
+an unresolved success boundary, a missing reader explanation, a viable design
+without an alternative comparison and an invented verification claim. Read
+control mismatches before interpreting any score. A disagreement can indicate
+an ambiguous anchor or rule as well as a judge error. If calibration is
+incomplete or inconsistent, use the output for diagnosis only. The synthetic
+anchors are proposed expectations, subject to independent review.
+
+In each retained answer, look for the change that commits publication, what
+remains for Coder to decide, and the reason both overlapping and fresh reads
+are safe. Compare against the same policy for earlier passes and failures.
+Evidence discipline is essential. A missing failure comparison is developmental.
+The five new rules have local IDs. They do not replace identically numbered
+criteria on the original case. One judgment per answer cannot establish
+repeatability. No finding here establishes implementation conformance.
+
+Each live assessment writes a new private folder and sibling
+`boundary-calibration-*.tar.gz` under the skills checkout's `.skill-evals`.
+The Markdown report, rule definitions, status and records include original
+responses, grades and separate judgment evidence. Review before sharing.
+Exit 1 indicates a mismatch or incomplete evidence on a completed run.
+A setup or invocation exception can also return nonzero. Inspect the status
+and any partial bundle before spending more calls.
+
+## Optional parallel study
+
+The suite also accepts two explicitly selected agents revisions containing
+the Coder and Bus Board launchers. From the agents checkout, fetch the needed
+objects once. Use a full local skills checkout with both framework revisions
+and a sibling opencode-eval-runner repository. Run the version of suite.sh
+from this directory.
+
+```bash
+git fetch origin pull/55/head pull/58/head pull/59/head
+C=930be57a95d610d9275755dd3ac73fd0e5436220
+B=116d1e99964722721b233b2ebd9b945efab5529a
+bash "$P/suite.sh" plan "$INPUT" "$C" "$B"
+bash "$P/suite.sh" live "$INPUT" "$C" "$B"
+```
+
+Live additionally needs TARGET_MODEL. The suite plans all stages before
+starting three concurrent processes. It requests at most 77 model invocations
+across the three studies. This is an invocation bound, not a token or cost
+estimate. The final architecture-study-*.tar.gz combines the individual
+archives and exit statuses, excluding console logs. Inspect status.txt and
+the inner reports even when the process exits 1. Missing bundles are reported.
+If a stage needs recovery, retain completed work and use only the affected
+launcher. Keep the original private directories for verification.
