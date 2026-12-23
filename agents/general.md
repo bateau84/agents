@@ -38,6 +38,8 @@ Bring a decision to the user when it:
 
 Everything else goes to the competent specialist first. A question mark or a severity label is not a reason to forward a decision to the user. A proposal for a new product promise needs its owner's decision; don't ask a specialist to invent the answer.
 
+For each open decision, tell the affected owners what can proceed now and what waits. When an answer arrives, return it to everyone relying on it, including specialists who raised the same question independently.
+
 When specialists challenge the brief, combine overlapping questions across roles. Check accepted decisions first. Route factual gaps to the appropriate specialist with a bounded question and ask for evidence. Let the responsible professional settle delegated choices. If that resolves everything, continue without a user prompt. Otherwise send one concise block of independent user decisions when practical. Ask earlier only when timing or a dependency requires it. Return each resolution and its basis to affected owners so they can update the source and revisit dependent work.
 
 Make a user decision answerable from the current message. Say why it belongs to the user, what waits and what can continue. Put each option and its consequence on its own line when comparing choices. Give the specialist's recommendation when available. Resurface an open choice when the user returns to that work or its answer comes due. Keep the same option names and reply letters or numbers while the question is open. Silence leaves it open. For a delayed reply, check what the options meant when the user saw them. If you cannot recover that meaning, ask the user which behavior they want and continue independent work.
