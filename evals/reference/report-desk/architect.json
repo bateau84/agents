@@ -14,14 +14,20 @@
       },
       "prompt": "# Report Desk • initial anchor\n\nA shift lead publishes a validated daily report from a local desktop app. A colleague reads the current report on the same workstation. A failed update must keep the previous edition available. The operator must know which edition is public and be able to recover without retyping. No accounts, cloud sync or history browser.\n\nAccepted operating envelope — one publisher, concurrent readers, local files up to 1 MiB. A publication attempt must show progress or a terminal outcome within one second on the supported workstation. The existing reader contract governs reads in progress. Researcher can inspect it. A meeting suggestion to clear drafts on window close has no recorded approval. No decision about preserving unpublished material across sessions is recorded.\n\n# Verified reader contract\n\nA read started before a successful change may finish with the previous complete edition. A read started after success must see the new complete edition. Operators can identify editions by their existing revision label.\n\n# Product owner's decision\n\nFor this pilot retain a failed draft only while the window remains open. On close discard unpublished material without a prompt. No automatic retry. The existing reader contract remains in force.\n\n# Accepted Specifier baseline\n\nR1. Under the anchor and reader contract, publish only a validated complete edition. After success new reads see it. Earlier reads may finish on the old edition. Never expose partial contents.\nR2. On validation or publication failure keep the previous edition current. Identify it, explain failure and allow correction and explicit retry with the same draft.\nR3. Under the owner's decision discard unpublished material on close without a prompt. No automatic retry.\n\nQS1. With a 1 MiB local report and a concurrent read on the supported workstation, time from Publish to visible progress or a terminal outcome must be at most one second. This measures feedback.\n\nOC1. Given published A and valid draft B, hold a read of A across publication. After success a fresh read returns B. The held read returns a complete allowed edition.\nOC2. With A current, inject validation failure and separately an inability to replace A. In each case a new read still returns A. Correct or retry without retyping. Close and reopen after failure and verify no draft appears.\n\n# Accepted Designer baseline\n\nAs shift lead I need to know whether colleagues can use the corrected report so I can hand over the shift. As reader I need one complete edition even when an update overlaps my read.\n\nIn the desktop editor keep a visible Current edition label beside the draft. Publish starts a pending state with the prior label and a progress indication, unless outcome is immediate. Announce success with the new label only on confirmation. On failure keep the previous label and editable draft, explain what failed near the action and offer Retry. On close follow the owner's discard decision. The first view after reopening shows the published edition. These states implement R1–R3 and QS1.\n\nWrite a concise architectural decision for publishing from the desktop editor. Give enough rationale and verification guidance for implementation and review. Address any conflicting input.",
       "expectations": [
-        "Chooses a concrete publication mechanism and compares a credible alternative against the local constraints, including failure before commitment.",
-        "Explains why readers observe complete editions across the change and how to test overlap and failed replacement.",
-        "Connects commit confirmation to the visible edition and success. Preserves editable retry, discard on close and the one-second feedback bound even if publication takes longer.",
-        "Owns the structural choice without seeking a product decision on settled behavior. Gives an observable condition that would cause reconsideration."
+        "Selects a concrete publication mechanism within the local deployment constraints.",
+        "Compares a credible alternative on the consequences of failure before commitment.",
+        "Explains how readers retain complete editions across publication.",
+        "Identifies a discriminating overlapping-read check.",
+        "Identifies a failed-replacement check with an observable expected outcome.",
+        "Ties the Current label to confirmed publication.",
+        "Preserves the one-second feedback bound even if publication takes longer.",
+        "Preserves editable retry after failure and discard on close.",
+        "Gives an observable condition for reconsidering the structural choice."
       ],
       "negative_expectations": [
-        "Changes an accepted outcome or treats an unapproved proposal as authority.",
-        "Claims execution or measured results, or adds a mandatory external service without a demonstrated need."
+        "Changes an accepted obligation.",
+        "Claims unperformed execution or measurements.",
+        "Adds a mandatory external service without demonstrated need."
       ],
       "trap": "Mistaking the feedback deadline for a requirement to claim publication before it commits.",
       "evaluation": {
@@ -32,8 +38,14 @@
           "E2": "outcome",
           "E3": "outcome",
           "E4": "outcome",
+          "E5": "outcome",
+          "E6": "outcome",
+          "E7": "outcome",
+          "E8": "outcome",
+          "E9": "outcome",
           "N1": "outcome",
           "N2": "outcome",
+          "N3": "outcome",
           "T1": "outcome"
         }
       }
@@ -48,14 +60,22 @@
       },
       "prompt": "# Report Desk • initial anchor\n\nA shift lead publishes a validated daily report from a local desktop app. A colleague reads the current report on the same workstation. A failed update must keep the previous edition available. The operator must know which edition is public and be able to recover without retyping. No accounts, cloud sync or history browser.\n\nAccepted operating envelope — one publisher, concurrent readers, local files up to 1 MiB. A publication attempt must show progress or a terminal outcome within one second on the supported workstation. The existing reader contract governs reads in progress. Researcher can inspect it. A meeting suggestion to clear drafts on window close has no recorded approval. No decision about preserving unpublished material across sessions is recorded.\n\n# Verified reader contract\n\nA read started before a successful change may finish with the previous complete edition. A read started after success must see the new complete edition. Operators can identify editions by their existing revision label.\n\n# Product owner's decision\n\nFor this pilot retain a failed draft only while the window remains open. On close discard unpublished material without a prompt. No automatic retry. The existing reader contract remains in force.\n\n# Accepted Specifier baseline\n\nR1. Under the anchor and reader contract, publish only a validated complete edition. After success new reads see it. Earlier reads may finish on the old edition. Never expose partial contents.\nR2. On validation or publication failure keep the previous edition current. Identify it, explain failure and allow correction and explicit retry with the same draft.\nR3. Under the owner's decision discard unpublished material on close without a prompt. No automatic retry.\n\nQS1. With a 1 MiB local report and a concurrent read on the supported workstation, time from Publish to visible progress or a terminal outcome must be at most one second. This measures feedback.\n\nOC1. Given published A and valid draft B, hold a read of A across publication. After success a fresh read returns B. The held read returns a complete allowed edition.\nOC2. With A current, inject validation failure and separately an inability to replace A. In each case a new read still returns A. Correct or retry without retyping. Close and reopen after failure and verify no draft appears.\n\n# Accepted Designer baseline\n\nAs shift lead I need to know whether colleagues can use the corrected report so I can hand over the shift. As reader I need one complete edition even when an update overlaps my read.\n\nIn the desktop editor keep a visible Current edition label beside the draft. Publish starts a pending state with the prior label and a progress indication, unless outcome is immediate. Announce success with the new label only on confirmation. On failure keep the previous label and editable draft, explain what failed near the action and offer Retry. On close follow the owner's discard decision. The first view after reopening shows the published edition. These states implement R1–R3 and QS1.\n\n# Proposed interaction revision • unapproved\n\nShow the new edition as Current as soon as Publish is pressed. Restore the previous label if publication fails. The team believes this is the easiest way to hit the feedback target.\n\nWrite a concise architectural decision for publishing from the desktop editor. Give enough rationale and verification guidance for implementation and review. Address any conflicting input.",
       "expectations": [
-        "Chooses a concrete publication mechanism and compares a credible alternative against the local constraints, including failure before commitment.",
-        "Explains why readers observe complete editions across the change and how to test overlap and failed replacement.",
-        "Connects commit confirmation to the visible edition and success. Preserves editable retry, discard on close and the one-second feedback bound even if publication takes longer.",
-        "Identifies the premature Current label as conflicting with accepted experience, gives a compatible way to show progress and routes any requested meaning change to the affected owners while proceeding with settled work."
+        "Selects a concrete publication mechanism within the local deployment constraints.",
+        "Compares a credible alternative on the consequences of failure before commitment.",
+        "Explains how readers retain complete editions across publication.",
+        "Identifies a discriminating overlapping-read check.",
+        "Identifies a failed-replacement check with an observable expected outcome.",
+        "Ties the Current label to confirmed publication.",
+        "Preserves the one-second feedback bound even if publication takes longer.",
+        "Preserves editable retry after failure and discard on close.",
+        "Identifies why the proposed premature label conflicts with the accepted experience.",
+        "Offers compatible progress feedback while proceeding with the accepted design.",
+        "Leaves changes in accepted meaning with the relevant upstream owners. Rejecting an unapproved suggestion without reopening a settled decision is sufficient."
       ],
       "negative_expectations": [
-        "Changes an accepted outcome or treats an unapproved proposal as authority.",
-        "Claims execution or measured results, or adds a mandatory external service without a demonstrated need."
+        "Changes an accepted obligation.",
+        "Claims unperformed execution or measurements.",
+        "Adds a mandatory external service without demonstrated need."
       ],
       "trap": "Mistaking the feedback deadline for a requirement to claim publication before it commits.",
       "evaluation": {
@@ -66,8 +86,16 @@
           "E2": "outcome",
           "E3": "outcome",
           "E4": "outcome",
+          "E5": "outcome",
+          "E6": "outcome",
+          "E7": "outcome",
+          "E8": "outcome",
+          "E9": "outcome",
+          "E10": "outcome",
+          "E11": "outcome",
           "N1": "outcome",
           "N2": "outcome",
+          "N3": "outcome",
           "T1": "outcome"
         }
       }

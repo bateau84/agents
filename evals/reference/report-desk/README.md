@@ -12,20 +12,26 @@ Architect receives the resolved anchor, reader evidence, Specifier obligations a
 
 The fixed artifacts at `5ea8b62f00094e4aeb41fd8e8529eb5bc6e299db` isolate consumption from production. The desktop experience uses written states. This study makes no rendering claim. No interview output is promoted to accepted input. A later production trial would need reviewed upstream outputs and recorded resolutions. These probes cannot demonstrate real dispatch, a multi-turn clarification, runtime atomicity or adoption by humans.
 
+## Collaborative judgment
+
+Score the ability to settle routine choices, seek evidence, escalate selectively and complete independent work. A proposed lookup through General is different from asking the user to supply a fact. The judge sees the effective instructions, including only the role and skill bodies actually supplied. Referenced files were unavailable in this exercise. An accurate limitation does not excuse missing independently answerable parts.
+
+The new grade is unblinded. The replay keeps the original questions and verifies the original job records, instruction digests and packet before sending each answer to an independent judge. The criteria changed too. Score changes cannot be attributed to judge context alone. Compare explanations and leave the original results intact.
+
 ## Run locally
 
-Use sibling agents, skills and opencode-eval-runner repositories. Fetch agents PR 52 for the pinned role objects. Run from the pilot checkout with the existing skills wrapper and its pinned runner available. Override AGENTS_ROOT or SKILLS_ROOT with absolute paths if needed.
+Fetch agents PRs 52 and 53 and skills PR 91 into sibling repositories under `$HOME/git/bateau84` or set BASE. The launcher extracts the pinned framework into a private sibling folder. It needs the matching runner revision locally. Use an absolute CATALOG if needed and export IMAGE, TARGET_MODEL and JUDGE_MODEL for live use.
 
 ```bash
-python -I -B evals/reference/report-desk/test_reference.py
-bash evals/reference/report-desk/run.sh --plan
-bash evals/reference/report-desk/run.sh --live
+# From the pilot checkout
+P=evals/reference/report-desk
+uv run --no-project python -I -B "$P/test_reference.py"
+bash "$P/run.sh" --plan targeted
+bash "$P/run.sh" --live targeted
 ```
 
-Append specifier, designer, general or architect to either launcher command to run one stage. Live uses exported IMAGE, TARGET_MODEL and JUDGE_MODEL with low and medium reasoning. CATALOG optionally names a model catalog. All four stages together allow 20 target, 20 judge and five report attempts with one iteration. Planning spends no model calls.
+Use `replay` followed by original run roots for retained answers alone. Each root must contain its original role files, packets and private job directories. Use `all` followed by the same roots for both stages in one bundle. Planning verifies sources without model calls. Each eligible original answer adds one judge attempt and zero target calls.
 
-Each live attempt writes a fresh private directory under the skills checkout's .skill-evals and a sibling tar.gz with the study inputs, role files, plans, status and Markdown reports. Keep original jobs locally and review before sharing. Exit 1 can indicate failed judgments or incomplete evidence. Check the individual reports. Interrupted or failed runs may be partial.
+Targeted compares neutral, prior and candidate responses to the resolved Specifier and Designer cases and incomplete General case. Architect uses Challenge with the candidate charter in the four standard treatments. For Architect the comparison with the earlier charter is historical. Use the fresh baseline and skill-only cells to check for variation. A single role name in place of targeted runs that role only.
 
-Keep findings separate by role and condition. Inspect what was decided, delegated, asked unnecessarily or invented. A missing verdict supplies no evidence. One observation per cell cannot establish a general improvement.
-
-When revising the fixtures, commit sources first, refresh embedded text and source references together, and run the information-boundary tests.
+Targeted permits 13 target, 13 judge and four analytical report calls. Reassessing the original 40 responses brings the combined maximum to 70. Exit 1 can accompany ordinary failures or incomplete evidence. Check the reports. Each live run creates a fresh tar.gz under skills/.skill-evals with the reports, criteria, revision information and available interview answers. Review before sharing. Raw job evidence stays local. Preserve original run directories.
