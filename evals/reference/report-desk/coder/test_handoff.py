@@ -6,6 +6,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import handoff as h
+import ownership
 
 
 class HandoffTests(unittest.TestCase):
@@ -28,6 +29,21 @@ class HandoffTests(unittest.TestCase):
         rows[next(iter(rows))][-1] = h.COMPLETE
         with self.assertRaises(ValueError):
             h.build(rows)
+
+    def test_assignment_contrasts(self):
+        questions = ownership.build()["questions"]
+        self.assertEqual([q["id"] for q in questions], ["inventory", "local-choice", "protocol"])
+        for q in questions:
+            self.assertEqual(q["contrast"], "publication")
+            self.assertTrue(q["prompt"].startswith(ownership.TASK))
+            self.assertTrue(q["prompt"].endswith(ownership.ENDING))
+            self.assertTrue(all(rule not in q["prompt"] for rule in q["expectations"]))
+        by_id = {q["id"]: q["prompt"] for q in questions}
+        self.assertIn(ownership.SETTLED, by_id["inventory"])
+        self.assertNotIn(ownership.KNOWN, by_id["inventory"])
+        self.assertIn(ownership.SETTLED + ownership.KNOWN, by_id["local-choice"])
+        self.assertIn(ownership.KNOWN, by_id["protocol"])
+        self.assertNotIn(ownership.SETTLED, by_id["protocol"])
 
     def test_wrong_cohort(self):
         import tempfile
