@@ -2,6 +2,8 @@
 
 Standalone agent instructions in [`agents/`](agents/).
 
+[IDEA artifact lifecycle and decision authority](IDEA.md) defines who can settle a gap and what downstream work may rely on.
+
 ## Specialists own interpretation and method
 
 Receiving specialists reconstruct the accepted assignment from its purpose,
