@@ -48,7 +48,7 @@ class Recovery(unittest.TestCase):
                 grade = dict(schema=JUDGE_SCHEMA, passed=False, violations=[], trap_observed=False,
                              trap_evidence="none", summary="missing", expectations=[
                                  dict(id=f"E{i}", met=False, evidence="missing") for i in range(1, 6)])
-                return json.dumps(grade), dict(status="available", model=r.MODEL,
+                return json.dumps(grade), dict(status="available", model=r.MODEL, image=r.IMAGE, reasoning="medium",
                                                prompt_sha256=r.digest(prompt.encode()))
             r.resume(cache, tasks, records, failed, invoke)
             self.assertEqual(list(failed), ["b"])
@@ -57,6 +57,10 @@ class Recovery(unittest.TestCase):
             r.resume(cache, tasks, saved, {}, invoke)
             self.assertEqual(len(calls), 3)
             self.assertEqual(len(r.saved(cache, tasks)), 2)
+            saved["a"]["assessment"]["classification"] = "pass"
+            (cache / "a.json").write_text(json.dumps(saved["a"]))
+            with self.assertRaisesRegex(ValueError, "inconsistent"):
+                r.saved(cache, tasks)
 
 
 if __name__ == "__main__":

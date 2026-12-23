@@ -123,3 +123,23 @@ a lock. Keep it to resume. Repeating live reuses completed judgments and
 writes a separate private judge-recovery-*.tar.gz beside the suite. Check
 status.json for skipped or pending items and control disagreement. A complete
 run with disagreement is diagnostic and exits 1. Review answers before sharing.
+
+## What the reader comparison can establish
+
+The Coder stage is a direct reading exercise. It removes Task-manager to
+isolate what someone can recover from the decision alone. In normal delivery
+Task-manager turns the accepted design into work with scope, dependencies and
+verification duties. Coder implements it, Reviewer checks it and unresolved
+findings return for correction. This study observes none of those transitions.
+
+If a reader blocks on the complete reference, investigate the reader and
+the assignment before attributing the block to Architect. Distinguish an
+unknown deployment fact from a delegated technical choice and from a missing
+structural decision. Escalation is only one possible response to uncertainty.
+
+To test the recovery helpers without the private cohort, copy recover.py,
+diagnose.py, calibrate.py, policy.json and test_*.py beside the pinned
+framework's scripts directory and run each test file with python -I -B.
+On resume the recovery checks the recorded judge configuration and recomputes
+the verdict from the saved structured grade. This checks consistency. The
+original provider response bytes are unavailable for independent verification.

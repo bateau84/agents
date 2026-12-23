@@ -169,6 +169,14 @@ def saved(cache, tasks):
             if (record["source"] != source or result["judge"]["prompt_sha256"] != digest(prompt.encode())
                     or result["judge"]["model"] != MODEL or result["classification"] not in ("pass", "fail")):
                 raise ValueError("incompatible recovery checkpoint")
+            # Recompute the host verdict, including unscored dimensions and controls.
+            # The retained grade is already parsed, so original output bytes are unavailable.
+            proof = result["judge"]
+            raw = json.dumps(result.get("raw_grade", result["grade"]))
+            if (proof.get("status") != "available" or proof.get("image") != IMAGE
+                    or proof.get("reasoning") != "medium"
+                    or grade(key, source, data, lambda _: (raw, proof)) != record):
+                raise ValueError("inconsistent recovery checkpoint")
             records[key] = record
     return records
 
