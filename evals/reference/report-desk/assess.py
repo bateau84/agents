@@ -181,6 +181,9 @@ def main():
                            ("confirmation", "confirmation-mismatch"), ("architect", "Challenge")):
         for t in (("B", "A", "S", "AS") if role == "architect" else ("B", "A", "C")):
             expected["fresh",role,question,t] = 1
+    identities = [(r["source_run"], r["source"]["evidence_id"]) for r, _, _ in rows]
+    if len(set(identities)) != len(rows):
+        raise ValueError("duplicate assessment evidence")
     if Counter((r["phase"],r["role"],r["question"],r["treatment"]) for r,_,_ in rows) != expected:
         raise ValueError("expected the combined v3 study and separate confirmation cohort")
     live = args.mode in ("confirmation", "live")
@@ -213,7 +216,7 @@ def main():
     finally:
         (out / "results.md").write_text(report(records))
         (out / "status.json").write_text(json.dumps(dict(mode=args.mode, rows=len(records), expected=56,
-            missing_evidence=incomplete, policy_sha256=POLICY_ID, target_calls=0)))
+            missing_evidence=incomplete or len(records) != len(rows), policy_sha256=POLICY_ID, target_calls=0)))
         bundle = Path(str(out) + ".tar.gz")
         with tarfile.open(bundle, "x:gz") as archive:
             for path in [HERE / "assessment.json", *sorted(out.iterdir())]:

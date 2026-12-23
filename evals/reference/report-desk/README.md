@@ -20,7 +20,14 @@ The assignment and effective instructions stay out of the judge prompt. An answe
 
 ## Run locally
 
-Fetch agents PRs 52 and 53 and skills PR 91 into sibling repositories under `$HOME/git/bateau84` or set BASE. The launcher extracts the pinned framework into a private sibling folder. It needs the matching runner revision locally. Use an absolute CATALOG if needed and export IMAGE, TARGET_MODEL and JUDGE_MODEL for live use.
+Use updated agents and skills main branches in sibling repositories under `$HOME/git/bateau84` or set BASE. The historical v3 experiment pins two charter revisions and earlier packets from before the squash merges. Fetch those objects once from the agents checkout.
+
+```bash
+git fetch origin refs/pull/52/head:refs/report-desk/charters refs/pull/53/head:refs/report-desk/packets
+```
+
+For a focused Challenge run against a different Architect revision, pass a local commit as the third argument to `run.sh --plan architect REV` or `run.sh --live architect REV`. This records the resolved commit and runs four treatments with up to four target, four judge and one report invocation. Keep these runs separate from the pinned v3 cohort.
+The launcher extracts the pinned framework into a private sibling folder. It needs the matching runner revision locally. Use an absolute CATALOG if needed and export IMAGE, TARGET_MODEL and JUDGE_MODEL for live use.
 
 ```bash
 # From the pilot checkout
@@ -46,7 +53,7 @@ Replay of the original Report Desk study uses the prior assessment packets at `e
 
 ## Assess the v3 results without regenerating responses
 
-Use the original combined v3 run directory (40 exported historical judgments and 13 fresh answers) and the separate confirmation directory (three answers). Keep raw jobs intact. Fetch skills PR 92 for the policy engine. The following commands run from this pilot checkout.
+Use the original combined v3 run directory (40 exported historical judgments and 13 fresh answers) and the separate confirmation directory (three answers). Keep raw jobs intact. The following commands run from this pilot checkout.
 
 ```bash
 bash evals/reference/report-desk/assess.sh plan "$STUDY" "$CONFIRMATION"

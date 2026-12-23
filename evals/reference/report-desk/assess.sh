@@ -7,7 +7,7 @@ study=$(realpath -e "$2")
 confirmation=$(realpath -e "$3")
 here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 skills=$(cd "${SKILLS_ROOT:-${BASE:-$HOME/git/bateau84}/skills}" && pwd)
-framework=ab76e3be8b45da18b76638c0c9825e786fafff31
+framework=d417253ca6e7207a5d3e60dfd7821864cdf6c8e7
 args=()
 case "$mode" in
   live|confirmation)

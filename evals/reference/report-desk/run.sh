@@ -18,7 +18,11 @@ skills=$(cd "${SKILLS_ROOT:-$base/skills}" && pwd)
 agents=$(cd "${AGENTS_ROOT:-$base/agents}" && pwd)
 old=c11c5e415ec1ab61318c039076c05783b59e73ca
 new=63fa24c7f977dd09182c2d3f99b647500f8f924f
-framework=31194aadad82b6b4aa426f2c83d18cdaa2036a4a
+framework=d5a040151f66a435d6c2b3451f8ee92accd9e832
+if [[ $scope == architect && $# == 1 ]]; then
+  new=$(git -C "$agents" rev-parse --verify --end-of-options "$1^{commit}")
+  shift
+fi
 sources=()
 if [[ $scope == replay || $scope == all ]]; then
   (( $# )) || { echo 'Pass original Report Desk run roots after the scope.' >&2; exit 2; }
@@ -43,6 +47,7 @@ if [[ -n ${CATALOG:-} ]]; then catalog=(--models-catalog "$(realpath -e "$CATALO
 mkdir -p "$skills/.skill-evals"
 out=$(mktemp -d "$skills/.skill-evals/report-desk-v3-XXXXXXXX")
 work=$(mktemp -d "$(dirname "$skills")/.report-desk-tools-XXXXXXXX")
+trap 'rm -rf -- "$work"' EXIT
 echo "Private run directory $out"
 git -C "$skills" archive "$framework" scripts skills/architectural-decision | tar -x -C "$work"
 cd "$work"
@@ -97,6 +102,7 @@ for name in "${stages[@]}"; do echo "Plan $name"; run plan "$name"; done
 package() {
   local rc=$?
   trap - EXIT
+  rm -rf -- "$work"
   cd "$out"
   printf 'exit=%s\n' "$rc" >> status.txt
   { find . -maxdepth 1 -type f -print0
