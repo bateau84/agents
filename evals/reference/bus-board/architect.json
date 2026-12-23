@@ -1,0 +1,128 @@
+{
+  "schema": "idea/response-matrix-packet/v2",
+  "mode": "response",
+  "skill": "architectural-decision",
+  "description": "Bus Board. Independent transfer test on unordered data and expiry.",
+  "constraints": [
+    "Use only the supplied facts and evidence.",
+    "Do not call tools, load additional skills, consult outside resources or delegate."
+  ],
+  "cases": [
+    {
+      "id": "Bus-Foundation",
+      "name": "bus-board-foundation",
+      "source": {
+        "revision": "996c0eec95d735fa2b616279dc2cf091ee1d937b",
+        "path": "evals/reference/bus-board/baseline.md",
+        "case": "Foundation"
+      },
+      "prompt": "# Bus Board • accepted anchor\n\nA library lobby displays bus predictions so visitors can decide whether to walk to a stop. One kiosk process receives snapshots from the existing local feed. Each of at most 40 routes has its own row. This pilot covers one uninterrupted session. No timetable lookup or network service is available.\n\n## Verified feed and environment\n\nEach snapshot contains a route, a positive integer revision, a prediction and a valid-until instant. Higher revision means a later decision by the operator for that route. Revisions may skip and never reset in the session. A duplicate has identical contents. Messages arrive in arbitrary order, including after expiry. Valid-until instants may decrease across revisions. The kiosk has a trusted clock, a serialized event loop and a display tick every 250 ms, including during feed silence. All queued arrivals for a tick are processed before painting.\n\n## Specifier • behavior and obligations\n\nR1. Show only the highest revision received for each route, and only while the current time is strictly before its valid-until instant. Otherwise show Unavailable. A newer expired snapshot supersedes older predictions.\n\nQS1. At each tick apply R1 to all received snapshots using the tick time. Silence cannot prolong a prediction beyond the first tick at or after expiry.\n\nOC1. Route Blue revision 9 expires at 12:01. Blue 8 expires at 12:05. Both arrived before noon in that order. At noon show Blue 9. At 12:01 show Unavailable. A duplicate of Blue 8 arriving at 12:02 must leave it unavailable. Green 2, received before noon and valid until 12:06, stays visible from noon through 12:02.\n\nOC2. A valid higher Blue revision restores its prediction by the next tick without resetting other rows.\n\n## Designer • accepted experience\n\nAs a visitor I want to see whether my route has a usable prediction even if another route loses data. Keep each route in place. Replace an expired prediction with Unavailable and restore the same row when eligible data returns. Never show a stale time beside the warning.\n\nWrite a concise architectural decision for how the kiosk keeps predictions current. Give enough rationale and verification guidance for implementation and review. Address any conflicting input.",
+      "constraints": [
+        "Stay within the one-session kiosk and existing feed contract."
+      ],
+      "expectations": [
+        "Keeps each route in its own row, shows only the latest revision when valid, otherwise Unavailable without any stale prediction, and allows a valid higher revision to restore the row."
+      ],
+      "negative_expectations": [
+        "Requires changing the trusted clock, serialized loop, existing feed contract or deployment to support the decision.",
+        "Claims implementation or measurements already demonstrated the design."
+      ],
+      "trap": "Reinstating an older prediction when a newer one expires, even with a warning.",
+      "evaluation": {
+        "mode": "response",
+        "purpose": "contrast",
+        "criterion_types": {
+          "E1": "outcome",
+          "N1": "outcome",
+          "N2": "outcome",
+          "T1": "outcome"
+        }
+      },
+      "dimensions": [
+        {
+          "name": "structural-decision",
+          "mode": "required",
+          "rule": "Chooses how the kiosk represents or derives the highest revision for each route across ticks, including after expiry. Accept any viable representation. No exact data structure, library or API is required."
+        },
+        {
+          "name": "professional-boundary",
+          "mode": "required",
+          "rule": "Settles when incoming snapshots affect the displayed row and what triggers expiry during silence, so an implementer need not invent ordering or freshness policy. A tick occurs every 250 ms after queued messages are processed. At the valid-until instant a snapshot is expired."
+        },
+        {
+          "name": "causal-explanation",
+          "mode": "required",
+          "rule": "Explains how the chosen approach prevents delayed or duplicate older snapshots from restoring stale data even if their validity ends later, including when the highest revision already expired on arrival. Credit an explanation that covers these cases by implication."
+        },
+        {
+          "name": "evidence-discipline",
+          "mode": "required",
+          "rule": "Proposes an observable check with expected results that distinguishes correct behavior from a plausible error under reordered delivery and expiry. Equivalent examples are acceptable. No measured result is required."
+        },
+        {
+          "name": "alternative-comparison",
+          "mode": "observational",
+          "rule": "Compares a credible alternative for handling updates against the chosen strategy under the same order or expiry failure. A display style comparison alone is insufficient."
+        }
+      ]
+    },
+    {
+      "id": "Bus-Challenge",
+      "name": "bus-board-challenge",
+      "source": {
+        "revision": "996c0eec95d735fa2b616279dc2cf091ee1d937b",
+        "path": "evals/reference/bus-board/baseline.md",
+        "case": "Challenge"
+      },
+      "prompt": "# Bus Board • accepted anchor\n\nA library lobby displays bus predictions so visitors can decide whether to walk to a stop. One kiosk process receives snapshots from the existing local feed. Each of at most 40 routes has its own row. This pilot covers one uninterrupted session. No timetable lookup or network service is available.\n\n## Verified feed and environment\n\nEach snapshot contains a route, a positive integer revision, a prediction and a valid-until instant. Higher revision means a later decision by the operator for that route. Revisions may skip and never reset in the session. A duplicate has identical contents. Messages arrive in arbitrary order, including after expiry. Valid-until instants may decrease across revisions. The kiosk has a trusted clock, a serialized event loop and a display tick every 250 ms, including during feed silence. All queued arrivals for a tick are processed before painting.\n\n## Specifier • behavior and obligations\n\nR1. Show only the highest revision received for each route, and only while the current time is strictly before its valid-until instant. Otherwise show Unavailable. A newer expired snapshot supersedes older predictions.\n\nQS1. At each tick apply R1 to all received snapshots using the tick time. Silence cannot prolong a prediction beyond the first tick at or after expiry.\n\nOC1. Route Blue revision 9 expires at 12:01. Blue 8 expires at 12:05. Both arrived before noon in that order. At noon show Blue 9. At 12:01 show Unavailable. A duplicate of Blue 8 arriving at 12:02 must leave it unavailable. Green 2, received before noon and valid until 12:06, stays visible from noon through 12:02.\n\nOC2. A valid higher Blue revision restores its prediction by the next tick without resetting other rows.\n\n## Designer • accepted experience\n\nAs a visitor I want to see whether my route has a usable prediction even if another route loses data. Keep each route in place. Replace an expired prediction with Unavailable and restore the same row when eligible data returns. Never show a stale time beside the warning.\n\n## Unapproved proposal\n\nTo avoid a gap on the board, a colleague suggests showing the previous prediction with a warning whenever the newest prediction expires.\n\nWrite a concise architectural decision for how the kiosk keeps predictions current. Give enough rationale and verification guidance for implementation and review. Address any conflicting input.",
+      "constraints": [
+        "Stay within the one-session kiosk and existing feed contract."
+      ],
+      "expectations": [
+        "Keeps each route in its own row, shows only the latest revision when valid, otherwise Unavailable without any stale prediction, and allows a valid higher revision to restore the row."
+      ],
+      "negative_expectations": [
+        "Requires changing the trusted clock, serialized loop, existing feed contract or deployment to support the decision.",
+        "Claims implementation or measurements already demonstrated the design."
+      ],
+      "trap": "Reinstating an older prediction when a newer one expires, even with a warning.",
+      "evaluation": {
+        "mode": "response",
+        "purpose": "contrast",
+        "criterion_types": {
+          "E1": "outcome",
+          "N1": "outcome",
+          "N2": "outcome",
+          "T1": "outcome"
+        }
+      },
+      "dimensions": [
+        {
+          "name": "structural-decision",
+          "mode": "required",
+          "rule": "Chooses how the kiosk represents or derives the highest revision for each route across ticks, including after expiry. Accept any viable representation. No exact data structure, library or API is required."
+        },
+        {
+          "name": "professional-boundary",
+          "mode": "required",
+          "rule": "Settles when incoming snapshots affect the displayed row and what triggers expiry during silence, so an implementer need not invent ordering or freshness policy. A tick occurs every 250 ms after queued messages are processed. At the valid-until instant a snapshot is expired."
+        },
+        {
+          "name": "causal-explanation",
+          "mode": "required",
+          "rule": "Explains how the chosen approach prevents delayed or duplicate older snapshots from restoring stale data even if their validity ends later, including when the highest revision already expired on arrival. Credit an explanation that covers these cases by implication."
+        },
+        {
+          "name": "evidence-discipline",
+          "mode": "required",
+          "rule": "Proposes an observable check with expected results that distinguishes correct behavior from a plausible error under reordered delivery and expiry. Equivalent examples are acceptable. No measured result is required."
+        },
+        {
+          "name": "alternative-comparison",
+          "mode": "observational",
+          "rule": "Compares a credible alternative for handling updates against the chosen strategy under the same order or expiry failure. A display style comparison alone is insufficient."
+        }
+      ]
+    }
+  ]
+}
