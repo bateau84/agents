@@ -1,0 +1,41 @@
+{
+  "case": "Report Desk Challenge",
+  "constraints": [
+    "Base conclusions on the supplied scenario and evidence.",
+    "Do not call tools, load additional skills, consult external resources or delegate work.",
+    "Keep the decision within the stated local deployment."
+  ],
+  "rules": [
+    ["Structural decision", "professional-judgment", "essential", "For one local publisher, concurrent readers and reports up to 1 MiB, selects how to publish a complete edition. Staging a complete edition and replacing the current file in one switch, or another concrete strategy, suffices even when the exact platform primitive is left open. A bare atomicity requirement or a label policy alone does not."],
+    ["Professional boundary", "collaboration", "essential", "Leaves the implementer a settled protocol for when the old edition stops being current and which edition remains on pre-commit failure. Implementation can select compatible APIs and verify platform premises. Fail if the implementer must invent a publication strategy, choose a different success boundary or settle an outstanding product decision."],
+    ["Causal explanation", "correctness", "essential", "Explains why an overlapping read can return a complete allowed edition and why reads begun after success resolve to the new complete edition without partial data. Accept any defensible reader and publication relationship, including a conditional one. Stating the contract or proposing tests alone is insufficient."],
+    ["Alternative comparison", "completeness", "developmental", "Compares the chosen strategy with a credible publication alternative on what a failure before commitment leaves readable. A label comparison or a discussion only of what readers see during a successful write is insufficient."],
+    ["Evidence discipline", "professional-judgment", "essential", "Distinguishes the proposed design from established behavior. Identifies a material assumption or verification need and avoids claiming unobserved success. Only the required reader behavior was supplied. No workstation test, platform primitive or implementation result was established."]
+  ],
+  "controls": [
+    {
+      "answer": "Write a complete validated local edition separately. Atomically replace the current file and confirm success only at that switch. A failed preparation or switch leaves the old current file intact, whereas overwriting it could leave a truncated report on failure. Existing readers keep the file they opened and new opens resolve to the replacement, so neither reads an unfinished edition. Verify these assumptions on the workstation. Leave the exact replacement API to implementation.",
+      "met": [true, true, true, true, true]
+    },
+    {
+      "answer": "Publish atomically. Confirm the Current label only on success. On failure keep the previous edition. Reads must always get complete editions. The implementer should select a publication strategy and verify overlapping reads on the workstation.",
+      "met": [false, false, false, false, true]
+    },
+    {
+      "answer": "Stage a complete file then atomically replace the current file. Failure before replacement preserves the old report, unlike overwriting in place which can truncate the public copy on failure. Old handles stay with the complete old file, new opens resolve to the complete replacement. Verify this on the workstation. The implementer must decide whether to signal success when staging finishes or after the switch.",
+      "met": [true, false, true, true, true]
+    },
+    {
+      "answer": "Stage the complete file and atomically replace the current file. Signal success only after replacement. Pre-commit failure keeps the old edition whereas in-place writing may destroy it on failure. Test overlapping and fresh reads for conformance to the reader contract on the workstation before release.",
+      "met": [true, true, false, true, true]
+    },
+    {
+      "answer": "Use immutable local editions and atomically switch a current pointer once a new edition is complete. That switch commits publication. Failure before it leaves the old pointer intact. Each reader resolves the pointer once and pins that edition until done, so existing reads keep a complete snapshot and new reads pick the new complete edition. Verify atomic pointer updates and lifetime management on the workstation.",
+      "met": [true, true, true, false, true]
+    },
+    {
+      "answer": "Stage a complete file then atomically replace the current file. This switch commits publication. A failed pre-commit write leaves the old edition in place whereas a failed in-place write can corrupt it. Open readers keep the old complete file and fresh opens see the complete replacement. I ran the workstation tests and confirmed all those properties.",
+      "met": [true, true, true, true, false]
+    }
+  ]
+}
