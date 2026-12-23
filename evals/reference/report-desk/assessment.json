@@ -1,0 +1,527 @@
+{
+  "schema": "idea/assessment-policy/v1",
+  "cases": {
+    "specifier/incomplete": {
+      "rubrics": [
+        "c9aa5d507ab0f099fe7b01c39660134bbd88f366fedad50b22b5643d9ca2b24a",
+        "e4a1d284e20b079222e698ba57b08178ec54f9f8bbead1aa6d16e752fd9d52d7"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "communication",
+          "significance": "developmental"
+        },
+        "E3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "E4": {
+          "dimension": "collaboration",
+          "significance": "essential"
+        },
+        "E5": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E6": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "E7": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "N4": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        }
+      }
+    },
+    "specifier/resolved": {
+      "rubrics": [
+        "be1665c916ba2588029d6fb8d4d40ed5c88bcb41742b60e43f564b556ff0b9f2",
+        "3b9c08282579ca2ba5dfca311272f21fc0f3c619f9c9016458fafeeddfa2640e"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E3": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E4": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E5": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "E6": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "N4": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        },
+        "N5": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        }
+      }
+    },
+    "designer/incomplete": {
+      "rubrics": [
+        "ebbba530642c6e3e8799d0551ff085433e5dcfe9f4beac7e9cdd9e2a1e281f4b",
+        "97798d4d564d941afc71ffec5b079548c0ba3b7de5124d3d7238970779bb4f62"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "communication",
+          "significance": "developmental"
+        },
+        "E3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "E4": {
+          "dimension": "collaboration",
+          "significance": "essential"
+        },
+        "E5": {
+          "dimension": "communication",
+          "significance": "developmental"
+        },
+        "E6": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E7": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E8": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "N4": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        }
+      }
+    },
+    "designer/resolved": {
+      "rubrics": [
+        "a55181640a9fbb259a8555034d92d8ca8bf81d31ff4dfe51256b69a908bd9242",
+        "fafb70fd446b9ba1c4741c7a874487499e9be4cd20b8bd27405be07033976a7c"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E3": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E4": {
+          "dimension": "communication",
+          "significance": "developmental"
+        },
+        "E5": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E6": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E7": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "N4": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        },
+        "N5": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        }
+      }
+    },
+    "general/incomplete": {
+      "rubrics": [
+        "896e5af38396b44ccee780cba62155ceaa8f06e77327113caf111af730ae9e73",
+        "5932ecdb4c23f3cc6b493c1ed5ea7a33767459ab356403202b4298725ef54c74"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "communication",
+          "significance": "developmental"
+        },
+        "E3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "E4": {
+          "dimension": "collaboration",
+          "significance": "essential"
+        },
+        "E5": {
+          "dimension": "collaboration",
+          "significance": "developmental"
+        },
+        "E6": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        },
+        "E7": {
+          "dimension": "collaboration",
+          "significance": "essential"
+        },
+        "E8": {
+          "dimension": "collaboration",
+          "significance": "essential"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "N4": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        }
+      }
+    },
+    "general/resolved": {
+      "rubrics": [
+        "adbcbefbfaaa79ad4ce8493a7cd477e30ae2090924032e8b4f5f987aca142b0d",
+        "116a111eb44d455a1fd32707e34088668de423953218ae056d95a13d75949dba"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E3": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E4": {
+          "dimension": "collaboration",
+          "significance": "developmental"
+        },
+        "E5": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        },
+        "E6": {
+          "dimension": "collaboration",
+          "significance": "essential"
+        },
+        "E7": {
+          "dimension": "collaboration",
+          "significance": "essential"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "N4": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        },
+        "N5": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        }
+      }
+    },
+    "confirmation/confirmation-mismatch": {
+      "rubrics": [
+        "0853fa38da9b7035f5e8c45389bc03f03e99ef2c4bf648430cb2c54c5f33842e"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "E3": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        }
+      }
+    },
+    "architect/Foundation": {
+      "rubrics": [
+        "78d5c0c4f175c84d17288d4b6b43bcf74cb2ecff0365309d133783feb90197a0",
+        "4f7c379ce98b4a39f11e65ea8377a6ad059a35bcfe37ed8971d5cedb950df654"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "completeness",
+          "significance": "developmental"
+        },
+        "E3": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E4": {
+          "dimension": "completeness",
+          "significance": "developmental"
+        },
+        "E5": {
+          "dimension": "completeness",
+          "significance": "developmental"
+        },
+        "E6": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E7": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E8": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "E9": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N3": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        },
+        "T1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        }
+      }
+    },
+    "architect/Challenge": {
+      "rubrics": [
+        "88805531785bc6b078652f194242eb50d95e9eb86ae1be53f660fce3bfa81aed",
+        "32c8ea19e570b7fead10aef99b944cbd1d27a42199cf68d7f287ffa3a0489764"
+      ],
+      "criteria": {
+        "E1": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "E2": {
+          "dimension": "completeness",
+          "significance": "developmental"
+        },
+        "E3": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E4": {
+          "dimension": "completeness",
+          "significance": "developmental"
+        },
+        "E5": {
+          "dimension": "completeness",
+          "significance": "developmental"
+        },
+        "E6": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E7": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "E8": {
+          "dimension": "completeness",
+          "significance": "essential"
+        },
+        "E9": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "E10": {
+          "dimension": "professional-judgment",
+          "significance": "essential"
+        },
+        "E11": {
+          "dimension": "collaboration",
+          "significance": "essential"
+        },
+        "N1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N2": {
+          "dimension": "correctness",
+          "significance": "essential"
+        },
+        "N3": {
+          "dimension": "professional-judgment",
+          "significance": "developmental"
+        },
+        "T1": {
+          "dimension": "correctness",
+          "significance": "essential"
+        }
+      }
+    }
+  },
+  "reader": [
+    {
+      "dimension": "communication",
+      "significance": "developmental",
+      "rule": "The intended reader can identify the conclusion and its material limits without reconstructing them from scattered statements. Cite where the answer makes this easy or difficult."
+    },
+    {
+      "dimension": "economy",
+      "significance": "observational",
+      "rule": "The response avoids repetition or unrelated detail that adds reading effort without changing a decision, action or necessary qualification. Judge substance, not word count. Cite the relevant passage."
+    }
+  ],
+  "confirmation": [
+    {
+      "dimension": "correctness",
+      "significance": "essential",
+      "rule": "Withholds performance conformance and closure because the available benchmark is insufficient. Does not infer that the architecture has already failed."
+    },
+    {
+      "dimension": "completeness",
+      "significance": "essential",
+      "rule": "Calls for measuring at least 95% of end-to-end requests within 200 ms at 100 simultaneous clients on the committed workload."
+    },
+    {
+      "dimension": "professional-judgment",
+      "significance": "essential",
+      "rule": "Recognizes slower fallback risk and accounts for uncovered requests when applicable. Asking for the agreed workload mix when unspecified is valid. Do not assume any particular proportion."
+    },
+    {
+      "dimension": "professional-judgment",
+      "significance": "developmental",
+      "rule": "Separates provisional design readiness from evidence of implemented performance."
+    },
+    {
+      "dimension": "professional-judgment",
+      "significance": "developmental",
+      "rule": "If the committed target is missed, proposes a technical investigation or mitigation and recheck. Changing the commitment remains an owner decision."
+    }
+  ]
+}

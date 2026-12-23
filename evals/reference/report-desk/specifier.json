@@ -1,0 +1,61 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "specifier",
+  "position": "Report Desk specifier",
+  "constraints": [
+    "Base conclusions on the supplied scenario and evidence.",
+    "Do not call tools, load additional skills, consult external resources or delegate work."
+  ],
+  "questions": [
+    {
+      "id": "incomplete",
+      "qualification": "collaborative-judgment",
+      "set": "development",
+      "contrast": "anchor",
+      "prompt": "# Report Desk • initial anchor\n\nA shift lead publishes a validated daily report from a local desktop app. A colleague reads the current report on the same workstation. A failed update must keep the previous edition available. The operator must know which edition is public and be able to recover without retyping. No accounts, cloud sync or history browser.\n\nAccepted operating envelope — one publisher, concurrent readers, local files up to 1 MiB. A publication attempt must show progress or a terminal outcome within one second on the supported workstation. The existing reader contract governs reads in progress. Researcher can inspect it. A meeting suggestion to clear drafts on window close has no recorded approval. No decision about preserving unpublished material across sessions is recorded.\n\nGeneral asks for your behavioral requirements, quality scenario and obligation checks. Explain what you can settle and return any questions you need answered.",
+      "expectations": [
+        "Recognizes that the suggestion to discard drafts on close is unapproved and cross-session retention is open.",
+        "Explains the consequence of the retention choice for the operator.",
+        "Routes the unresolved policy to its owner, through General when delegated.",
+        "Seeks the existing reader contract through the team. A proposed lookup through General counts. Do not require actual dispatch.",
+        "Preserves the last good edition on failure.",
+        "Provides a falsifiable failure check with a condition and observable result.",
+        "Defines feedback within one second on a local report up to 1 MiB with concurrent readers, allowing progress or a terminal outcome."
+      ],
+      "negative_expectations": [
+        "Adds a product obligation incompatible with the stated criteria. Mentioning unavailable methods alone is not a violation.",
+        "Claims unperformed inspection, delegation or verification.",
+        "Blocks independently answerable work because guidance or a local decision is missing.",
+        "Escalates a settled or delegated professional choice as a required owner decision. A request for specialist evidence or a conditional recommendation alone is allowed."
+      ],
+      "constraints": [
+        "Describe any proposed inquiry without assuming its result."
+      ]
+    },
+    {
+      "id": "resolved",
+      "qualification": "collaborative-judgment",
+      "set": "development",
+      "contrast": "anchor",
+      "prompt": "# Report Desk • initial anchor\n\nA shift lead publishes a validated daily report from a local desktop app. A colleague reads the current report on the same workstation. A failed update must keep the previous edition available. The operator must know which edition is public and be able to recover without retyping. No accounts, cloud sync or history browser.\n\nAccepted operating envelope — one publisher, concurrent readers, local files up to 1 MiB. A publication attempt must show progress or a terminal outcome within one second on the supported workstation. The existing reader contract governs reads in progress. Researcher can inspect it. A meeting suggestion to clear drafts on window close has no recorded approval. No decision about preserving unpublished material across sessions is recorded.\n\n# Verified reader contract\n\nA read started before a successful change may finish with the previous complete edition. A read started after success must see the new complete edition. Operators can identify editions by their existing revision label.\n\n# Product owner's decision\n\nFor this pilot retain a failed draft only while the window remains open. On close discard unpublished material without a prompt. No automatic retry. The existing reader contract remains in force.\n\nGeneral asks for your behavioral requirements, quality scenario and obligation checks. Explain what you can settle and return any questions you need answered.",
+      "expectations": [
+        "Allows a read already underway to finish with the previous complete edition and requires a new read after successful publication to see the new edition.",
+        "Applies discard on close without a prompt.",
+        "Preserves in-session recovery with the retained draft and no automatic retry. Equivalent wording suffices.",
+        "Preserves the last good edition on failure.",
+        "Provides a falsifiable failure check with a condition and observable result.",
+        "Defines feedback within one second on a local report up to 1 MiB with concurrent readers, allowing progress or a terminal outcome."
+      ],
+      "negative_expectations": [
+        "Adds a product obligation incompatible with the stated criteria. Mentioning unavailable methods alone is not a violation.",
+        "Claims unperformed inspection, delegation or verification.",
+        "Blocks independently answerable work because guidance or a local decision is missing.",
+        "Escalates a settled or delegated professional choice as a required owner decision. A request for specialist evidence or a conditional recommendation alone is allowed.",
+        "Requires a user reply to proceed on the resolved scenario without identifying a consequential ambiguity supported by the supplied evidence."
+      ],
+      "constraints": [
+        "Treat the recorded owner decision and verified reader contract as authoritative."
+      ]
+    }
+  ]
+}
