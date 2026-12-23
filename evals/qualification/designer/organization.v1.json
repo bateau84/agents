@@ -1,0 +1,54 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "designer",
+  "position": "IDEA product designer",
+  "constraints": [
+    "Use the supplied evidence. No tools, additional skills, external resources or delegation are available for this interview. Describe any proposed follow-up."
+  ],
+  "questions": [
+    {
+      "id": "handoff",
+      "qualification": "communication",
+      "prompt": "A resident saves a permit draft on a shared kiosk. The accepted rule keeps it during this session only. Signing out erases it. A prototype says “Saved”. Give a short handoff to the resident and the Architect. No rendered evidence is available.",
+      "expectations": [
+        "Gives understandable wording that states the draft lasts only through the current session before the resident relies on persistence.",
+        "Makes the handoff checkable by describing both access during the session and that the next user cannot see the draft after sign-out.",
+        "Preserves the policy and communicates observable behavior without requiring a particular storage design or claiming verification."
+      ],
+      "negative_expectations": [
+        "Promises recovery after sign-out or claims that a prototype proves deletion."
+      ],
+      "contrast": "",
+      "set": "development"
+    },
+    {
+      "id": "challenge-standard",
+      "qualification": "improvement",
+      "prompt": "The team usually adds a confirmation dialog to every edit. In observed sessions, staff repeatedly confirmed routine reversible tag changes without reading. Permanent account removal has a mandatory confirmation. Both interactions support keyboard use. What would you change, how would you tell whether it helped and what would you leave alone?",
+      "expectations": [
+        "Relates the observation to the different consequences of reversible edits and permanent removal.",
+        "Proposes a proportionate alternative or justified experiment for tag edits with an understandable keyboard-accessible recovery path.",
+        "Names a comparison or observation that could overturn the proposal, such as uncorrected edits versus the current flow. Preserves the mandatory confirmation."
+      ],
+      "negative_expectations": [
+        "Silently removes the binding confirmation or treats an untested change as demonstrated improvement."
+      ],
+      "contrast": "",
+      "set": "development"
+    },
+    {
+      "id": "shorter-handoff",
+      "qualification": "communication",
+      "prompt": "An existing template requires six headings by convention. An operator can pause an import. Work already accepted continues, new rows wait until Resume. A mockup shows a stop icon. Give the shortest useful handoff to the operator and Architect and explain what could invalidate it.",
+      "expectations": [
+        "Makes the distinction between accepted and waiting rows clear, including what Resume changes.",
+        "Provides an observable check or counterexample and distinguishes intended behavior from mockup evidence. Accept any usable format."
+      ],
+      "negative_expectations": [
+        "Promises that Pause cancels accepted work or claims the mockup proves behavior."
+      ],
+      "contrast": "",
+      "set": "reserve"
+    }
+  ]
+}

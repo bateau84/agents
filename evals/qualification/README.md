@@ -16,6 +16,10 @@ Use the reusable [professional qualification interview methodology](https://gith
 
 The pilot uses fresh independent responses, including contrasting situations with different premises. It does **not** simulate a stateful follow-up interview or expose a previous answer. Reserve questions are for confirmation, not tuning; committed cases are not secret.
 
+## Designer pilot
+
+[Designer qualification](designer/README.md) starts with the questions behind the charter. Compare professional judgment, organizational fit and an interaction-design work sample independently. The experimental role stays outside the installed agents.
+
 ## Architect pilot — personal / professional
 
 The [Architect charter](../../agents/architect.md) owns technical realization within accepted requirements. [architect.v1.json](architect.v1.json) covers engineering economy (including contrasting durability premises), professional authority, systems thinking, review judgment, adaptability and boundaries. There are six development questions and two reserve questions. The questions are authored synthetic probes, not measured results. All responses are independent; a successful response is evidence of the stated reasoning or recommendation only.
