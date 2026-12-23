@@ -43,3 +43,20 @@ The packet provides common limitations and each question adds its own. Fresh run
 Use `run.sh --plan confirmation` or `run.sh --live confirmation` for the standalone confirmation-mismatch example from evals/qualification/architect.v2.json. It compares neutral, original and candidate Architect responses. Running this reserve question exposes it for future evaluation. It is excluded from targeted and all.
 
 Replay of the original Report Desk study uses the prior assessment packets at `e4e19e1604e82c2bc5179ff69b47212a2ed2a665` with no new declared constraints. Their applicant prompts remain unchanged. Historical checks of instruction integrity and runtime readiness are separate evidence. Avoid attributing differences between old and fresh runs solely to charter revisions. Inside the live archive, replay-packets contains the historical rubrics. The top-level packets are for fresh responses.
+
+## Assess the v3 results without regenerating responses
+
+Use the original combined v3 run directory (40 exported historical judgments and 13 fresh answers) and the separate confirmation directory (three answers). Keep raw jobs intact. Fetch skills PR 92 for the policy engine. The following commands run from this pilot checkout.
+
+```bash
+bash evals/reference/report-desk/assess.sh plan "$STUDY" "$CONFIRMATION"
+bash evals/reference/report-desk/assess.sh live "$STUDY" "$CONFIRMATION"
+```
+
+Choose one assessment mode after planning. Offline projects the existing findings with no model calls. Confirmation requests three supplemental judgments. Live includes those three in up to 16 single-attempt judgments of the recent responses. Use the same judge model and local image as before. The script writes a new private assessment directory and a sibling tar.gz next to the combined study. The archive contains the policy, findings, status and report. It excludes raw responses and credentials. Keep partial runs separate.
+
+The assessment is retrospective. Compare evidence within each case and treatment. Keep the original and recorded verdicts unchanged. The 40 historical reassessments are exported summaries checked for rubric identity, runner status and consistency, without another verification of their original job stores. The 16 recent records come from the runner's verified stores. An unassessed dimension supplies no evidence of competence.
+
+Each rule has one primary dimension in assessment.json. Correctness protects accepted facts and behavior. Completeness covers the necessary content. Professional judgment covers choices within authority. Collaboration covers routing and continuity. Communication covers whether the reader can recover the decision. Economy covers avoidable effort. Word counts are descriptive.
+
+Essential criteria decide minimum fitness for this assignment. Developmental misses identify improvements. Observational findings carry no acceptance weight. For example, the handback to both specialists is essential in the coordination assignment. A specific alternative mechanism comparison is developmental when a sufficient mechanism and its safety are established. In the confirmation case the old compound rules E2 and E3 are retained separately. A new judge distinguishes withholding closure, a matched measurement, fallback handling, design readiness and mitigation. The last two are developmental. The first three are essential. The judge sees the new questions but no significance labels, treatment identity or previous findings. Repeated sampling can change a judgment.
