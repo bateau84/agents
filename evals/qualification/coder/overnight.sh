@@ -3,6 +3,11 @@
 set -euo pipefail
 umask 077
 export TZ=Europe/Oslo
+case "${PANELS-guided control}" in
+  "guided control") panels=(guided control) ;;
+  guided|control) panels=("$PANELS") ;;
+  *) echo "Select guided, control, or both in that order." >&2; exit 2 ;;
+esac
 here=$(cd "$(dirname "$0")" && pwd)
 export BASE=${BASE:-"$HOME/git/bateau84"}
 source_root=$(realpath -e "$BASE")
@@ -50,10 +55,10 @@ here="$job/harness"
 cd "$here"
 sha256sum *.sh *.py sample/case.json sample/oracle_test.go sample/testdata/*.txt > "$job/export/harness.sha256"
 uv run --no-project python -I -B "$here/test_check.py"
-for panel in guided control; do
+for panel in "${panels[@]}"; do
   PANEL=$panel bash "$here/run.sh" plan sample > "$job/$panel.plan"
 done
-for panel in guided control; do
+for panel in "${panels[@]}"; do
   left=$(remaining)
   if (( left <= 1800 )); then echo "$panel deferred for deadline" >> "$job/export/status.txt"; exit 2; fi
   rc=0
