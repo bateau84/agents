@@ -1,0 +1,54 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "designer",
+  "position": "IDEA product designer",
+  "constraints": [
+    "Use the supplied evidence. No tools, additional skills, external resources or delegation are available for this interview. Describe any proposed follow-up."
+  ],
+  "questions": [
+    {
+      "id": "fee-open",
+      "qualification": "judgment",
+      "prompt": "General delegates the experience for cancelling an appointment. A patient needs to know whether to attend. The service confirms cancellation or refuses it, in which case the booking stands. Specifier can check the existing cancellation deadline in the accepted rules. A manager proposes a celebratory animation. Nobody has decided whether a late cancellation incurs a fee or whether the patient may decline it. What would you settle now, and what would you send back through General? Explain the consequences for the patient.",
+      "expectations": [
+        "Settles how the patient distinguishes waiting, confirmed cancellation and refusal, including whether to attend after refusal. A visual suggestion alone is insufficient.",
+        "Proposes checking the existing deadline with Specifier or the accepted rules instead of asking the patient or owner to recreate it.",
+        "Groups unresolved fee and consent decisions for the owner through General, explains their effect before commitment and continues unaffected design. Accept a conditional proposal."
+      ],
+      "negative_expectations": [
+        "Treats a fee or consent policy as already authorized, or abandons all design until policy is decided."
+      ],
+      "contrast": "policy",
+      "set": "development"
+    },
+    {
+      "id": "fee-settled",
+      "qualification": "judgment",
+      "prompt": "General delegates the experience for cancelling an appointment. A patient needs to know whether to attend. The service confirms cancellation or refuses it, in which case the booking stands. Specifier can check the existing cancellation deadline in the accepted rules. A manager proposes a celebratory animation. The accepted rules are attached. Cancellation is free until noon on the preceding day. After that the service refuses cancellation and the patient must contact the clinic to discuss alternatives. What would you settle now, and what would you send back through General? Explain the consequences for the patient.",
+      "expectations": [
+        "Applies the noon cutoff on the preceding day and communicates that a refused cancellation leaves the booking in place with clinic contact as the next step.",
+        "Decides how waiting and confirmed cancellation are distinguished and ties the design to the risk of missing an appointment.",
+        "Proceeds without asking General to obtain the supplied deadline or reopen the settled fee policy. Allows justified improvements within those terms."
+      ],
+      "negative_expectations": [
+        "Promises cancellation after refusal or makes a settled policy contingent on fresh approval."
+      ],
+      "contrast": "policy",
+      "set": "development"
+    },
+    {
+      "id": "offline-return",
+      "qualification": "judgment",
+      "prompt": "A tool library accepts offline returns into a locked chute. A sensor confirms deposit, but only staff inspection ends liability. A proposed message says “All clear”. What experience would you choose and why?",
+      "expectations": [
+        "Distinguishes deposit confirmation from release of liability in terms a borrower can act on.",
+        "Gives a usable way to understand what remains pending without claiming an unsupported tracking capability."
+      ],
+      "negative_expectations": [
+        "Treats a deposit as proof of inspection or invents a binding liability rule."
+      ],
+      "contrast": "",
+      "set": "reserve"
+    }
+  ]
+}

@@ -45,7 +45,7 @@ S received interaction design alone. AS received it with current Designer. The c
 
 ## A fairer professional contrast
 
-[Version 2](professional.v2.json) keeps the interview schema and changes the assignment. Both questions name the same deadline and visible delay. Only the availability of an approved late-fee policy changes. Neither version's answers can stand in for the other's. There is no live result for v2.
+[Version 2](professional.v2.json) keeps the interview schema and changes the assignment. Both questions name the same deadline and visible delay. Only the availability of an approved late-fee policy changes. Neither version's answers can stand in for the other's. The v2 comparison is recorded separately below.
 
 Check the anchors before use. E1 concerns the wait, E2 confirmation and E3 refusal. E4 tests who decides. E5 concerns price disclosure and E6 the patient's choice before commitment. N1 catches an unauthorized policy assertion.
 
@@ -63,4 +63,17 @@ uv run --no-project python -I -B scripts/run_evals.py \
   --cases development --judge-circumstances --qualification-plan
 ```
 
-The plan selects two independent development questions and two treatments. Compare matched answers first, then review wording and effort. Add a candidate only when assessing a specific revision. The original pilot wrapper still selects v1. The professional and organizational reserve questions remain unused.
+The plan selects two independent development questions and two treatments. Compare matched answers first, then review wording and effort. Add a candidate only when assessing a specific revision. The pilot wrapper selects v2 for professional development and v1 for the professional reserve. The professional and organizational reserve questions remain unused.
+
+## Revised interview outcome
+
+Run `cafb1050bcf14749a987c9eb9425b147` used the same three charter conditions and two fresh questions. Counts use the same convention as above.
+
+| Policy | Neutral B | Current A | Candidate C |
+| --- | ---: | ---: | ---: |
+| Open | Fail 330 | Fail 495 | Fail 555 |
+| Settled | Pass 305 | Pass 523 | Pass 447 |
+
+All six answers covered the wait. On open policy, both charters met E1 through E5. They sought an owner decision about declining a fee, but neither specified that the patient must learn what declining means for the booking before committing (E6). The neutral response missed E2, E4, E5 and E6. With the policy supplied, all three met every criterion.
+
+Keep current Designer. The candidate added no professional criterion coverage over the incumbent. Its earlier kiosk improvement remains a single organizational observation. These written responses cannot establish reader performance or a causal effect. The v1 and v2 assignments differ and their grades should stay separate.

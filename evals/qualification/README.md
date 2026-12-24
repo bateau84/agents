@@ -18,7 +18,7 @@ The pilot uses fresh independent responses, including contrasting situations wit
 
 ## Designer interview calibration
 
-[Compare the retained Designer answers](designer/evidence.md) before interpreting pass rates or response length. The [revised professional questions](designer/professional.v2.json) hold service behavior fixed while policy authority changes. This is an independent development packet. The original questions and verdicts remain available in [agents #63](https://github.com/bateau84/agents/pull/63).
+[Compare the retained Designer answers](designer/evidence.md) before interpreting pass rates or response length. The [revised professional questions](designer/professional.v2.json) hold service behavior fixed while policy authority changes. This is an independent development packet. See the [pilot instructions](designer/README.md) and [original questions](designer/professional.v1.json).
 
 ## Architect pilot — personal / professional
 
