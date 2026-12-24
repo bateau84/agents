@@ -69,7 +69,7 @@ def collect(part, root):
     dest = root / "share" / part
     dest.mkdir()
     sample = part == "sample"
-    packet = SAMPLE / "case.json" if sample else HERE / (part + ".json")
+    packet = root / "share/sample.json" if sample else HERE / (part + ".json")
     shutil.copyfile(packet, dest / "packet.json")
     answers = "matrix-answers.json" if sample else "answers.json"
     for path in [report / answers, report / "provenance.json", report / "results.md", *report.glob("golang-common-practice/*.md")]:
@@ -79,20 +79,35 @@ def collect(part, root):
     data = json.loads((dest / answers).read_text())
     rows = data if sample else data["interview"]["records"]
     if sample:
-        expected = {("", t) for t in CELLS}
+        panel = json.loads((root / "share/panel.json").read_text())
+        if (panel["panel"] not in ("guided", "control") or
+                panel["packet_sha256"] != hashlib.sha256(packet.read_bytes()).hexdigest() or
+                panel["role_sha256"] != hashlib.sha256((root / "share/coder.md").read_bytes()).hexdigest()):
+            raise ValueError("panel mismatch")
+        expected = {("", t, i) for t in CELLS for i in range(1, panel["repetitions"] + 1)}
+        for r in rows:
+            if (r["role_sha256"] != panel["role_sha256"] or
+                    r["skill_sha256"] != panel["source_sha256"]["golang-common-practice"]):
+                raise ValueError("unexpected role or Go skill")
+        provenance = json.loads((dest / "provenance.json").read_text())
+        case, = provenance["cases"]
+        if case["supplemental_sha256"] != panel["source_sha256"]["golang-testing"]:
+            raise ValueError("unexpected testing skill")
     else:
-        expected = {(q["id"], t) for q in json.loads(packet.read_text())["questions"] for t in "BA"}
-    actual = {(r.get("question", ""), r["treatment"]) for r in rows if r["iteration"] == 1}
+        expected = {(q["id"], t, 1) for q in json.loads(packet.read_text())["questions"] for t in "BA"}
+    actual = {(r.get("question", ""), r["treatment"], r["iteration"]) for r in rows}
     if actual != expected or len(rows) != len(expected) or not (dest / "results.md").is_file():
         raise ValueError("Incomplete report")
     complete = True
     lines = ["# Observations", ""]
     if sample:
         shutil.copyfile(SAMPLE / "oracle_test.go", dest / "oracle_test.go")
-        lines += ["The Go check runs the submitted file and independent tests together. "
+        lines += [f"Panel {panel['panel']}. Only guided AST has Coder with all three prerequisites. "
+                  "Other Coder cells test missing guidance. Read disclosures separately from defects.", "",
+                  "The Go check runs the submitted file and independent tests together. "
                   "It cannot show that the submitted tests catch defects. Judge grades stand separately.", ""]
     for row in rows:
-        label = row.get("question", "Report window") + " / " + row["treatment"]
+        label = row.get("question", "Report window") + " / " + row["treatment"] + " #" + str(row["iteration"])
         grade = row["classification"]
         if grade not in ("pass", "fail"):
             complete = False
@@ -101,6 +116,9 @@ def collect(part, root):
         response = row["response"]
         if sample:
             print("Checking", label, flush=True)
+            if response.lstrip().startswith("BLOCKED:"):
+                lines.append(f"- {label} — judge {grade}. Declared limitation. No Go check.")
+                continue
             result = execute(response.encode())
             complete &= result != "inconclusive"
             detail = f"Go check {result}. Source SHA-256 `{hashlib.sha256(response.encode()).hexdigest()}`"

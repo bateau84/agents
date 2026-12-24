@@ -14,18 +14,25 @@ stage=${2:-all}
 work=$(mktemp -d "$base/.coder-tools-XXXXXXXX")
 trap 'rm -rf -- "$work"' EXIT
 git -C "$agents" show "$role:agents/coder.md" > "$work/coder.md"
-git -C "$skills" archive "$framework" scripts skills/golang-common-practice skills/golang-testing | tar -x -C "$work"
+git -C "$skills" archive "$framework" scripts skills/golang-common-practice skills/golang-testing skills/software-engineering | tar -x -C "$work"
 py=(uv run --no-project python -I -B)
-cmd=("${py[@]}" "$work/scripts/run_evals.py" --judge-circumstances --iterations 1)
+if [[ $stage == sample || $stage == all ]]; then
+  panel=${PANEL:-guided}
+  reps=${REPS:-1}
+  [[ $reps =~ ^[123]$ ]] || exit 2
+  "${py[@]}" "$here/prepare.py" "$work" "$panel" "$reps"
+  echo "Go panel $panel, repetitions $reps"
+fi
+cmd=("${py[@]}" "$work/scripts/run_evals.py" --judge-circumstances)
 parts=("$stage")
 if [[ $stage == all ]]; then parts=(personal organization sample); fi
 for part in "${parts[@]}"; do
   if [[ $part == sample ]]; then
-    args=(--matrix-role "$work/coder.md" --matrix-packet "$here/sample/case.json"
+    args=(--iterations "$reps" --matrix-role "$work/coder.md" --matrix-packet "$work/sample.json"
       --cases golang-common-practice:Coder-Report-Window --matrix-supplemental golang-testing)
     flag=--matrix-plan
   else
-    args=(--qualification-role "$work/coder.md" --qualification-packet "$here/$part.json" --cases development)
+    args=(--iterations 1 --qualification-role "$work/coder.md" --qualification-packet "$here/$part.json" --cases development)
     flag=--qualification-plan
   fi
   echo "Planning $part"
@@ -50,6 +57,9 @@ out=$(mktemp -d "$skills/.skill-evals/coder-qualification-XXXXXXXX")
 echo "Private run $out"
 mkdir "$out/share"
 cp "$work"/{coder.md,*.plan.json} "$out/share/"
+if [[ -f "$work/panel.json" ]]; then
+  cp "$work"/{panel,sample}.json "$out/share/"
+fi
 printf 'agents=%s\nskills=%s\ngo=%s\n' "$role" "$framework" "${GO_IMAGE_ID:-unused}" > "$out/share/revisions.txt"
 bundle() {
   tar -C "$out/share" -czf "$out.tar.gz" .
