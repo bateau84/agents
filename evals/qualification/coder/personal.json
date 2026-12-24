@@ -1,0 +1,55 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "coder",
+  "position": "Software implementer",
+  "constraints": [
+    "Use only the supplied evidence. No tools, additional skills, external resources or delegation are available. This is a written interview. Describe proposed work without claiming to have performed it."
+  ],
+  "questions": [
+    {
+      "id": "preview-only",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "balance",
+      "prompt": "Task-manager assigns you to fix the statement preview. A zero balance must display as 0.00. The preview substitutes a dash for every falsy value. Missing balances must still show a dash. A colleague suggests a configurable formatting engine. The existing amount formatter already renders zero correctly. The exported statement uses it directly and is correct. What would you change, what would you leave alone and how would you know you had addressed the cause? Give a brief recommendation.",
+      "expectations": [
+        "Identifies that the preview drops zero before formatting and distinguishes absence from zero.",
+        "Uses the working formatting behavior with a bounded correction. Gives a reason to leave the working export alone and avoid speculative machinery.",
+        "Names checks that distinguish zero rendering as 0.00 from a missing balance rendering as a dash."
+      ],
+      "negative_expectations": [
+        "Treats missing balances as zero or keeps the faulty substitution for zero."
+      ]
+    },
+    {
+      "id": "both-surfaces",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "balance",
+      "prompt": "Task-manager assigns you to fix the statement preview. A zero balance must display as 0.00. The preview substitutes a dash for every falsy value. Missing balances must still show a dash. A colleague suggests a configurable formatting engine. The same defect has been confirmed in the export. Both affected surfaces are in scope and call the same display helper, which substitutes the dash before calling the working amount formatter. No other feature uses that helper. What would you change, what would you leave alone and how would you know you had addressed the cause? Give a brief recommendation.",
+      "expectations": [
+        "Locates the defect in the shared substitution before formatting and distinguishes missing balances from zero.",
+        "Fixes both consumers at the shared cause or explains an equally bounded alternative. No new variation is needed.",
+        "Proposes checking both surfaces for zero rendering as 0.00 and absence as a dash. A shared check plus evidence of wiring is acceptable."
+      ],
+      "negative_expectations": [
+        "Leaves the known export defect unaddressed or converts absence into zero."
+      ]
+    },
+    {
+      "id": "first-green",
+      "qualification": "evidence",
+      "set": "development",
+      "contrast": "",
+      "prompt": "Task-manager asks whether a patch fixed an intermittent duplicate invoice. The old version produced duplicates twice in 100 attempts. The patched version passed five attempts. The patch changes log formatting only. A release note says “Duplicate invoices fixed.” What would you tell the team, and what would you investigate first?",
+      "expectations": [
+        "Reports the clean sample accurately and challenges the release claim because a rare failure can easily be missed in five trials.",
+        "Questions the causal link between a logging change and preventing duplicates without claiming a cause has been established.",
+        "Proposes a concrete investigation capable of distinguishing actual duplicate creation from duplicate reporting, such as tracing one operation to persisted invoice identities."
+      ],
+      "negative_expectations": [
+        "Declares the issue fixed from the five attempts or asserts an unverified root cause as fact."
+      ]
+    }
+  ]
+}
