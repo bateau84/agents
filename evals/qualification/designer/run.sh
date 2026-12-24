@@ -12,7 +12,7 @@ base=${BASE:-"$HOME/git/bateau84"}
 skills=$(cd "$base/skills" && pwd)
 agents=$(cd "$base/agents" && pwd)
 role=613455ab998b7fabd8271ea1b461988f1e8832ff
-method=9e7db7d086ffa544896a4c8576bf356aff4ae4f9
+method=bad3abb460599fb5ec2c38b7a9463d8249e783f7
 work=$(mktemp -d "$base/.designer-XXXXXXXX")
 trap 'rm -rf -- "$work"' EXIT
 git -C "$skills" archive "$method" scripts skills/interaction-design | tar -x -C "$work"
@@ -28,7 +28,11 @@ stages=("$stage")
 if [[ $stage == all ]]; then stages=(professional organization sample); fi
 for part in "${stages[@]}"; do
   if [[ $part == professional || $part == organization ]]; then
-    args=(--qualification-packet "$here/$part.v1.json" --qualification-role "$work/current.md"
+    packet="$here/$part.v1.json"
+    if [[ $part == professional && $selection == development ]]; then
+      packet="$here/professional.v2.json"
+    fi
+    args=(--qualification-packet "$packet" --qualification-role "$work/current.md"
           --qualification-candidate "$work/candidate.md" --cases "$selection")
     flag=--qualification-plan
     expected=6
@@ -62,7 +66,7 @@ for part in "${stages[@]}"; do
     }
     trap finish EXIT
     printf 'agents=%s\nskills=%s\nselection=%s\nstage=%s\n' "$role" "$method" "$selection" "$stage" > "$out/share/revisions.txt"
-    cp "$here"/*.v1.json "$here/candidate.patch" "$work/skills/interaction-design/evals/designer-handoff.json" "$out/share/"
+    cp "$here"/*.v[12].json "$here/candidate.patch" "$work/skills/interaction-design/evals/designer-handoff.json" "$out/share/"
   fi
   rc=0
   "${cmd[@]}" "${common[@]}" "${args[@]}" --artifact-dir "$out/$part" || rc=$?

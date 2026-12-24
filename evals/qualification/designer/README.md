@@ -16,10 +16,12 @@ The current charter already covers most of this. Its delegated-role paragraph li
 
 ## Trial
 
-Use sibling repositories under ~/git/bateau84 or set BASE to their parent. Fetch the pinned skills branch from bateau84/skills#100 and keep the usual local runner checkout. The default image and catalog come from the successful Architect recovery. DESIGNER_IMAGE and PILOT_CATALOG can override them. Keep inputs fixed across comparisons.
+[Read the results](evidence.md) before repeating this pilot. The development interview now uses professional.v2.json. The professional reserve and both organizational selections use v1. IxD-08 has already been exercised twice.
+
+Use sibling repositories under ~/git/bateau84 or set BASE to their parent. Fetch skills main including the merged interaction cases and keep the usual local runner checkout. The default image and catalog come from the successful Architect recovery. DESIGNER_IMAGE and PILOT_CATALOG can override them. Keep inputs fixed across comparisons.
 
 ```bash
-git -C ../skills fetch origin main pull/100/head
+git -C ../skills fetch origin main
 git -C ../opencode-eval-runner fetch origin main
 bash evals/qualification/designer/run.sh plan
 bash evals/qualification/designer/run.sh live
@@ -29,7 +31,7 @@ The two interviews compare neutral B, current A and candidate C without speciali
 
 Development costs at most 16 target calls, 16 judgments and three analyses. Use a third argument after development to select professional, organization or sample individually. Run candidate separately only if the interview supports it. This uses the same four-way sample with the candidate in the role slot (A and AS), including fresh B and S controls. It costs up to four targets, four judgments and one analysis. Read the revision label before comparison.
 
-Keep reserve unused while revising. After freezing a choice, use plan reserve and live reserve for the current role or run reserve professional, reserve organization and reserve candidate individually for a challenger. Reserve questions are committed and visible. Never treat them as secret.
+Keep the remaining interview reserves unused while revising. After freezing a choice, use plan reserve and live reserve for the current role or run reserve professional, reserve organization and reserve candidate individually for a challenger. Reserve questions are committed and visible. Never treat them as secret.
 
 Each live invocation writes a fresh private run and a review archive under skills/.skill-evals. The archive contains selected reports, original graded answers, fixtures and provenance. Raw jobs stay local. A behavioral failure counts as evidence. Incomplete evidence stops subsequent stages. Keep that run for recovery. Repeating live starts new observations. Select only unrun stages when continuing.
 

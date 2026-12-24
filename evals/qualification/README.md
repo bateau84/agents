@@ -16,9 +16,9 @@ Use the reusable [professional qualification interview methodology](https://gith
 
 The pilot uses fresh independent responses, including contrasting situations with different premises. It does **not** simulate a stateful follow-up interview or expose a previous answer. Reserve questions are for confirmation, not tuning; committed cases are not secret.
 
-## Designer pilot
+## Designer interview calibration
 
-[Designer qualification](designer/README.md) starts with the questions behind the charter. Compare professional judgment, organizational fit and an interaction-design work sample independently. The experimental role stays outside the installed agents.
+[Compare the retained Designer answers](designer/evidence.md) before interpreting pass rates or response length. The [revised professional questions](designer/professional.v2.json) hold service behavior fixed while policy authority changes. This is an independent development packet. See the [pilot instructions](designer/README.md) and [original questions](designer/professional.v1.json).
 
 ## Architect pilot — personal / professional
 
