@@ -38,6 +38,8 @@ class Exercise(unittest.TestCase):
             with tarfile.open(root.with_suffix(".tar.gz")) as f:
                 self.assertNotIn("private", f.getnames())
                 self.assertIn("AS/review.json", f.getnames())
+                self.assertIn("AS/checks/001/plan.go", f.getnames())
+                self.assertIn("golang-troubleshooting", p.REQUIRED)
             (root / "AS/repo/plan.go").write_text("changed")
             with self.assertRaises(ValueError):
                 p.pack(root)

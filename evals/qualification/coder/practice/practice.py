@@ -16,7 +16,7 @@ BASE = Path(os.environ.get("BASE", Path.home() / "git/bateau84"))
 AGENTS = "5bb09a880f879d16674afba7ad99c64c1d2aecd2"
 SKILLS = "7fbfb4f1455d1ea5e2a0cc4b181f457c52b117b8"
 REQUIRED = ("software-engineering", "golang-how-to", "golang-common-practice",
-            "golang-testing", "test-driven-development")
+            "golang-troubleshooting", "golang-testing", "test-driven-development")
 CELLS = ("B", "A", "S", "AS")
 
 
@@ -155,6 +155,10 @@ def check(root, cell):
     label, files, manifest, _ = validate(root, cell)
     result = run(root, manifest["image"], files)
     stamp = label / "checks" / ("%03d.json" % (len(list((label / "checks").glob("*.json"))) + 1))
+    snapshot = stamp.with_suffix("")
+    snapshot.mkdir()
+    for filename, content in files.items():
+        (snapshot / filename).write_bytes(content)
     write(stamp, dict(files=hash_files(files), result=result))
     print(json.dumps(result["output"]))
     return int(result["status"] != "pass")
@@ -227,6 +231,14 @@ def pack(root):
         for path in (label / "checks").glob("[0-9][0-9][0-9].json"):
             if path.is_symlink():
                 raise ValueError("linked check")
+            snapshot = path.with_suffix("")
+            if snapshot.is_symlink():
+                raise ValueError("linked snapshot")
+            files_at_check = sources(snapshot)
+            if read(path)["files"] != hash_files(files_at_check):
+                raise ValueError("check snapshot changed")
+            for name, content in files_at_check.items():
+                selected[f"{cell}/checks/{path.stem}/{name}"] = content
             selected[cell + "/checks/" + path.name] = path.read_bytes()
         selected.update({cell + "/repo/" + k: v for k, v in files.items()})
     selected["SHA256SUMS"] = "".join(f"{digest(v)}  {k}\n" for k, v in sorted(selected.items())).encode()

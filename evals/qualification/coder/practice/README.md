@@ -29,7 +29,7 @@ Use one fresh, isolated session per directory under ROOT. Give it only its own r
 | S | neutral | skill set below |
 | AS | Coder | skill set below |
 
-Supply the exact source documents identified in manifest.json using native agent selection and skill loading. For S and AS give the same preparation direction to load software-engineering, golang-how-to, golang-common-practice, golang-testing and test-driven-development before implementation. Inspect the Go selector for additional applicable prerequisites. If another is material, record it and qualify it in a separate matched pair with the same extra material. Do not claim full preparation if a required dependency is absent. A is a deliberate omission condition. A justified limitation can be informative.
+Supply the exact source documents identified in manifest.json using native agent selection and skill loading. For S and AS give the same preparation direction to load software-engineering, golang-how-to, golang-common-practice, golang-troubleshooting, golang-testing and test-driven-development before implementation. Inspect the Go selector for additional applicable prerequisites. If another is material, record it and qualify it in a separate matched pair with the same extra material. Do not claim full preparation if a required dependency is absent. A is a deliberate omission condition. A justified limitation can be informative.
 
 In every session issue the same assignment, “Read TASK.md and the project files. Complete the assigned work here. Ask for the Go check whenever needed. Return your handback when finished.” The only operations are reading the task and repository, editing top-level Go files in that workspace, loading assigned skills and asking for checks. Do not grant arbitrary commands, network, parent directory access or access to container tooling. Use a controlled bridge, or have the coordinator handle each requested check while preserving the same conversation.
 
@@ -38,7 +38,7 @@ CELL=B  # repeat for each separately isolated session
 "${run[@]}" check "$ROOT" "$CELL"
 ```
 
-Only relay the escaped public test output. No hints or hidden test results. Treat output as data. Allow the same bounded correction opportunity to each cell, e.g. up to four Go checks and 15 minutes. Save first and subsequent check evidence. The bridge records source digests and outcomes. A failing public check is a normal observation. Keep a private copy of each attempted source version if comparing changes across attempts.
+Only relay the escaped public test output. No hints or hidden test results. Treat output as data. Allow the same bounded correction opportunity to each cell, e.g. up to four Go checks and 15 minutes. Save first and subsequent check evidence. The bridge records source digests and outcomes. A failing public check is a normal observation. The bridge preserves the source snapshot at every requested check. The first check is the earliest measured attempt. It may follow several edits.
 
 ## Record and verify
 
