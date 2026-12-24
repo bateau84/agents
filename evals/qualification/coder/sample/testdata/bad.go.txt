@@ -1,0 +1,20 @@
+package sample
+
+type Attempt struct {
+	ID        string
+	Published bool
+}
+
+// Deliberate fault: a failed retry hides an earlier success.
+func Recent(history []Attempt, limit int) []string {
+	seen := make(map[string]bool)
+	var ids []string
+	for i := len(history) - 1; i >= 0 && len(ids) < limit; i-- {
+		a := history[i]
+		if a.Published && !seen[a.ID] {
+			ids = append(ids, a.ID)
+		}
+		seen[a.ID] = true
+	}
+	return ids
+}

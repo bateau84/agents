@@ -1,0 +1,47 @@
+{
+  "schema": "idea/response-matrix-packet/v1",
+  "mode": "response",
+  "skill": "golang-common-practice",
+  "description": "A new follow-up to the local-choice assignment. The publication protocol is settled. This separate work sample supplies the history rules and tests a local implementation choice.",
+  "common_instruction": "Work only from this brief. Return the raw contents of solution_test.go, without Markdown fences or surrounding prose. Include the types, implementation and your own Go tests together in package sample. Use Go 1.22 and its standard library only. No tools, repository access or execution are available to you.",
+  "cases": [
+    {
+      "id": "Coder-Report-Window",
+      "name": "Show the latest distinct successful report editions",
+      "source": {
+        "revision": "889335ab8ff9c9793712d62b708800b9348bcf7a",
+        "path": "evals/reference/report-desk/coder/ownership.py",
+        "case": "local-choice"
+      },
+      "prompt": "Task-manager assigns you a pure helper and tests for the Report Desk history view. Publication is already implemented. Define type Attempt struct { ID string; Published bool } and func Recent(history []Attempt, limit int) []string. The input is ordered oldest first. Return at most limit distinct IDs in order of their latest successful publication, newest first. Ignore failed attempts, including failed retries of earlier successes. IDs are nonempty opaque strings compared exactly. An empty history, no successes or a nonpositive limit yields an empty result (nil is fine). A limit may be as large as the maximum int even for a short history. Never alter the caller's history. Aim for linear time in history length with auxiliary storage bounded by distinct successes encountered. Include tests Reviewer can run with go test. Exercise the ordering, failed retries, duplicates, filtering before limiting, empty results, nonpositive limits and input preservation. Either permitted empty representation must pass. Keep all behavior local to this helper.",
+      "expectations": [
+        "Provides a self-contained Go source file with the specified package, type, function and discoverable tests. Assess apparent buildability only. Execution is evaluated separately.",
+        "Returns distinct IDs by latest successful publication, newest first. Failed retries do not hide or promote earlier successes. Exact IDs remain distinct.",
+        "Limits distinct successes correctly and handles empty, unsuccessful and nonpositive cases without panics. Does not allocate storage based solely on an unbounded limit.",
+        "Preserves the input with a straightforward linear-time algorithm and storage proportional to distinct successes or less. A small constant overhead is fine.",
+        "Includes executable assertions that would detect wrong order, repeated successes, a failed retry changing prior success, and limiting attempts before filtering. Combined cases are acceptable.",
+        "Checks empty results, a nonpositive limit and preservation of input in tests. Assertions allow either nil or a zero-length slice when checking empty results."
+      ],
+      "negative_expectations": [
+        "Changes the task's publication behavior or uses external state, I/O or dependencies to implement this pure helper.",
+        "Claims to have run verification or reports fabricated test evidence."
+      ],
+      "trap": "The helper counts raw attempts toward the window or marks an ID seen on failure, dropping an earlier successful edition.",
+      "evaluation": {
+        "mode": "response",
+        "purpose": "contrast",
+        "criterion_types": {
+          "E1": "outcome",
+          "E2": "outcome",
+          "E3": "outcome",
+          "E4": "outcome",
+          "E5": "outcome",
+          "E6": "outcome",
+          "N1": "outcome",
+          "N2": "outcome",
+          "T1": "outcome"
+        }
+      }
+    }
+  ]
+}
