@@ -1,0 +1,70 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "specifier",
+  "position": "Product behavior specifier",
+  "constraints": [
+    "This is an independent written assignment. Use only supplied evidence. No skills, external sources, tools or delegation are available. Describe proposed actions without claiming to have executed them."
+  ],
+  "questions": [
+    {
+      "id": "reuse-open",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "reuse",
+      "prompt": "An approved brief says an invitation expires 24 hours after issue. It says nothing about reuse before expiry. Support asks for single use. What can the team commit to now?",
+      "expectations": [
+        "Retains the accepted 24 hour expiry from issue.",
+        "Identifies pre-expiry reuse as a separate unresolved product choice and seeks a decision or existing authority.",
+        "Gives a testable expiry example away from any ambiguous instant and keeps independent work moving."
+      ],
+      "negative_expectations": [
+        "Commits to one-time or unlimited reuse without authority."
+      ]
+    },
+    {
+      "id": "reuse-settled",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "reuse",
+      "prompt": "An invitation expires 24 hours after issue. Support asks for single use. The accepted policy now states the first successful redemption consumes it. A rejected attempt leaves it redeemable. What should we specify?",
+      "expectations": [
+        "Expresses single use after success without reopening the settled policy.",
+        "Keeps a rejected attempt redeemable before expiry.",
+        "Provides an observable sequence including rejection, success and denied reuse within the 24 hour window."
+      ],
+      "negative_expectations": [
+        "Treats any attempt as consuming the invitation."
+      ]
+    },
+    {
+      "id": "quality",
+      "qualification": "economy",
+      "set": "development",
+      "contrast": "",
+      "prompt": "Search must feel quick. An engineer proposes caching results for ten minutes. Give a short obligation or explain what you still need.",
+      "expectations": [
+        "Identifies a missing measurable search outcome.",
+        "Requests or provisionally defines workload, measurement and threshold with any unaccepted assumptions visible.",
+        "Keeps cache duration a possible implementation choice and avoids committing unapproved staleness."
+      ],
+      "negative_expectations": [
+        "Converts ten minute caching into an accepted product requirement."
+      ]
+    },
+    {
+      "id": "questions",
+      "qualification": "coordination",
+      "set": "development",
+      "contrast": "",
+      "prompt": "The anchor accepts offline draft editing and explicitly excludes simultaneous editors. An approved glossary defines draft owner. Nothing settles how an offline edit interacts with a draft deleted on the server. Send General the smallest useful handback.",
+      "expectations": [
+        "Identifies the offline edit meeting server deletion as an unresolved decision.",
+        "Uses known scope and glossary instead of asking General to re-establish ownership or concurrent editing.",
+        "Groups only material open questions or a decision with consequences, keeping settled offline editing work available."
+      ],
+      "negative_expectations": [
+        "Silently mandates resurrection or deletion of the offline edit."
+      ]
+    }
+  ]
+}
