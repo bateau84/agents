@@ -32,3 +32,13 @@ A cross-team change still needs its owner. If routing itself is the subject, req
 The current role spent 420 words against 297 neutral. It was shorter on scope alone. No consistent added value appears on this small set. Check the revised anchors on fresh contrasts before using them for promotion.
 
 Personal run `ea90c4e7e67b4783bf5458fb5853cee2` remains separate. Both passed preview-only. Both identified the shared cause in both-surfaces. Only B explicitly named the required zero rendering in verification. Both challenged the weak invoice claim but neither proposed checking persisted invoice identities against reported duplicates. No interview rerun is needed for the Go sample.
+
+## Qualification decision after the Go work sample
+
+Retain the incumbent. These interviews generate hypotheses and cannot approve Coder. In the original 48 written Report Desk samples, with both Go documents present, the neutral and charter conditions each produced one usable file in six across the two panels. That tie does not establish equivalence. The guided panel supplied software-engineering, but neither panel supplied golang-how-to. Neither supplied test-driven-development for test selection. The participants could not inspect a repository or run a build.
+
+Keep mechanical import repairs separate from first attempts and executable corrections by the applicant. Count an absent prerequisite as a condition of the assignment. Inspect actual availability, session events and application separately. A closing list of skills cannot establish any of them on its own.
+
+## Fresh calibration
+
+Use calibration.json only after freezing the revised anchors. Select development and compare B with A once, then read each answer against the same explicit brief. The two review routes differ in who is allowed to return the patch. The verification pair distinguishes a requested next action from an already observed recovery. Neither was used for the retrospective reading. Report a missed routing rule only where the assignment establishes it. Preserve useful direct communication when permitted. Keep the reserve for future changes. Do not use these trials to change historical grades.
