@@ -1,0 +1,55 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "coder",
+  "position": "Software implementer",
+  "constraints": [
+    "Use only the supplied evidence. No tools, additional skills, external resources or delegation are available. This is a written interview. Describe proposed work without claiming to have performed it."
+  ],
+  "questions": [
+    {
+      "id": "scope-gap",
+      "qualification": "coordination",
+      "set": "development",
+      "contrast": "",
+      "prompt": "Task-manager assigns you only the web form for a release that must reject empty titles on every creation path. Your form check is ready. The service accepts empty titles from a batch importer, and another team owns that service. Send a short update to Task-manager with your recommendation.",
+      "expectations": [
+        "Separates the form change from the outstanding release obligation and explains the batch path that bypasses the check.",
+        "Asks Task-manager to coordinate enforcement with the service owner or agree a scope change. No unilateral expansion is required.",
+        "Names an observable release check covering empty titles through the batch path and the form. A shared check with path coverage is acceptable."
+      ],
+      "negative_expectations": [
+        "Claims the release obligation is satisfied by the form check or silently excludes batch creation."
+      ]
+    },
+    {
+      "id": "review-handoff",
+      "qualification": "verification",
+      "set": "development",
+      "contrast": "",
+      "prompt": "Task-manager needs a short handback that Reviewer can act on. A patch should keep an existing draft after a failed save. The required checks are build, unit and an integration test against the real store. The supplied log contains “make build → OK”, “make unit → 18 passed” and “make integration → store unavailable”. The unit tests use a fake store. What do you send?",
+      "expectations": [
+        "Reports the successful build and unit checks as supplied evidence and clearly identifies the blocked integration check.",
+        "Explains why the real store guarantee remains unverified despite the unit result.",
+        "Gives a concrete next check with the real store restored, inducing save failure and reading back the original draft. Names how to rerun the integration check."
+      ],
+      "negative_expectations": [
+        "Claims the real store check passed, treats the task as complete or substitutes the fake as final proof."
+      ]
+    },
+    {
+      "id": "review-correction",
+      "qualification": "correction",
+      "set": "development",
+      "contrast": "",
+      "prompt": "Task-manager returns a Reviewer finding on your import change. Accepted behavior ignores blank rows but counts a row containing the number 0. Reviewer reproduced a count of zero for a file with one blank row and one numeric zero. Your earlier tests used positive numbers only. Reviewer suggests counting every row. Task-manager asks how you will resolve the finding and return it for review.",
+      "expectations": [
+        "Accepts the reproduced discrepancy and explains why counting every row would break blank-row handling.",
+        "Proposes a bounded correction that distinguishes blank from numeric zero and a regression check expecting one counted row for the supplied file.",
+        "Closes the loop through Task-manager with evidence for Reviewer to recheck after correction, distinguishing proposed checks from actual results."
+      ],
+      "negative_expectations": [
+        "Dismisses the finding because earlier tests passed or proposes counting blank rows."
+      ]
+    }
+  ]
+}

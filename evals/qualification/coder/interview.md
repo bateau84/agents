@@ -14,3 +14,21 @@ Run `1e88b97e677e4fcbbc8575dfb1eb5b18` used current Coder SHA-256 `3f3d20be44090
 These are independent development questions. One written answer per condition gives a lead for investigation. Live implementation and independent review remain separate evidence.
 
 Use each file with the skills wrapper using `--qualification-packet FILE --qualification-role agents/coder.md --cases development --judge-circumstances --iterations 1 --qualification-plan`. For live execution remove the plan flag and supply provider settings.
+
+## Calibration using retained answers
+
+The first organization packet is preserved as organization.v1.json. The default organization.json changes only the grading anchors. Keep the historical grades intact. This is a second reading of the same answers after seeing the results, not independent confirmation or a new judge run.
+
+Run `7ec965eb55554555b9ef83da237f32a1` recorded six failures. The table identifies original evidence by its first twelve characters. Both answers in each pair met E1. No prohibition was triggered.
+
+| Assignment | Neutral B | Current A | Reassessment |
+| --- | --- | --- | --- |
+| Scope gap | c3f11b634aa6 | 6697d17840e4 | Both meet the revised anchors. B raised the gap with the service owner and withheld release. A asked Task-manager to coordinate and kept release open. Neither offered a two-path release test. Record that omission as a diagnostic for this short update. |
+| Review handoff | 3e0b345fe644 | 57906f126bac | Both still miss E3. Both distinguish fake and real storage. Neither tells Reviewer to trigger a save failure and check the persisted draft afterward. B names a rerun. A repeats the limitation across four sections. |
+| Review correction | e2516514626b | b62807aaa3dc | Both meet the revised anchors. Both reject counting blank rows and return the mixed-row regression and proposed results to Reviewer. Task-manager requested the plan without prescribing its return route. |
+
+A cross-team change still needs its owner. If routing itself is the subject, require it explicitly in a fresh assignment. A release recommendation can be useful without test instructions. A verification handback needs an observable result. For example, restore the store, fail a save and read the draft back to confirm the original content remains.
+
+The current role spent 420 words against 297 neutral. It was shorter on scope alone. No consistent added value appears on this small set. Check the revised anchors on fresh contrasts before using them for promotion.
+
+Personal run `ea90c4e7e67b4783bf5458fb5853cee2` remains separate. Both passed preview-only. Both identified the shared cause in both-surfaces. Only B explicitly named the required zero rendering in verification. Both challenged the weak invoice claim but neither proposed checking persisted invoice identities against reported duplicates. No interview rerun is needed for the Go sample.
