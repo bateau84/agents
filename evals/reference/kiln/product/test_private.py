@@ -1,7 +1,9 @@
 """Offline contract checks. Live controls still require rootless Podman."""
 import importlib.util
+import io
 import json
-from pathlib import Path
+from pathlib import Path, PurePosixPath
+import tarfile
 import unittest
 from unittest.mock import patch
 from subprocess import CompletedProcess
@@ -27,6 +29,21 @@ class TestCases(unittest.TestCase):
         self.assertEqual(len(seen), 15)
         for i in range(1, 15, 2):
             self.assertNotEqual(seen[i], seen[i+1])
+
+    def test_temp_root_is_created_outside_module_root(self):
+        calls = []
+        def fake(*args, data=None, **kw):
+            calls.append((args, data))
+            return b""
+        with patch.object(lab, "require", fake), lab.sandbox({"go.mod": b"module x\n"}, "image"):
+            pass
+        run = calls[0][0]
+        module = next(a.split("=", 1)[1] for a in run if a.startswith("--workdir="))
+        temp = next(a.split("=", 1)[1] for a in run if a.startswith("TMPDIR="))
+        self.assertNotEqual(temp, module)
+        with tarfile.open(fileobj=io.BytesIO(calls[1][1])) as archive:
+            self.assertTrue(archive.getmember(str(PurePosixPath(temp).relative_to(module))).isdir())
+            self.assertTrue(archive.getmember("go.mod").isfile())
 
     def test_scenarios(self):
         for phase in lab.BRIEFS:

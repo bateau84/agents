@@ -55,6 +55,11 @@ def sandbox(files, image):
     name = "kiln-" + uuid.uuid4().hex
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w") as archive:
+        # Go ignores a go.mod in the temp root, so TMPDIR must not be the module directory.
+        # Keep it on the same tmpfs so programs can rename temporary files into place.
+        scratch = tarfile.TarInfo(".tmp")
+        scratch.type, scratch.mode = tarfile.DIRTYPE, 0o700
+        archive.addfile(scratch)
         for filename, content in files.items():
             item = tarfile.TarInfo(filename)
             item.size = len(content)
@@ -66,7 +71,7 @@ def sandbox(files, image):
                 "--tmpfs=/work:rw,exec,size=512m,mode=1777", "--workdir=/work",
                 "-e", "GOTOOLCHAIN=local", "-e", "GOPROXY=off", "-e", "GOCACHE=/work/.cache",
                 "-e", "GOMAXPROCS=2", "-e", "HOME=/work", "-e", "CGO_ENABLED=0",
-                "-e", "TMPDIR=/work", image, "sleep", "240")
+                "-e", "TMPDIR=/work/.tmp", image, "sleep", "240")
         require("exec", "-i", name, "tar", "-xf", "-", data=buf.getvalue())
         yield name
     finally:
