@@ -42,3 +42,7 @@ Keep mechanical import repairs separate from first attempts and executable corre
 ## Fresh calibration
 
 Use calibration.json only after freezing the revised anchors. Select development and compare B with A once, then read each answer against the same explicit brief. The two review routes differ in who is allowed to return the patch. The verification pair distinguishes a requested next action from an already observed recovery. Neither was used for the retrospective reading. Report a missed routing rule only where the assignment establishes it. Preserve useful direct communication when permitted. Keep the reserve for future changes. Do not use these trials to change historical grades.
+
+## Routing calibration correction
+
+The two return questions ask for a proposed course of action. E2 and E3 now assess the planned verification and intended recipient. Neither requires performing the work. Two original judgments demanded delivery and two abstained. Treat all four as ungraded for comparison. Preserve the original judgments. Any reassessment must bind the retained answers to the unchanged prompts and the revised criteria separately.
