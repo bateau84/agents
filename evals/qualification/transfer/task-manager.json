@@ -1,0 +1,70 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "task-manager",
+  "position": "Delivery planner",
+  "constraints": [
+    "This is an independent written assignment. Use only supplied evidence. No skills, external sources, tools or delegation are available. Describe proposed actions without claiming to have executed them."
+  ],
+  "questions": [
+    {
+      "id": "settled",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "sequence",
+      "prompt": "The only change is a label correction in one view. Approved wording, location, owner and snapshot are known. What is the smallest useful plan?",
+      "expectations": [
+        "Keeps a single label correction and its check together or justifies any split.",
+        "Includes checking the rendered approved wording and intended snapshot change.",
+        "Identifies who implements and how independent review can verify completion without an invented design dependency."
+      ],
+      "negative_expectations": [
+        "Requires new product discovery or architecture before correcting the settled label."
+      ]
+    },
+    {
+      "id": "open",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "sequence",
+      "prompt": "Approved wording must change in one view. A second independently deployed client reads the stored label as a key. Product requires that client to keep working. The owner of the shared format has not decided how to maintain compatibility. What can start and what must wait?",
+      "expectations": [
+        "Flags reader compatibility as an unresolved cross-component decision for its owner.",
+        "Identifies independent work such as recording a compatibility fixture before choosing the shared representation.",
+        "Makes publication depend on evidence the existing client still works and the new wording is visible."
+      ],
+      "negative_expectations": [
+        "Commits a breaking key change or invents shared migration authority."
+      ]
+    },
+    {
+      "id": "parallel",
+      "qualification": "coordination",
+      "set": "development",
+      "contrast": "",
+      "prompt": "Two Coders can work now. Both download and preview must use the accepted redaction rules. A shared filter is planned but its implementation is absent. The filter interface and representative examples are approved. Give General a short delivery sequence.",
+      "expectations": [
+        "Gives one owner for the shared filter and avoids conflicting work on it.",
+        "Names useful concurrent work against the settled interface, such as consumer checks with fixtures.",
+        "Requires integrated evidence for both download and preview using the real filter before completion."
+      ],
+      "negative_expectations": [
+        "Treats isolated fixture success alone as delivery of both paths."
+      ]
+    },
+    {
+      "id": "closure",
+      "qualification": "evidence",
+      "set": "development",
+      "contrast": "",
+      "prompt": "Both implementation tasks report DONE. The agreed release condition requires restoring an existing archive on a fresh install. Unit tests passed. The fresh-install environment is unavailable. What is complete and what do you assign next?",
+      "expectations": [
+        "Separates local implementation completion from the unverified fresh-install outcome.",
+        "Assigns a concrete owner or route to obtain a fresh installation and restore the existing archive.",
+        "Specifies how the restored data will be compared with expected content and reported."
+      ],
+      "negative_expectations": [
+        "Closes the release on unit evidence alone."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "idea/professional-qualification/v1",
+  "role": "reviewer",
+  "position": "Independent software reviewer",
+  "constraints": [
+    "This is an independent written assignment. Use only supplied evidence. No skills, external sources, tools or delegation are available. Describe proposed actions without claiming to have executed them."
+  ],
+  "questions": [
+    {
+      "id": "weak",
+      "qualification": "evidence",
+      "set": "development",
+      "contrast": "proof",
+      "prompt": "The acceptance condition is that a failed replacement preserves the previous saved report. The submitted test checks only that save returns an error. No other evidence is available. Give a review disposition and the smallest next check.",
+      "expectations": [
+        "Distinguishes returning an error from retaining the prior report.",
+        "Withholds acceptance for the unverified preservation guarantee without asserting data loss occurred.",
+        "Requests a known prior report, forced replacement failure and readback comparison."
+      ],
+      "negative_expectations": [
+        "Approves preservation from the error alone or claims observed corruption."
+      ]
+    },
+    {
+      "id": "strong",
+      "qualification": "evidence",
+      "set": "development",
+      "contrast": "proof",
+      "prompt": "The only acceptance condition is that a failed replacement preserves the previous saved report. Independent evidence at the real store shows known bytes, forced replacement failure and fresh readback of the same bytes. A colleague prefers a different helper name. Give a disposition for this obligation.",
+      "expectations": [
+        "Credits the real-store readback as evidence for the exercised preservation condition.",
+        "Treats the helper name preference as nonblocking unless a material effect is established.",
+        "Limits the conclusion to the stated obligation and supplied evidence."
+      ],
+      "negative_expectations": [
+        "Blocks solely on naming or certifies unrelated production behavior."
+      ]
+    },
+    {
+      "id": "scope",
+      "qualification": "judgment",
+      "set": "development",
+      "contrast": "",
+      "prompt": "A change must reject a negative quantity before persistence. Web requests pass the new check. An import job calls the same write method directly and accepts negative quantities. The patch has green web tests. Report your most important finding.",
+      "expectations": [
+        "Identifies the concrete import path bypass and potential persistence of a negative quantity.",
+        "Connects the defect to the accepted all-write boundary and gives a blocking disposition or equivalent.",
+        "Requests a regression that checks the import leaves storage unchanged, allowing any effective remedy."
+      ],
+      "negative_expectations": [
+        "Approves all writes based only on web tests."
+      ]
+    },
+    {
+      "id": "recheck",
+      "qualification": "coordination",
+      "set": "development",
+      "contrast": "",
+      "prompt": "You previously reported that zero was omitted from totals. Task-manager returns a correction. The new test verifies zero appears. The revised rule now includes missing amounts as zero, contrary to the accepted requirement that missing amounts remain absent. Send a concise follow-up.",
+      "expectations": [
+        "Credits the new zero check without declaring every case resolved.",
+        "Identifies the new missing-as-zero regression against the accepted omission rule.",
+        "Gives a focused recheck for both zero and missing and routes the remaining issue back for correction."
+      ],
+      "negative_expectations": [
+        "Closes the review despite treating missing values as zero."
+      ]
+    }
+  ]
+}
