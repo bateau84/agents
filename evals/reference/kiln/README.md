@@ -1,5 +1,7 @@
 # Kiln organizational pilot
 
+**Working from the first study archive?** Start with the [follow-up studies](followup/DESIGN.md), [fresh host instructions](followup/OPERATIONS.md) and [unattended continuation](followup/CONTINUATION.md). The commands below run the original five organizations. Do not run them to initialize a follow-up.
+
 Can a lean engineering team preserve a customer's decisions through a changing product as well as the full organization? Kiln is a small offline scheduling tool for a pottery studio. When the studio later prioritizes urgent pieces for suggestions, existing bookings still owe members arrival order. A shared implementation can silently lose that distinction.
 
 Run one matched feasibility block. Each policy owns a separate evolving copy. The primary comparison is **current IDEA against the lean team**. The additional contrasts test explicit responsibilities within one context, selective delegation and total overhead against solo work. These are policy comparisons. Differing tools used, selected skills, role text and handoffs can explain differences. This trial cannot identify a causal effect of headcount.
