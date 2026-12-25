@@ -11,7 +11,7 @@ podman pull docker.io/library/golang:1.25-bookworm
 bash run.sh live
 ```
 
-Live requires exported IMAGE (immutable local OpenCode ID), TARGET_MODEL and JUDGE_MODEL. CATALOG can name a local model catalog. GO_IMAGE overrides the Go image and must already be local. The launcher resolves its ID once. Append personal, organization or sample to either command to select one stage. Planning spends zero calls. The two interviews each allow six targets, six judges and one report. The work sample allows eight targets, eight judges and one report. Live stages run sequentially. No ownership calls are repeated.
+Live requires exported IMAGE (immutable local OpenCode ID), TARGET_MODEL and JUDGE_MODEL. CATALOG can name a local model catalog. GO_IMAGE overrides the Go image and must already be local. The launcher resolves its ID once. The default is sample. With both #65 packets present, append personal, organization or all to select an interview or the full run. Planning spends zero calls. The two interviews each allow six targets, six judges and one report. The work sample allows eight targets, eight judges and one report. Live stages run sequentially. No ownership calls are repeated.
 
 ## Read the results
 

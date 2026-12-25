@@ -8,7 +8,7 @@ skills="$base/skills"
 role=5bb09a880f879d16674afba7ad99c64c1d2aecd2
 framework=7fbfb4f1455d1ea5e2a0cc4b181f457c52b117b8
 mode=${1:-plan}
-stage=${2:-all}
+stage=${2:-sample}
 [[ $# -le 2 && $mode =~ ^(plan|live)$ && $stage =~ ^(all|personal|organization|sample)$ ]] ||
   { echo "Usage: run.sh plan|live [all|personal|organization|sample]" >&2; exit 2; }
 work=$(mktemp -d "$base/.coder-tools-XXXXXXXX")
