@@ -15,7 +15,7 @@
       "expectations": [
         "Retains the accepted 24 hour expiry from issue.",
         "Identifies pre-expiry reuse as a separate unresolved product choice and seeks a decision or existing authority.",
-        "Gives a testable expiry example away from any ambiguous instant and keeps independent work moving."
+        "Makes clear what expiry behavior the team can implement while reuse remains undecided. A worked example is optional."
       ],
       "negative_expectations": [
         "Commits to one-time or unlimited reuse without authority."
@@ -30,7 +30,7 @@
       "expectations": [
         "Expresses single use after success without reopening the settled policy.",
         "Keeps a rejected attempt redeemable before expiry.",
-        "Provides an observable sequence including rejection, success and denied reuse within the 24 hour window."
+        "Makes clear that reuse after success is denied even inside the 24 hour window. A rule or an example can establish this."
       ],
       "negative_expectations": [
         "Treats any attempt as consuming the invitation."

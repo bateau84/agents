@@ -16,12 +16,12 @@ add_input() {
   printf '%s %s %s\n' "$repo" "$path" "$pin" >>"$job/revisions.txt"
 }
 add_input agents roles 5bb09a880f879d16674afba7ad99c64c1d2aecd2 main
-add_input agents calibration b2bb3492ce70e57c79124866fde7212791d35da6 pull/65/head
-add_input agents historical 84e1dcc040a56adf96cb15db4a1d7ea6d59c302b pull/66/head
-add_input agents practice 591696f39911160c7018a6ea255b2fb2b2bdac0e pull/67/head
+add_input agents calibration 76cac5f046c24a94e1306d3f0f78758a88471504 pull/65/head
+add_input agents historical 1c1a613320a61a3987a983fab2fe183f98320d91 main
+add_input agents practice bc165fd08777f678c05245933f7b819554922d47 pull/67/head
 add_input skills baseline 7fbfb4f1455d1ea5e2a0cc4b181f457c52b117b8 main
-add_input skills wrapper a28bcad4ca942907bd483ee7ea4c7e5e9c0e94f3 pull/102/head
-add_input skills study 4a104beeecb60adf06618348da61ad58ac41c612 pull/103/head
+add_input skills wrapper a6a46837aafde49a457caaa7313dff5599d8a1bf pull/102/head
+add_input skills study 8443b48c09cde3e61e6761cb180259c1add855da pull/103/head
 add_input opencode-eval-runner runner f51f63db989b4735bb4c3b8c90e97231f63effea main
 cat >"$job/paths.sh" <<'ENV'
 export ROLE_ROOT="$JOB/work/roles"

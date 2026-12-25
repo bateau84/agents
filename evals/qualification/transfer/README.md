@@ -18,3 +18,9 @@ Run setup.sh with a new absolute job path under a private directory outside ever
 Use uv run --no-project python -I -B interviews.py plan ROLE, then replace plan ROLE with live ROLE "$JOB/results". Roles are coder, specifier, task-manager and reviewer. Each permits eight targets, eight judges and one analyst. Set IMAGE to a local immutable runner image, TARGET_MODEL and JUDGE_MODEL to the selected provider models and CATALOG to a local models.json. Keep the pinned runner clean. Each trial creates a fresh private directory and sibling archive. Exit 1 can mean ordinary failed criteria. Inspect status, source reports and coverage before deciding whether recovery is needed.
 
 Record work in REPORT.md and optional RECOVERY.md at JOB. Inspect every stage archive before selecting it. Place only approved stage archives directly under JOB/results. Keep private logs and jobs out of these archives. Run uv run --no-project python -I -B bundle.py "$JOB" once to create a sibling tar.gz and verify its embedded checksums. File selection is not a privacy review. Do not upload automatically.
+
+## Missing verdicts
+
+An archive with missing verdicts is incomplete (exit 2). Keep it and run other independent interviews separately. The pinned wrapper retains verified single-attempt answers with no grade in answers.json. An ungraded-answers.json index includes those answers, source references and safe reason codes. A null reply indicates no eligible exported text. Keep raw attempts and judge explanations private. A refusal never becomes a failed criterion or a complete pair.
+
+The revised routing criteria ask for plans. The Specifier reuse pair accepts an explicit rule without requiring a worked sequence. Keep earlier answers tied to their original packets and grades.

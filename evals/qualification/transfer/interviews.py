@@ -41,8 +41,18 @@ def collect(root):
     rows = answers["interview"]["records"]
     expected = {(q["id"], t, 1) for q in packet["questions"] if q["set"] == "development" for t in "BA"}
     actual = {(r["question"], r["treatment"], r["iteration"]) for r in rows}
-    return (actual == expected and len(rows) == len(expected)
-            and all(r["classification"] in ("pass", "fail") for r in rows))
+    if actual != expected or len(rows) != len(expected):
+        return False
+    missing = [r for r in rows if r["classification"] not in ("pass", "fail")]
+    if missing:
+        ungraded = [{"question": r["question"], "iteration": r["iteration"], "treatment": r["treatment"],
+                     "source": r["source"], "response": r.get("response"),
+                     "reason": r.get("reason", "no-verified-grade")} for r in missing]
+        (share / "ungraded-answers.json").write_text(json.dumps(
+            {"source_run": answers["source_run"], "answers_sha256": provenance["answers_sha256"],
+             "ungraded": ungraded}, ensure_ascii=False, indent=2) + "\n")
+        print(f"Missing verdicts {len(missing)}. See ungraded-answers.json.", flush=True)
+    return not missing and all(r.get("response") and r.get("grade") is not None for r in rows)
 
 
 def run(role, live, parent):
@@ -83,7 +93,7 @@ def run(role, live, parent):
         archive = root.with_name(root.name + ".tar.gz")
         with tarfile.open(archive, "x:gz") as bundle:
             for name in ("plan.json", "packet.json", "role.md", "results.md",
-                         "answers.json", "provenance.json", "status.txt"):
+                         "answers.json", "provenance.json", "ungraded-answers.json", "status.txt"):
                 if (share / name).is_file():
                     bundle.add(share / name, arcname=name, recursive=False)
         print("Inspect before sharing", archive, flush=True)
