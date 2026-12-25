@@ -85,15 +85,25 @@ def run(root, image, files):
             code = -1
     with log.open("rb") as stream:
         text = stream.read(65536).decode(errors="replace")
-    if code == 0 and "--- PASS: " in text:
+    return classify(code, text, log.name)
+
+
+def classify(code, text, filename=""):
+    if code == -1 or "panic: test timed out after" in text:
+        status = "timeout"
+    elif code == 0 and "--- PASS: Test" in text:
         status = "pass"
-    elif code == 1 and "--- FAIL: " in text:
+    elif code == 0:
+        status = "no-passing-tests"
+    elif code == 1 and ("panic:" in text or "fatal error:" in text):
+        status = "runtime-error"
+    elif code == 1 and "--- FAIL: Test" in text:
         status = "test-failure"
-    elif code == 1 and ".go:" in text:
+    elif code == 1 and ".go:" in text and re.search(r"(build|setup) failed", text):
         status = "build-failure"
     else:
         status = "inconclusive"
-    return dict(status=status, code=code, log=log.name, output=text)
+    return dict(status=status, code=code, log=filename, output=text)
 
 
 def independent(files):
@@ -196,33 +206,47 @@ def verify(root, cell):
     if not (label / "handback.md").read_text().strip():
         raise ValueError("missing handback")
     submitted = {k: v for k, v in files.items() if k.endswith("_test.go") and k not in old}
+    inputs = dict(final=hash_files(files), trace_sha256=digest((label / "trace.json").read_bytes()),
+                  handback_sha256=digest((label / "handback.md").read_bytes()),
+                  image=manifest["image"], expected=expected)
+    if (label / "review.json").exists():
+        report = read(label / "review.json")
+        if any(report.get(k) != v for k, v in inputs.items()):
+            raise ValueError("review inputs changed, preserve the original")
+        print(cell, "reusing unchanged review")
+        return
     calls = dict(final=files, independent=independent(files))
     if submitted:
         calls["original_with_regression"] = old | submitted
     results = {k: run(root, manifest["image"], v) for k, v in calls.items()}
-    report = dict(exposure=exposure(trace, expected), final=hash_files(files),
-                  trace_sha256=digest((label / "trace.json").read_bytes()),
-                  handback_sha256=digest((label / "handback.md").read_bytes()), checks=results)
+    report = dict(**inputs, exposure=exposure(trace, expected), submitted_test_files=sorted(submitted),
+                  checks=results)
     write(label / "review.json", report)
     print(cell, report["exposure"], {k: v["status"] for k, v in results.items()})
 
 
-def pack(root):
+def pack(root, partial=False):
     # Export only selected, reviewed records. Neither local logs nor provider state.
     selected = {"manifest.json": (root / "manifest.json").read_bytes(),
                 "controls.json": (root / "controls.json").read_bytes(),
                 "oracle_test.go": (HERE / "oracle_test.go").read_bytes()}
     selected.update({"baseline/" + k: v for k, v in sources(HERE / "fixture").items()})
     sessions = set()
-    for cell in CELLS:
+    def collect(cell):
+        selected = {}
         label, files, _, _ = validate(root, cell)
         report = read(label / "review.json")
+        if any((label / k).is_symlink() for k in ("review.json", "handback.md", "trace.json", "expected.json", "checks")):
+            raise ValueError("linked evidence")
+        if "expected" in report and (report["expected"] != read(label / "expected.json")
+                                     or report["image"] != read(root / "manifest.json")["image"]):
+            raise ValueError("configuration changed")
         if report["final"] != hash_files(files):
             raise ValueError("sources changed since review")
         trace = read(label / "trace.json")
         if trace["session"] and trace["session"] in sessions:
             raise ValueError("reused session")
-        sessions.add(trace["session"])
+
         for name in ["review.json", "trace.json", "handback.md", "expected.json"]:
             data = (label / name).read_bytes()
             if name in ("trace.json", "handback.md") and report[name.split(".")[0] + "_sha256"] != digest(data):
@@ -241,8 +265,23 @@ def pack(root):
                 selected[f"{cell}/checks/{path.stem}/{name}"] = content
             selected[cell + "/checks/" + path.name] = path.read_bytes()
         selected.update({cell + "/repo/" + k: v for k, v in files.items()})
+        sessions.add(trace["session"])
+        return selected
+
+    omitted = []
+    for cell in CELLS:
+        try:
+            selected.update(collect(cell))
+        except (ValueError, KeyError, TypeError, OSError):
+            if not partial:
+                raise
+            omitted.append(cell)
+    if partial:
+        if len(omitted) == len(CELLS):
+            raise ValueError("no exportable cells")
+        selected["coverage.json"] = json.dumps({"partial": True, "excluded": omitted}).encode()
     selected["SHA256SUMS"] = "".join(f"{digest(v)}  {k}\n" for k, v in sorted(selected.items())).encode()
-    archive = root.with_name(root.name + ".tar.gz")
+    archive = root.with_name(root.name + (".partial.tar.gz" if partial else ".tar.gz"))
     with tarfile.open(archive, "x:gz") as output:
         for key, data in selected.items():
             entry = tarfile.TarInfo(key)
@@ -257,6 +296,8 @@ def pack(root):
 if __name__ == "__main__":
     os.umask(0o077)
     op, path, *args = sys.argv[1:]
+    if op == "pack-partial" and not args:
+        sys.exit(pack(Path(path).resolve(), partial=True))
     if op not in ("init", "pack", "check", "verify") or (
             args != [] if op in ("init", "pack") else len(args) != 1 or args[0] not in CELLS):
         sys.exit("practice.py init|pack ROOT or practice.py check|verify ROOT B|A|S|AS")

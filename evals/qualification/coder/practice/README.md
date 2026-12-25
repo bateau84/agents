@@ -71,3 +71,9 @@ The archive is ROOT.tar.gz. It includes the baseline, oracle, manifest, sanitize
 Independent checks run the final suite, then only the external oracle with production files. When new tests exist, the original implementation also runs with those tests. Inspect failures to distinguish an assertion exposing the ticket from unrelated setup failures. A build error alone gives no defect-detection credit. Check for the original failure assertion and verify it passes on the final implementation. Treat missing tests, absent public checks, infrastructure failure, implemented defects and prerequisite disclosures separately.
 
 Compare AS against S first, then AS against B. Check whether Coder improves verification, autonomous correction, scope control or the usefulness of the handback. Preserve disagreements. One repository exercise cannot support a general role ranking.
+
+## Scope and recovery
+
+Use this exercise to check the setup and examine regression tests. All four pilot fixes met the functional checks. One run per condition cannot rank production correctness. Distinguish reproducing the original ticket from catching an error exposed by an intermediate fix. Inspect the assertion and the source at each check. A passing final suite may contain only the supplied smoke test. The review lists added test files separately. Reserve independent_test.go for the oracle.
+
+Repeat verify on unchanged inputs to reuse a completed review. Preserve older reports with their original harness. If a bad workspace or missing handback blocks strict packing, run `practice.py pack-partial ROOT`. Inspect coverage.json in ROOT.partial.tar.gz. Excluded cells stay private for diagnosis. Never count a partial export as a complete comparison. Keep timeouts, runtime errors and missing proof distinct from assertion failures.

@@ -30,6 +30,8 @@ class Exercise(unittest.TestCase):
                 (label / "handback.md").write_text("test")
                 p.check(root, cell)
                 p.verify(root, cell)
+                p.verify(root, cell)
+                self.assertEqual(p.read(label / "review.json")["submitted_test_files"], [])
                 self.assertEqual(p.read(label / "review.json")["exposure"], "matched-attestation")
                 if "S" in cell:
                     trace["events"].reverse()
@@ -43,6 +45,24 @@ class Exercise(unittest.TestCase):
             (root / "AS/repo/plan.go").write_text("changed")
             with self.assertRaises(ValueError):
                 p.pack(root)
+
+            with self.assertRaises(ValueError):
+                p.verify(root, "AS")
+            p.pack(root, partial=True)
+            with tarfile.open(root.with_suffix(".partial.tar.gz")) as archive:
+                self.assertIn("A/review.json", archive.getnames())
+                self.assertFalse(any(n.startswith("AS/") for n in archive.getnames()))
+                self.assertIn(b'"AS"', archive.extractfile("coverage.json").read())
+
+    def test_classifier(self):
+        for rc, text, expected in [
+                (1, "panic: test timed out after 15s\na.go:7", "timeout"),
+                (1, "--- FAIL: TestX\npanic: oops\na.go:7", "runtime-error"),
+                (1, "a.go:3\nFAIL [build failed]", "build-failure"),
+                (1, "a.go:3\n--- FAIL: TestX", "test-failure"),
+                (0, "--- SKIP: TestX", "no-passing-tests"),
+                (0, "--- PASS: TestX", "pass")]:
+            self.assertEqual(p.classify(rc, text)["status"], expected)
 
     def test_submission_limits(self):
         with tempfile.TemporaryDirectory() as tmp:
