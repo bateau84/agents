@@ -1,5 +1,7 @@
 # Kiln organizational pilot
 
+**For Kiln 03 start with the [parallel campaign](03/README.md).** It uses an independent host boundary and per-attempt accounting. Keep the previous launchers and budget rules out of this campaign.
+
 **Working from the first study archive?** Start with the [follow-up studies](followup/DESIGN.md), [fresh host instructions](followup/OPERATIONS.md) and [unattended continuation](followup/CONTINUATION.md). The commands below run the original five organizations. Do not run them to initialize a follow-up.
 
 Can a lean engineering team preserve a customer's decisions through a changing product as well as the full organization? Kiln is a small offline scheduling tool for a pottery studio. When the studio later prioritizes urgent pieces for suggestions, existing bookings still owe members arrival order. A shared implementation can silently lose that distinction.

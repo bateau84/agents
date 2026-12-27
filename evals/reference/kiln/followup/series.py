@@ -156,8 +156,10 @@ def claim(job, lane):
     return None
 
 
-def publish(job, dest):
+def publish(job, dest, *, edition="kiln-02"):
     """Pack only individually reviewed, staged text files. No implicit raw data."""
+    if edition not in ("kiln-02", "kiln-03"):
+        raise ValueError("unknown campaign")
     rows = registered(job)
     staged = job / "export"
     if not (staged / "REPORT.md").is_file() or not (staged / "LEDGER.md").is_file():
@@ -177,7 +179,7 @@ def publish(job, dest):
     for name, path in files(staged):
         if name not in ("REPORT.md", "LEDGER.md", "SETUP.md", "RECOVERY.md", "outcomes.json") and not re.fullmatch(
                 r"(?:evidence|assessments|changes|results|controls)/[A-Za-z0-9_/-][A-Za-z0-9_./-]*"
-                r"\.(?:md|json|jsonl|go|mod|patch|txt|csv|py|ts|sh)", name):
+                r"\.(?:md|json|jsonl|go|mod|patch|txt|csv|tsv|py|ts|sh)", name):
             raise ValueError("unstaged class of file: " + name)
         data = path.read_bytes()
         data.decode("utf-8")
@@ -192,11 +194,11 @@ def publish(job, dest):
         archive = Path(tmp) / "study.tar.gz"
         with tarfile.open(archive, "w:gz") as t:
             for name, data in content.items():
-                info = tarfile.TarInfo("kiln-02/" + name)
+                info = tarfile.TarInfo(edition + "/" + name)
                 info.size, info.mode = len(data), 0o600
                 t.addfile(info, io.BytesIO(data))
         extract(archive, Path(tmp) / "check")
-        verify(Path(tmp) / "check/kiln-02")
+        verify(Path(tmp) / "check" / edition)
         os.link(archive, dest)
     return {"archive": str(dest), "sha256": sha(dest.read_bytes()), "started": len(claimed)}
 

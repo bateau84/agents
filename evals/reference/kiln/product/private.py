@@ -37,7 +37,7 @@ def sources(path):
 
 
 def pod(*args, data=None, timeout=90):
-    p = subprocess.run(["podman", *args], input=data, capture_output=True, timeout=timeout)
+    p = subprocess.run(["podman", "--remote=false", *args], input=data, capture_output=True, timeout=timeout)
     if p.returncode >= 125 or p.returncode < 0:
         raise RuntimeError("container operation failed")
     return p
@@ -65,7 +65,7 @@ def sandbox(files, image):
             item.size = len(content)
             archive.addfile(item, io.BytesIO(content))
     try:
-        require("run", "--detach", "--rm", "--pull=never", "--network=none", "--read-only",
+        require("run", "--detach", "--rm", "--pull=never", "--network=none", "--http-proxy=false", "--read-only",
                 "--name", name, "--user=65534:65534", "--cap-drop=all", "--pids-limit=128",
                 "--security-opt=no-new-privileges", "--memory=1g", "--cpus=2",
                 "--tmpfs=/work:rw,exec,size=512m,mode=1777", "--workdir=/work",
