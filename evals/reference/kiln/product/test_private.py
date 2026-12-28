@@ -35,9 +35,13 @@ class TestCases(unittest.TestCase):
         def fake(*args, data=None, **kw):
             calls.append((args, data))
             return b""
-        with patch.object(lab, "require", fake), lab.sandbox({"go.mod": b"module x\n"}, "image"):
+        with patch.object(lab, "require", fake), patch.object(lab.neutral, "unpack") as unpack, lab.sandbox(
+                {"go.mod": b"module x\n"}, "a" * 64):
             pass
         run = calls[0][0]
+        unpack.assert_called_once()
+        self.assertIn("--no-hosts", run)
+        self.assertEqual(run[-4], "--rootfs")
         module = next(a.split("=", 1)[1] for a in run if a.startswith("--workdir="))
         temp = next(a.split("=", 1)[1] for a in run if a.startswith("TMPDIR="))
         self.assertNotEqual(temp, module)

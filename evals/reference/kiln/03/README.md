@@ -1,6 +1,8 @@
 # Kiln 03 on an unattended Linux server
 
-Run four investigations concurrently, then compare the smallest supported combination against both existing approaches. No production changes. Keep the operation private and restartable. The [research protocol](https://github.com/nrkno/mats-opencode-setup/pull/112) specifies the decisions.
+**Historical protocol.** No live trials started. Keep the original registration and clock unchanged. Changes to the host boundary require new controls and separate registration. See the [next evaluation](../04/README.md).
+
+The original design was to run four investigations concurrently, then compare the smallest supported combination against both existing approaches. No production changes. Keep the operation private and restartable. The [research protocol](https://github.com/nrkno/mats-opencode-setup/pull/112) specifies the decisions.
 
 ## What runs here
 
@@ -24,7 +26,7 @@ Use the existing host-owned, authenticated OpenCode route if it can enforce thes
 
 ## Prepare privately
 
-Use clean, detached, pinned sources. Set K03 to this directory, SKILLS to the matching [skills checkout](https://github.com/bateau84/skills/tree/05793699f4e8af00b51210bbf717ade421514a99/experiments/go-native-testing) and LAB to a fresh 0700 research directory outside all repos. Keep CONTROL on trusted local storage outside LAB. The following examples use Bash on the trusted side. Run a new preparation once. On restart check the existing registration, ledger, owned jobs and frozen revisions.
+Use clean, detached, pinned sources. Set K03 to this directory, SKILLS to the matching [skills checkout](https://github.com/bateau84/skills/tree/2947e2ef3868278eb8dfa4481dda0ad778e9b41c/experiments/go-native-testing) and LAB to a fresh 0700 research directory outside all repos. Keep CONTROL on trusted local storage outside LAB. The following examples use Bash on the trusted side. Run a new preparation once. On restart check the existing registration, ledger, owned jobs and frozen revisions.
 
 ```bash
 set -euo pipefail
@@ -56,7 +58,15 @@ export GO_IMAGE
 "${g[@]}" controls
 ```
 
-Keep outputs and exit status. The preflight checks an inert sibling file, synthetic environment marker, network and writable workspace in a local rootless tool container. It proves nothing about a different native process. Check each independent lane separately if one control fails. The container command in guard.py expects a trusted image, a fresh anonymous working copy, private temporary directories and a host-controlled launcher. No foreign paths, bind mounts chosen by models or changes to host permissions.
+Keep the outputs and exit status. The preflight checks access to an inert sibling file, an environment marker, network isolation, and writes to the workspace and temporary directory. It looks for the host user name, host name and home path in the container's mount information, network configuration and environment. A pass applies only to that tool container. Qualify each independent lane and the native route separately.
+
+### Prepare the tool image
+
+The trusted launcher must call `guard.unpack(image, work)` before each `guard.sandbox(image, work)`. Both use the same pinned local image and the same fresh, private workspace. Use an absolute, canonical path in a dedicated host-owned directory with mode 0700. Neither path may contain host names. Keep credentials, control files, host launchers and model-selected mounts out of the workspace.
+
+An ordinary overlay mount can expose the host user's storage path. The launcher exports a trusted image into the private parent of the workspace and runs the copy read-only. Allow about 850 MB for the Go image. Its environment must use explicit, single-line `KEY=value` assignments. On SELinux systems use an approved location with the [label required by Podman](https://docs.podman.io/en/latest/markdown/podman-run.1.html#rootfs). If the location is unsuitable, stop the affected lane. Leave host permissions and enforcement intact.
+
+Lanes sharing a parent reuse one copy. A file lock serializes preparation and allows cleanup of interrupted exports. A metadata check detects changes to the copy between launches. Keep the directory and its seal under trusted host control. The graders use a temporary copy per process unless `KILN_ROOTS` points to a dedicated private directory. Keep the two repositories' `neutral.py` files identical. After the last container stops, retain any required work products and remove the disposable directory. If a copy is altered or incomplete, stop its users and prepare a fresh one.
 
 ## Bind the host
 
@@ -72,7 +82,7 @@ Verify the native integration against the installed host in disposable trials, s
 
 ## Run and preserve the evidence
 
-Organization and Reviewer use [the casebook](cases/README.md). Go uses [the treatment protocol](https://github.com/bateau84/skills/blob/05793699f4e8af00b51210bbf717ade421514a99/experiments/go-native-testing/KILN03.md). Only block one of Go is in this plan. Loom uses [the protected-file trial](LOOM.md). All applicants use the same recorded model and reasoning. Workspaces expose no study material. Exclude hidden grading files, previous messages and other sessions. Give neutral cases no automatic guidance.
+Organization and Reviewer use [the casebook](cases/README.md). Go uses [the treatment protocol](https://github.com/bateau84/skills/blob/2947e2ef3868278eb8dfa4481dda0ad778e9b41c/experiments/go-native-testing/KILN03.md). Only block one of Go is in this plan. Loom uses [the protected-file trial](LOOM.md). All applicants use the same recorded model and reasoning. Workspaces expose no study material. Exclude hidden grading files, previous messages and other sessions. Give neutral cases no automatic guidance.
 
 Use a single foreground owner under the existing host's session-independent supervision where available. Save exact versions, a private ledger, the next action and a verified partial export after each lane or decision. Checkpoint after every assignment. Keep operator STOP, deadline, backoff and bounded restart ownership. The previous watch.py reservation scheme is retired for this campaign. A restart must first reconcile charged attempts and active claims against the trusted records. Never delete or resubmit an existing claim. Record a missing answer or regrade the retained answer offline.
 

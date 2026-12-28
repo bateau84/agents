@@ -40,6 +40,8 @@ def prepare(job, skills):
     for part in ("export", "packets", "additions"):
         (job / part).mkdir()
     driver = skills / "experiments/go-native-testing/kiln03.py"
+    check(driver.with_name("neutral.py").is_file() and driver.with_name("neutral.py").read_bytes() ==
+          (HERE / "neutral.py").read_bytes(), "the Go checks need the same neutral.py")
     subprocess.run([sys.executable, "-I", "-B", str(driver), "prepare", str(job / "go")], check=True)
     series.verify(job / "go")
     receipt.prepare(job / "loom")
@@ -62,7 +64,7 @@ def prepare(job, skills):
         if "prior" not in row:
             row["inputs"] = inputs(packet(job, row))
     check(len(set(row["id"] for row in rows)) == len(rows), "duplicate row")
-    files = [HERE / f for f in ("campaign.py", "guard.py", "budget.py", "receipt.py", "dispatch.py", "preflight.py",
+    files = [HERE / f for f in ("campaign.py", "guard.py", "budget.py", "neutral.py", "receipt.py", "dispatch.py", "preflight.py",
                                  "cases/depot.py", "cases/fixtures.py")]
     files.extend((driver, driver.with_name("study.py"), HERE.parent / "product/private.py",
                   HERE.parent / "followup/series.py", skills / "skills/golang-testing/SKILL.md"))

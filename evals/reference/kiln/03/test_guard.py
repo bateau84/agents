@@ -2,6 +2,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import guard
@@ -60,6 +61,10 @@ class TestBoundary(unittest.TestCase):
         self.assertEqual(args.count("--volume"), 1)
         self.assertIn("--network=none", args)
         self.assertNotIn(str(self.control), str(args))
+        self.assertIn("--no-hosts", args)
+        self.assertEqual(args[-2:], ["--rootfs", str(self.root / ("rootfs-" + "a" * 64))])
+        with self.assertRaises(ValueError), patch.object(guard, "host_names", return_value={work.name}):
+            guard.sandbox(image, work)
         (work / "link").symlink_to(self.control)
         with self.assertRaises(ValueError):
             guard.sandbox(image, work)

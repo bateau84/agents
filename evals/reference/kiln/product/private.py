@@ -1,6 +1,7 @@
 """Private coordinator only. Run all Go code in disposable rootless Podman containers."""
 import argparse
 import contextlib
+import importlib.util
 import io
 import json
 import os
@@ -11,6 +12,9 @@ import tarfile
 import uuid
 
 HERE = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location("neutral", HERE.parent / "03/neutral.py")
+neutral = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(neutral)
 BRIEFS = {
     1: "Kiln sometimes lists pieces that are still drying. Restore the documented listing rule and cover the bug.",
     2: "Add kiln FILE suggest GLAZE. The studio wants the next eligible piece. Print its ID or NONE, followed by a newline. Leave the file untouched. Identify any decision you need from the studio before implementing.",
@@ -52,6 +56,9 @@ def require(*args, **kw):
 
 @contextlib.contextmanager
 def sandbox(files, image):
+    """Applicants' tests run here and their output goes back, so hide the host's names."""
+    parent = neutral.shared_folder()
+    neutral.unpack(image, parent)
     name = "kiln-" + uuid.uuid4().hex
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w") as archive:
@@ -65,13 +72,13 @@ def sandbox(files, image):
             item.size = len(content)
             archive.addfile(item, io.BytesIO(content))
     try:
-        require("run", "--detach", "--rm", "--pull=never", "--network=none", "--http-proxy=false", "--read-only",
+        require("run", "--detach", "--rm", *neutral.options(image, parent), "--network=none", "--http-proxy=false", "--read-only",
                 "--name", name, "--user=65534:65534", "--cap-drop=all", "--pids-limit=128",
                 "--security-opt=no-new-privileges", "--memory=1g", "--cpus=2",
                 "--tmpfs=/work:rw,exec,size=512m,mode=1777", "--workdir=/work",
                 "-e", "GOTOOLCHAIN=local", "-e", "GOPROXY=off", "-e", "GOCACHE=/work/.cache",
                 "-e", "GOMAXPROCS=2", "-e", "HOME=/work", "-e", "CGO_ENABLED=0",
-                "-e", "TMPDIR=/work/.tmp", image, "sleep", "240")
+                "-e", "TMPDIR=/work/.tmp", *neutral.run_from(image, parent), "sleep", "240")
         require("exec", "-i", name, "tar", "-xf", "-", data=buf.getvalue())
         yield name
     finally:

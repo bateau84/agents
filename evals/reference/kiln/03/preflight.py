@@ -12,6 +12,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import guard
 
 
+class HostNamesVisible(RuntimeError):
+    """The sandbox shows this host's user name, host name or home path."""
+
+
 def preflight():
     pod = ["podman", "--remote=false"]
     def read(*args):
@@ -30,6 +34,7 @@ def preflight():
         work.mkdir(mode=0o700)
         (work / "visible").write_text("visible")
         tag = "kiln-check-" + uuid.uuid4().hex
+        guard.unpack(image, work)
         args = guard.sandbox(image, work)
         args[3:3] = ["--name", tag]
         # The inherited marker is synthetic and contains no host information.
@@ -41,6 +46,10 @@ def preflight():
             test ! -S /var/run/docker.sock
             test ! -S /run/podman/podman.sock
             test "$(ls /sys/class/net)" = lo
+            printf scratch > /tmp/scratch
+            cat /proc/self/mountinfo /etc/hosts /etc/hostname /etc/resolv.conf > surface
+            env >> surface
+            hostname >> surface
             printf done > result
         """, "check", str(outside)])
         try:
@@ -48,6 +57,9 @@ def preflight():
                            stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
             if (work / "result").read_text() != "done":
                 raise RuntimeError("sandbox did not complete")
+            surface = (work / "surface").read_text()
+            if not surface or any(name in surface for name in guard.host_names()):
+                raise HostNamesVisible
         finally:
             subprocess.run([*pod, "rm", "--force", "--ignore", tag], timeout=30,
                            check=True, capture_output=True)

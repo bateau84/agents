@@ -9,6 +9,7 @@ import uuid
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import budget
+import neutral
 
 # Only the trusted driver has a provider interface or writes to CONTROL. No host
 # paths, URLs, environment, shell commands or authentication arguments over IPC.
@@ -20,28 +21,44 @@ REQUIRED = frozenset({
 MODEL = "openai/gpt-6-luna"
 
 
+def host_names():
+    """This host's own names, which no container or applicant may see."""
+    return neutral.host_names()
+
+
+def unpack(image, work):
+    """Prepare the image for sandbox(). Workspaces in one parent folder share the copy.
+
+    Call it before every container. It is safe for lanes that start together, clears what a
+    killed caller left and refuses a copy that was altered since it was made.
+    """
+    neutral.unpack(image, Path(work).parent)
+
+
 def sandbox(image, work):
     """Host-built tool sandbox for a fixed worker image with /work as its only bind.
 
     Call with a host-selected, private disposable copy, never a model-supplied path.
     Do not put host launchers, auth, Git administration, scores or sockets in it.
+    Call unpack(image, work) first. Without it Podman refuses to start the container.
     """
-    if not re.fullmatch(r"(?:[a-z0-9./:_-]+@sha256:)?[0-9a-f]{64}", image) or image.startswith("-"):
-        raise ValueError("need a verified image digest")
     work = Path(work)
+    hidden, root = neutral.options(image, work.parent), neutral.run_from(image, work.parent)
     if (not work.is_absolute() or work != work.resolve(strict=True) or work == Path("/")
             or not work.is_dir() or work.stat().st_mode & 0o077 or work.stat().st_uid != os.geteuid()
             or any(c in str(work) for c in ":,\n")):
         raise ValueError("need a private canonical work directory")
+    if any(name in str(work) for name in host_names()):
+        raise ValueError("the workspace path shows a host name to the applicant")
     for p in work.rglob("*"):
         if (p.is_symlink() or p.name in {".git", ".env", "auth.json", "opencode.db"} or
                 not (p.is_dir() or p.is_file() and p.stat().st_nlink == 1)):
             raise ValueError("unexpected workspace entry")
-    return ["podman", "--remote=false", "run", "--rm", "--interactive", "--pull=never", "--network=none",
+    return ["podman", "--remote=false", "run", "--rm", "--interactive", "--network=none", *hidden,
             "--read-only", "--cap-drop=ALL", "--security-opt=no-new-privileges",
             "--http-proxy=false", "--userns=keep-id", "--pids-limit=128", "--cpus=2",
-            "--memory=1g", "--tmpfs=/tmp:rw,nosuid,nodev,size=128m", "--env=HOME=/tmp",
-            "--volume", str(work) + ":/work:rw,Z", "--workdir=/work", image]
+            "--memory=1g", "--tmpfs=/tmp:rw,nosuid,nodev,mode=1777,size=128m", "--env=HOME=/tmp",
+            "--volume", str(work) + ":/work:rw,Z", "--workdir=/work", *root]
 
 
 def validate_text(data, forbidden=()):

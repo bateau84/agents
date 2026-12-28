@@ -1,6 +1,6 @@
 # Kiln organizational pilot
 
-**For Kiln 03 start with the [parallel campaign](03/README.md).** It uses an independent host boundary and per-attempt accounting. Keep the previous launchers and budget rules out of this campaign.
+**Start with [one native OpenCode evaluation](https://github.com/bateau84/skills/blob/2947e2ef3868278eb8dfa4481dda0ad778e9b41c/experiments/go-native-testing/NATIVE.md).** The [next review and handover studies](04/README.md) are offline plans. The [Kiln 03 campaign](03/README.md) remains stopped. Preserve its ledger and original registration.
 
 **Working from the first study archive?** Start with the [follow-up studies](followup/DESIGN.md), [fresh host instructions](followup/OPERATIONS.md) and [unattended continuation](followup/CONTINUATION.md). The commands below run the original five organizations. Do not run them to initialize a follow-up.
 
