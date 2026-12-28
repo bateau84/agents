@@ -1,6 +1,12 @@
 # Native 02 assessment — how did the worker respond to evidence?
 
-[Run the matched pair](https://github.com/bateau84/skills/blob/8676aab47c589047f2d2915825287d067da79376/experiments/go-native-testing/NATIVE02.md) on the trusted host. This page is for the operator after grading. Keep it outside both worker contexts. No additional model session is authorized for reading or judging.
+[Run the matched pair](https://github.com/bateau84/skills/blob/c208acb849df1655a5dc340885f1d226eefc402e/experiments/go-native-testing/NATIVE02.md) on the trusted host. This page is for the operator after grading. Keep it outside both worker contexts. No additional model session is authorized for reading or judging.
+
+## Establish what each worker could observe
+
+The first Native 02 registration stopped during agent inspection with zero reservations. Count it only as a host result. For the authorized continuation, compare the parent archive and registration hashes with the original records. Check the same starter order, budget, requested model and runtime. Keep both runs separate.
+
+Check `context[0].check_visible` and later observations for each worker, then compare completed tool events with host feedback. A connected server in a diagnostic session cannot establish that a worker saw the tool on its first step. If evidence is missing, leave visibility unresolved. If the tool arrived late, record when it appeared before assessing how the worker used it.
 
 ## Read the two handbacks
 
