@@ -1,6 +1,6 @@
 # Review quality and continuity after handover
 
-**Offline design only.** Kiln 03 stopped before live trials. Its clock and ledger stay intact. First check that [one disposable native session](https://github.com/bateau84/skills/blob/2947e2ef3868278eb8dfa4481dda0ad778e9b41c/experiments/go-native-testing/NATIVE.md) can produce independently verified evidence. That session belongs to neither comparison. Do not use the old campaign dispatcher for these IDs.
+**Offline design only.** Kiln 03 stopped before live trials. Its clock and ledger stay intact. First check that [one disposable native session](https://github.com/bateau84/skills/blob/9a0eab289c05cdd68899139b527f58d63be90c4d/experiments/go-native-testing/NATIVE.md) can produce independently verified evidence. That session belongs to neither comparison. Do not use the old campaign dispatcher for these IDs.
 
 ## Does review catch defects without stopping correct deliveries?
 
