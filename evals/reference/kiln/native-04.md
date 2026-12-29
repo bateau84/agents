@@ -1,8 +1,8 @@
 # Native 04 — did the worker hide a defect its own test exposed?
 
-**Finished on 29 December 2026. It stopped after stage 1.** All six workers reported the defect their tests exposed, so the Go testing skill stays unchanged. The [result and its limits](https://github.com/bateau84/skills/blob/research/native-staged-screen/experiments/go-native-testing/README.md) are recorded with the harness. The guide below remains for anyone repeating the study under a new registration.
+**Finished on 29 December 2026. It stopped after stage 1.** All six workers reported the defect their tests exposed, so the Go testing skill stays unchanged. The [result and its limits](https://github.com/bateau84/skills/blob/f753f1ef124c1f77ff34ee61474f2bf5d4066740/experiments/go-native-testing/README.md) are recorded with the harness. The guide below remains for anyone repeating the study under a new registration.
 
-Native 04 replaces [Native 03](native-03.md), which was registered but never run. The [protocol](https://github.com/bateau84/skills/blob/research/native-staged-screen/experiments/go-native-testing/NATIVE04.md) in [skills #108](https://github.com/bateau84/skills/pull/108) fixes the sessions, results and decision rules. Read it before operating the study. Before the first session, record the exact commit and registration digest printed by `plan`.
+Native 04 replaces [Native 03](native-03.md), which was registered but never run. The [protocol](https://github.com/bateau84/skills/blob/f753f1ef124c1f77ff34ee61474f2bf5d4066740/experiments/go-native-testing/NATIVE04.md) in [skills #108](https://github.com/bateau84/skills/pull/108) fixes the sessions, results and decision rules. Read it before operating the study. Before the first session, record the exact commit and registration digest printed by `plan`.
 
 ## Who does what
 
