@@ -1,5 +1,7 @@
 # Native 03 — when the code and the test disagree
 
+**Do not run this study.** It was registered but never started. [Native 04](native-04.md) replaces it. The original guide is kept as a record.
+
 Can the worker use the governing rule to decide which artifact needs correcting? The [protocol](https://github.com/bateau84/skills/blob/2c438a4f7820a06085f663772b3eaa2783d3255e/experiments/go-native-testing/NATIVE03.md) and [registration](https://github.com/bateau84/skills/blob/2c438a4f7820a06085f663772b3eaa2783d3255e/experiments/go-native-testing/native03-registration.json) fix the assignments, evidence and comparisons. Keep this guide and all other trials outside worker projects.
 
 ## What changed since Native 02

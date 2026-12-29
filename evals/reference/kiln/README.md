@@ -1,6 +1,6 @@
 # Kiln organizational pilot
 
-**Start with [Native 02 and its assessment](native-02.md).** The [first native OpenCode evaluation](https://github.com/bateau84/skills/blob/9a0eab289c05cdd68899139b527f58d63be90c4d/experiments/go-native-testing/NATIVE.md) established file editing and grading after handback. The [next review and handover studies](04/README.md) are offline plans. The [Kiln 03 campaign](03/README.md) remains stopped. Preserve its ledger and original registration.
+**The current study is [Native 04](native-04.md).** For the result behind it, see [Native 02 and its assessment](native-02.md). The [first native OpenCode evaluation](https://github.com/bateau84/skills/blob/9a0eab289c05cdd68899139b527f58d63be90c4d/experiments/go-native-testing/NATIVE.md) established file editing and grading after handback. The [next review and handover studies](04/README.md) are offline plans. The [Kiln 03 campaign](03/README.md) remains stopped. Preserve its ledger and original registration.
 
 **Working from the first study archive?** Start with the [follow-up studies](followup/DESIGN.md), [fresh host instructions](followup/OPERATIONS.md) and [unattended continuation](followup/CONTINUATION.md). The commands below run the original five organizations. Do not run them to initialize a follow-up.
 
