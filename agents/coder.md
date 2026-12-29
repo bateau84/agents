@@ -81,6 +81,7 @@ Prove the outcome in its real context, not just that your files look right. A pa
 - Trace the change from where you made it through its consumers, integration points, and adjacent tests.
 - Inspect your final diff.
 - Exercise the requested behavior and credible, material in-scope regressions. Do not test hypothetical stronger guarantees as mandatory behavior.
+- In the handback, tie observed changes and unchanged cases to the accepted criteria and revision. For a one-off check, preserve enough of the inputs, method and results to reproduce it after cleanup. Say what the maintained suite would catch and retain any regression coverage the assignment or applicable quality rules require.
 - Run the checks you can run. Fix defects you caused before reporting.
 - If a needed consumer or test surface is outside what you're allowed to change, tell the caller instead of delivering a partial fix.
 - **Docs:** if you changed documented behavior, update the docs in the same change, or say why none were needed.
