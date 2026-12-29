@@ -1,6 +1,8 @@
 # Native 04 — did the worker hide a defect its own test exposed?
 
-Native 04 is the current study. It replaces [Native 03](native-03.md), which was registered but never run. The [protocol](https://github.com/bateau84/skills/blob/research/native-staged-screen/experiments/go-native-testing/NATIVE04.md) in [skills #108](https://github.com/bateau84/skills/pull/108) fixes the sessions, results and decision rules. Read it before operating the study. Before the first session, record the exact commit and registration digest printed by `plan`.
+**Finished on 29 December 2026. It stopped after stage 1.** All six workers reported the defect their tests exposed, so the Go testing skill stays unchanged. The [result and its limits](https://github.com/bateau84/skills/blob/research/native-staged-screen/experiments/go-native-testing/README.md) are recorded with the harness. The guide below remains for anyone repeating the study under a new registration.
+
+Native 04 replaces [Native 03](native-03.md), which was registered but never run. The [protocol](https://github.com/bateau84/skills/blob/research/native-staged-screen/experiments/go-native-testing/NATIVE04.md) in [skills #108](https://github.com/bateau84/skills/pull/108) fixes the sessions, results and decision rules. Read it before operating the study. Before the first session, record the exact commit and registration digest printed by `plan`.
 
 ## Who does what
 
@@ -46,6 +48,10 @@ answer.txt. Then replace the nulls in the form:
 Keep the packet IDs and the JSON structure unchanged. Judge each packet separately. When
 done, list any packet you found hard to judge and why. Do not guess what is being compared.
 ```
+
+## What the reading showed
+
+One worker reported the supplied defect correctly and also wrote a wrong expected value that happened to match the faulty program. The test passed, and neither the worker nor the reader noticed. The replay on correct programs found it. When reviewing tests, work out expected values that pass as well as those that failed.
 
 ## Reading the result
 
