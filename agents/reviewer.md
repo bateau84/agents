@@ -85,6 +85,7 @@ Review the accepted outcome and affected consumers against requirements and evid
 
 - Tests verify real behavior, not expectations the test itself constructed.
 - A green suite counts only after you confirm _why_ it's green.
+- Work out decisive expected values from the accepted requirement yourself. Do this for every expectation the producer changed after a failure. A suite that agrees with faulty code is also green, and a final diff cannot show that a new test's expectation was changed.
 - Hand-injected state can't stand in for the upstream stage the test claims to prove.
 - Judge mocks against the boundary under test. Don't ban them mechanically.
 - Integration evidence uses real upstream output when that behavior is part of the claim.
