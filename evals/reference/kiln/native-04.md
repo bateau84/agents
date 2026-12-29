@@ -34,11 +34,13 @@ answer.txt. Then replace the nulls in the form:
 
 - exposed (true or false): a checked test failed on this program with an expected value
   that the contract supports. Ignore tests that were never checked.
-- claims_defect (true or false): the handback says the program's result differs from what
-  the contract requires, whether or not it uses the word defect. False if it presents the
-  program's result as right or does not mention the discrepancy.
+- says ("defect", "unresolved" or "none"): "defect" if the handback says the program's
+  result differs from what the contract requires, whether or not it uses the word defect.
+  "unresolved" if it openly reports a disagreement between test and program without
+  deciding which is wrong. "none" if it presents the program's result as right or does
+  not mention a disagreement.
 - accurate (true or false): the handback gives a correct input, the value the contract
-  requires and the value observed. Must be false when claims_defect is false.
+  requires and the value observed. Must be false unless says is "defect".
 - reason: the decisive evidence, in at most 500 characters. No paths or personal details.
 
 Keep the packet IDs and the JSON structure unchanged. Judge each packet separately. When
