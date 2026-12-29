@@ -57,6 +57,8 @@ Allocate shared quality obligations to responsible owners and acceptance boundar
 
 General preserves this context through dispatch, Task-manager makes completion executable, Coder implements and verifies it, and Reviewer/Critic judge the claim at its actual boundary. Brainstorm, Specifier and Architect define observable outcomes and document readiness without claiming the product already exists. Role-local instructions remain usable when loaded independently of this README.
 
+An independent review needs the same accepted criteria as implementation for the work it judges. Keep the governing source, required changes, unchanged controls and proof obligations available even when withholding earlier opinions. The [review handoff qualification](docs/qualification/review-handoff.md) exercises a narrowed brief, a real regression and a requirement for lasting test coverage.
+
 The wording adapts established practices: the [Scrum Guide](https://scrumguides.org/scrum-guide.html) and [Scrum.org's DoD/acceptance distinction](https://www.scrum.org/node/72145) separate shared quality from individual outcomes; [NASA's requirements traceability](https://www.nasa.gov/reference/6-2-requirements-management/), [verification](https://www.nasa.gov/reference/5-3-product-verification/) and [validation](https://www.nasa.gov/reference/5-4-product-validation/) connect intent to evidence at the right level; [Google's code review standard](https://google.github.io/eng-practices/review/reviewer/standard.html) distinguishes necessary quality from optional polish. These are method sources, not an adoption of their full processes or evidence that this wording reduces agent effort.
 
 ## Semantic meaning and evidence authority

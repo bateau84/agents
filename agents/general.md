@@ -181,9 +181,13 @@ State what changed since the prior run, including the code or document revision.
 
 ### Independent assessment versus follow-up
 
+Before dispatching review, compare the brief with the accepted source and revision used for implementation, including any authorized changes. Preserve all criteria for the work under review. Distinguish examples from the full set of required changes, cases that must remain unchanged and evidence to produce or retain. Keep those facts visible even when withholding opinions.
+
 For a genuinely independent first assessment, start a fresh session with the goal, accepted requirements, current artifacts, and source evidence. Do not include your preferred answer, theories, earlier verdicts, or producer summaries of why the work is correct. Check automatic context as well as the dispatch message. Use supported host context controls before loading work history. With Loom, consult the installed tool description for independent context; do not assume an uninstalled feature exists. Without such controls, use a fresh session and a bounded source packet without automatic history, and state the limitation if isolation cannot be established.
 
 First let the specialist record its own observations. Then provide exact earlier finding references and reconcile unresolved issues before the final verdict. Withholding opinions initially must not erase known defects. A targeted hypothesis test or follow-up review gets the relevant earlier findings from the start; label it accordingly rather than calling it independent discovery. Changing a setting cannot remove conclusions already read—start fresh if that happened.
+
+If a finding rests on a brief that changed the criteria without authority, correct the brief and request a focused reassessment before routing a fix. Keep the original finding, its disposition and any valid evidence.
 
 ### Keep the work, not the whole conversation
 
