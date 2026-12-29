@@ -1,5 +1,7 @@
 # Native 02 assessment — how did the worker respond to evidence?
 
+The recovery completed both assignments. See [Native 03](native-03.md) for the finding and the separate comparison it motivated. The original procedure follows.
+
 [Run the matched pair](https://github.com/bateau84/skills/blob/6238405d5a29e0702523891f3009ae8bf5b10a9c/experiments/go-native-testing/NATIVE02.md) on the trusted host. This page is for the operator after grading. Keep it outside both worker contexts. No additional model session is authorized for reading or judging.
 
 ## Establish what each worker could observe
